@@ -1,4 +1,4 @@
-# 教程与指南 · 数据分析（31）
+# 教程与指南 · 数据分析（30）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -32,4 +32,3 @@
 - [从科研入门到专业决策，中科闻歌ScienceOra正式上线腾讯Work…](https://datayuan.substack.com/p/scienceoraworkbuddy) — 从科研入门到专业决策，中科闻歌ScienceOra正式上线腾讯WorkBuddy 10月26日，中科闻歌磐石·智研决策平台ScienceO… · [详情](../items/scienceora-work.md) 𝕏
 - [用WorkBuddy将Obsidian上的日记做了按月分类。](https://x.com/imchentao/status/2106676250215661651) — 用WorkBuddy将Obsidian上的日记做了按月分类。 估计Obsidian本身也有这功能，但有了WorkBuddy，懒得去找教程研… · [详情](../items/workbuddy-obsidian-4.md) 𝕏
 - [🍠是实操教程都不给发了吗？](https://x.com/Luca23Max/status/2116467869454307504) — 🍠是实操教程都不给发了吗？ 连续发了两个 workbuddy 实操教程都被限流而且没有提示，今天想引用之前的笔记才发现被限流，显示 非公开… · [详情](../items/x-54307504.md) 𝕏
-- [刷了一上午grok bot的教程，日常工作基本不涉及写代码，主要就是产…](https://x.com/OrinCarbon/status/2122891566071370043) — 刷了一上午grok bot的教程，日常工作基本不涉及写代码，主要就是产业政策分析和日常生活学习梳理，感觉workbuddy也能完成个大概，… · [详情](../items/grok-bot-4.md) 𝕏

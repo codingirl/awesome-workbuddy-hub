@@ -1,4 +1,4 @@
-# 技能（Skills） · 数据分析（75）
+# 技能（Skills） · 数据分析（73）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -74,6 +74,4 @@
 - [做ai服务销售的第一个礼拜，昨天被师傅带去上海边缘的一家新能源公司，有…](https://x.com/GGFUN0804/status/2100865083379462351) — 做ai服务销售的第一个礼拜，昨天被师傅带去上海边缘的一家新能源公司，有做空气电池这一类的，我新人期现主要做的是workbuddy企业版会员… · [详情](../items/ai-202.md) 𝕏
 - [🧑‍💻【GitHub 热榜】KKKKhazix/AIHOT前段时间他开…](https://x.com/ppmmzzcn/status/2104927429093634442) — 🧑‍💻【GitHub 热榜】KKKKhazix/AIHOT前段时间他开源了自己每天在用的 AI Skill 合集，GitHub 上两个月就… · [详情](../items/github-kkkkhazix-aihot.md) 𝕏
 - [建议你要高度重视 Workbuddy 这个产品。它的背后，更重要的是整…](https://x.com/andyxqzhang001/status/2078490928931893519) — 建议你要高度重视 Workbuddy 这个产品。它的背后，更重要的是整体的腾讯生态。 分享一下，我今天更新了我的罗盘 skill，主要是用… · [详情](../items/workbuddy-573.md) 𝕏
-- [国模自己检讨吧！：蒸馏的短板...而且这也是“刷漆”，其实严重的多..…](https://x.com/lincolnstark5/status/2087647312265052316) — 国模自己检讨吧！：蒸馏的短板...而且这也是“刷漆”，其实严重的多..， 最近用workbuddy用一堆简中吹上天的狗屁国模.. 我都不相… · [详情](../items/x-65052316.md) 𝕏
-- [workbuddy，用起来还不错。还在摸索功能，以及如何创建成自己的工…](https://x.com/JackyLau1053187/status/2082006159532388533) — workbuddy，用起来还不错。还在摸索功能，以及如何创建成自己的工作流。 看到x上大家分享的一些skill，感觉还是自己先摸索一下，再… · [详情](../items/workbuddy-639.md) 𝕏
 - [小灰这期出镜挺清楚的，15个技能过完终于知道 WorkBuddy 不该…](https://x.com/wcouu4/status/2100550652565074429) — 小灰这期出镜挺清楚的，15个技能过完终于知道 WorkBuddy 不该只当聊天框用。我先装了热点速览和 IMA 知识库，感觉日常搜资料、往… · [详情](../items/15-workbuddy-3.md) 𝕏

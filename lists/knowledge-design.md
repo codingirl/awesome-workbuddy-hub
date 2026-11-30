@@ -1,4 +1,4 @@
-# 知识点与使用技巧 · 设计（87）
+# 知识点与使用技巧 · 设计（85）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -33,7 +33,6 @@
 - [What stands out most about WorkBudd…](http://workbuddy.ai) — What stands out most about WorkBuddy is how practical it feels 🔥 Conn… · [详情](../items/what-stands-out-most-about-workbudd.md) 𝕏
 - [100+ built-in AI expert skills is a…](http://workbuddy.ai) — 100+ built-in AI expert skills is a crazy feature 🤯 WorkBuddy seems f… · [详情](../items/100-built-in-ai-expert-skills-is-a.md) 𝕏
 - [持有腾讯股份，或者马化腾业务的建议清掉，现在现在有点疯了，](https://x.com/injoylin/status/2121026748133646591) — 持有腾讯股份，或者马化腾业务的建议清掉，现在现在有点疯了， 他现在采取的所有行动，就是疯狂的往所有AI 相关的领域撒钱。 hy4水平不知道… · [详情](../items/x-33646591.md) 𝕏
-- [workbuddy开放了技能变现](https://x.com/ScarletWave7/status/2113807396086915490) — workbuddy开放了技能变现 各位AI Builder / FDE / OPC们 产品不赚钱没关系 可以去卖skills😂 · [详情](../items/workbuddy-236.md) 𝕏
 - [FDE: The Most Expensive Job of the AI Era — And One Person Can Do It All with WorkBuddy](https://x.com/tenctcloud_Intl/status/2085639304311976441) — The hottest and priciest job in AI right now is the FDE: Forward Depl… · [详情](../items/fde-the-most-expensive-job-of-the-ai-era-and-one.md) 𝕏
 - [Hy4 的鹈鹕骑单车来了！（重新参赛版）](https://x.com/RJasonHA/status/2118204661039829255) — Hy4 的鹈鹕骑单车来了！（重新参赛版） 使用的是WorkBuddy+Hy4+鹈鹕蹬车的指令，没使用其他的工具或技能 为了保证一次生成的准… · [详情](../items/hy4-6.md) 𝕏
 - [The best WorkBuddy skills list for …](https://x.com/lovezihuatanejo/status/2109886944394281325) — The best WorkBuddy skills list for October is here! @XiaohuiAI666 tes… · [详情](../items/the-best-workbuddy-skills-list-for.md) 𝕏
@@ -61,7 +60,6 @@
 - [🤖 Tired of repetitive office work?](https://www.tencentcloud.com/techpedia/144100?lang=en) — 🤖 Tired of repetitive office work? ✨ WorkBuddy — AI Agent Desktop Wor… · [详情](../items/tired-of-repetitive-office-work.md) 𝕏
 - [WorkBuddy这步国内AI开始商业化的棋](https://x.com/xudongsheng1945/status/2113811923670114686) — WorkBuddy这步国内AI开始商业化的棋 真的是太敏锐了 就拿mobbin这个最顶级的设计MCP来说 我个人觉得他的订阅模式并不适合 … · [详情](../items/workbuddy-ai-38.md) 𝕏
 - [新版 QClaw 的资源消耗从 token 变成积分了，每天免费量从 …](https://x.com/fxxkol/status/2047897402401751488) — 新版 QClaw 的资源消耗从 token 变成积分了，每天免费量从 4000w token 变为 800 积分，在客户端层面的设计开始与… · [详情](../items/qclaw-token.md) 𝕏
-- [workbuddy 开通变形计划了，AI变形最容易的方式； 我已经上传…](https://x.com/caicongyang1233/status/2114240363749908779) — workbuddy 开通变形计划了，AI变形最容易的方式； 我已经上传了第一个skill了，兄弟们； #buildInPublic #执行力 · [详情](../items/workbuddy-ai-42.md) 𝕏
 - [换工具就要重新讲一遍需求，这句话说到点子上了。](https://x.com/Felixlmjz/status/2110238965278327099) — 换工具就要重新讲一遍需求，这句话说到点子上了。 西堂老师这篇 TapNow × WorkBuddy 实战，不是某个工具多强，而是"一份素材… · [详情](../items/x-78327099.md) 𝕏
 - [任务对话](https://www.workbuddy.ai/docs/zh/workbuddy/Conversation) — 使用对话方式、发送文件和图片、查看执行过程、中断并继续任务 · [详情](../items/task-conversation.md) ⌥
 - [教你用Workbuddy影像转译成高档图片](https://x.com/majiabin/status/2087364548760371305) — 教你用Workbuddy影像转译成高档图片 · [详情](../items/workbuddy-433.md) 𝕏

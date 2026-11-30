@@ -1,11 +1,10 @@
-# 工作流 · 内容创作（24）
+# 工作流 · 内容创作（23）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
 - [WorkBuddy 接入公众号：自动写爆款文章工作流](https://x.com/Eejoylove/status/2073009044139528364) — 把 WorkBuddy 接入微信公众号，自动化选题与撰写的工作流 · [详情](../items/workbuddy-17.md) 𝕏
 - [自动抓取知乎热榜选题工作流](https://x.com/Yunn260414/status/2084975374853964017) — 用 WorkBuddy 自动抓取知乎热榜，一键完成自媒体选题挖掘 · [详情](../items/x-53964017.md) 𝕏
 - [一觉醒来，我电脑上的workbuddy已经给我做了2支时长各为4分多钟…](https://x.com/PixelAigc/status/2101198836630995375) — 一觉醒来，我电脑上的workbuddy已经给我做了2支时长各为4分多钟的AI视频。 请看《历史对话合集》第六集《三国纵横篇》的制作工作流，… · [详情](../items/workbuddy-2-4.md) 𝕏
-- [讲 workbuddy 和 agent的视频，本地数字人工作流一句话直…](https://x.com/ai_xiaomu/status/2121221340263064050) — 讲 workbuddy 和 agent的视频，本地数字人工作流一句话直出。 不过小红书被封了，视频号限流了，没有号发tmd🤣 · [详情](../items/workbuddy-agent-4.md) 𝕏
 - [WorkBuddy + ComfyUI + MiniMax H3。](https://x.com/CryY666666/status/2121448597652955142) — WorkBuddy + ComfyUI + MiniMax H3。 WorkBuddy 负责剧本、分镜、提示词和任务调度。 ComfyUI… · [详情](../items/workbuddy-comfyui-minimax-h3.md) 𝕏
 - [本地部署的H3生成25秒对话](https://x.com/PixelAigc/status/2103281586267701612) — 太真实了！ 本地部署的H3生成25秒对话 非常真实复刻经典电影情节 提示词由workbuddy 生成提交给H3执行 工作流和agent 的… · [详情](../items/h3-25.md) 𝕏
 - [workbuddy还挺好用的，主要他免费呀现在](https://x.com/Jasper_Wei1/status/2081344012175417793) — workbuddy还挺好用的，主要他免费呀现在 今天尝试把直播切片的工作流用workbuddy来做 因为整个工作流更多的是用本地模型whi… · [详情](../items/workbuddy-167.md) 𝕏

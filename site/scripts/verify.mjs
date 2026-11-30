@@ -45,7 +45,7 @@ broad.matched.slice().sort(compareHot);
 const spent = performance.now() - started;
 assert.ok(spent < 250, `搜索过慢: ${spent.toFixed(1)}ms`);
 
-assert.equal(index.items.length, 3368);
+assert.equal(index.items.length, 3245);
 assert.match(html, /awesome-workbuddy-hub\.azuoblog\.workers\.dev/);
 assert.doesNotMatch(html, /五千条/);
 

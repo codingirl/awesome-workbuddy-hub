@@ -1,4 +1,4 @@
-# 教程与指南 · 学习教程（131）
+# 教程与指南 · 学习教程（122）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -37,7 +37,6 @@
 - [今天看到 @Yunn260414 的 AI 写小说教程，手一痒就去试了。](https://x.com/jingjinglearns/status/2086755679608729933) — 今天看到 @Yunn260414 的 AI 写小说教程，手一痒就去试了。 本来以为是「输一句话，爽文自己冒出来」，结果第一关是搭流水线。 … · [详情](../items/yunn260414-ai.md) 𝕏
 - [Workbuddy 小白从 0 到 1 必看教程](https://x.com/BystAnd3rs/status/2076490450979188764) — Workbuddy 小白从 0 到 1 必看教程 其实小白用 Agent 很简单，用的越多就会越了解，用了不懂再来结合教程，就可以很快上手… · [详情](../items/workbuddy-0-1-3.md) 𝕏
 - [WorkBuddy教育版每月领2000积分，实测不是老师也能过](https://x.com/leo114119/status/2114222930905194674) — WorkBuddy教育版每月领2000积分，实测不是老师也能过 申请流程很简单： 1.填基本信息 2.上传证明材料（工作证，课程表） 3.… · [详情](../items/workbuddy-2000.md) 𝕏
-- [现在b站一个workbuddy教程，能买3000块钱，](https://x.com/PrismChemAI/status/2119404567805005903) — 我艹？？？ 现在b站一个workbuddy教程，能买3000块钱， 还有三四百个人买了😱😱😱 还得是去赚下沉市场的钱啊😱😱😱😱 · [详情](../items/b-workbuddy-3000.md) 𝕏
 - [WorkBuddy基础教程\[篇一\]：核心功能详解](https://x.com/touxnplayai/status/2072882538444681487) — 最近深度体验了WorkBuddy，我敢说它目前就是国内用户的Codex平替！ 而且它不需要你额外解决网络的问题，对中国用户非常友好，同时背… · [详情](../items/workbuddy-145.md) 𝕏
 - [WorkBuddy 实战教程 00（上）｜安装登录、基础界面与安全工作空间](https://x.com/ai_super_niko/status/2084589685347914043) — WorkBuddy 最需要先学会的，不是怎么提问，而是怎么限制它操作电脑的范围。 它不只生成回答，还能读取、创建、修改、移动甚至删除文件，… · [详情](../items/workbuddy-00.md) 𝕏
 - [WorkBuddy零基础小白教程 ](https://x.com/jianweisong1993/status/2089972448850792506) — 我以前对国内 Agent 有一个很明显的偏见。 Claude Code 和 Codex 出来的时候，我一直在用。它们能读文件、改代码、跑命… · [详情](../items/workbuddy-165.md) 𝕏
@@ -46,8 +45,6 @@
 - [WorkBuddy 终极教程（一）：认识这个替你打工的 AI](https://x.com/LawrenceW_Zen/status/2078464636031205732) — WorkBuddy 终极教程（一）：认识这个替你打工的 AI · [详情](../items/workbuddy-ai-22.md) 𝕏
 - [😱 。。WorkBuddy 支持了卖 Skill 赚钱了！](https://x.com/Mileson07/status/2113669397399363937) — 😱 。。WorkBuddy 支持了卖 Skill 赚钱了！ 怎么赚钱？详细教程，超级峰给你全部整理出来了，一次性学到饱，直接马上学会快速收… · [详情](../items/workbuddy-skill-27.md) 𝕏
 - [腾讯 WorkBuddy 完全使用指南：从起源到实战，普通人也能快速上手](https://x.com/keyiLeYi/status/2086464891393913309) — 腾讯 WorkBuddy 完全使用指南：从起源到实战，普通人也能快速上手 · [详情](../items/workbuddy-186.md) 𝕏
-- [突然想到一个问题](https://x.com/andy88988696/status/2077792099525939598) — 突然想到一个问题 现在看到一堆人在写workbuddy的教程 但是我就有一点小疑惑 大家都能上推特了 为什么还要用内地的智能体呢？ 而且听… · [详情](../items/x-25939598.md) 𝕏
-- [卧槽兄弟们，我的 workbuddy 教程还有幸上榜了～](https://x.com/zjp1997720/status/2086082993001746813) — 卧槽兄弟们，我的 workbuddy 教程还有幸上榜了～ 这个榜单还算是挺公允的，因为我发现里面很多文章我都读过并且收藏了 · [详情](../items/workbuddy-191.md) 𝕏
 - [看AI工具教程，最怕的是看完厚厚一本说明书，打开软件还是不知道该点哪里。](https://x.com/wayen_ai/status/2081654321759105261) — 看AI工具教程，最怕的是看完厚厚一本说明书，打开软件还是不知道该点哪里。 WorkBuddy蓝皮书把阅读顺序倒过来：从第一个任务开始，跑通… · [详情](../items/ai-59.md) 𝕏
 - [Grok + WorkBuddy 强强联合的实用教程](https://x.com/369Serena/status/2079790884493635871) — Grok + WorkBuddy 强强联合的实用教程 安装、配置、授权、WorkBuddy 添加模型 感觉闲鱼一会就会被上架了 · [详情](../items/grok-workbuddy.md) 𝕏
 - [Workbuddy零基础终极教程](https://x.com/axichuhai/status/2086817268571295926) — 这是一期 Workbuddy 0基础系统教程，看完你就能彻底上手 Workbuddy 是我认为目前为止最适合普通人的 Agent 类产品。… · [详情](../items/workbuddy-201.md) 𝕏
@@ -64,7 +61,6 @@
 - [WorkBuddy零基础入门系统教程（上）](https://x.com/isanameonly/status/2081749668753821769) — WorkBuddy零基础入门系统教程（上） · [详情](../items/workbuddy-257.md) 𝕏
 - [由于上条推文充分体现了大家对这类插件的喜爱](https://x.com/tuzi_ai/status/2079802277087609086) — 由于上条推文充分体现了大家对这类插件的喜爱 作者加班加点上推发布了简易教程，并更新支持workbuddy，所以大家快去给他提需求（“压力”… · [详情](../items/x-87609086.md) 𝕏
 - [建议大家有时间都可以去学习一下腾讯 WorkBuddy 效率智能体 O…](https://x.com/KingCola88/status/2085999868833898752) — 建议大家有时间都可以去学习一下腾讯 WorkBuddy 效率智能体 OPC 从业者认证课程。 我最近越来越明显地感觉到，AI Agent … · [详情](../items/workbuddy-o.md) 𝕏
-- [有没有用过的朋友说说？](https://x.com/changchuan888/status/2121154850624881110) — 有没有用过的朋友说说？ WorkBuddy到底有多牛逼 今天开始用WorkBuddy 不卖教程，不卖课 三个月内可以用WB赚到1万元吗？？… · [详情](../items/x-24881110.md) 𝕏
 - [腾讯 workbuddy 的影响力还是很恐怖的。](https://x.com/chenju_ai/status/2112926607732306364) — 腾讯 workbuddy 的影响力还是很恐怖的。 我朋友是做线下生意的，生鲜冷冻这些。 前两天突然给我来电话问有没有 workbuddy … · [详情](../items/workbuddy-280.md) 𝕏
 - [卧槽，写教程写到心流状态了 😂](https://x.com/jev_chat/status/2116816030928687157) — 卧槽，写教程写到心流状态了 😂 正好我哥们有诉求，今天准备教你们谈恋爱！！ 晚点再交个作业： 《如何用 WorkBuddy 谈恋爱》 · [详情](../items/x-28687157.md) 𝕏
 - [《第一次用 WorkBuddy？从安装到交付成果，跟着这篇一步步做》](https://x.com/Felixlmjz/status/2107384964358553891) — 《第一次用 WorkBuddy？从安装到交付成果，跟着这篇一步步做》 · [详情](../items/workbuddy-285.md) 𝕏
@@ -91,8 +87,6 @@
 - [想风这篇 WorkBuddy 万字教程，值得当成桌面 AI 的操作手册…](https://x.com/ChrisHKAI/status/2110211493136408913) — 想风这篇 WorkBuddy 万字教程，值得当成桌面 AI 的操作手册收藏。 腾讯云 CodeBuddy 团队做的这款软件，核心就一句话：… · [详情](../items/workbuddy-ai-41.md) 𝕏
 - [想把Grok从闲置对话框升级成内容生产力引擎？](https://x.com/HytidelLegend/status/2079796967497232711) — 想把Grok从闲置对话框升级成内容生产力引擎？ 这篇超详细小白教程教你本地代理接入WorkBuddy，零门槛用上Grok 4.5！ 附X博… · [详情](../items/grok-2.md) 𝕏
 - [WorkBuddy新手教程（保姆级），第一次使用 WorkBuddy，…](https://x.com/alantech_/status/2115499868953498009) — WorkBuddy新手教程（保姆级），第一次使用 WorkBuddy，不知道从哪里开始？这期从下载安装、登录和基础设置讲起，通过几个具体任… · [详情](../items/workbuddy-workbuddy-10.md) 𝕏
-- [最近帮医疗行业和家政行业的两个朋友推荐了workbuddy,教了他们基…](https://x.com/benjiang_ma/status/2076584239563420089) — 最近帮医疗行业和家政行业的两个朋友推荐了workbuddy,教了他们基础的使用，他们表现的都很惊艳，并且都尝试使用workbuddy。我觉… · [详情](../items/workbuddy-428.md) 𝕏
-- [之前确实没有workbuddy的教程](https://x.com/ando_w/status/2072551836033089650) — 之前确实没有workbuddy的教程 从3.9workbuddy内测之后，我再也没用过啦。 现在看应该很适合90%的人去用 · [详情](../items/workbuddy-432.md) 𝕏
 - [WorkBuddy Starter](https://github.com/sunyet-01/WorkBuddy-Starter) — MIT 许可、面向新手的 WorkBuddy 入门资料库，按入门、Skills、使用场景和案例组织内容，并补充相关生态链接，适合从第一次使… · [详情](../items/workbuddy-starter.md) ⌥
 - [WorkBuddy Harness](https://github.com/zhuang-HE/workbuddy-harness) — 许可未声明、面向 WorkBuddy 风格 Agent 的九维基础设施框架，包含 11 个插件、21 个 Hooks、Hook/评测运行引… · [详情](../items/workbuddy-harness.md) ⌥
 - [WorkBuddy from zero to productive](https://mp.weixin.qq.com/s/JZWIB3tKNdRKRiXx-87Bpg) — 中文入门教程 · [详情](../items/workbuddy-from-zero-to-productive.md) ⌥
@@ -127,9 +121,6 @@
 - [WorkBuddy 教程卷成什么样了？直接把 10 节付费课拆成免费保…](https://x.com/hppzyy/status/2101099121314869601) — WorkBuddy 教程卷成什么样了？直接把 10 节付费课拆成免费保姆级教程。 不用基础，从安装到实战管理思维，1小时精通腾讯云 AI … · [详情](../items/workbuddy-10-9.md) 𝕏
 - [🗂️ × WORKBUDDY：让多模型实验更有条理](https://B.AI) — 🗂️ × WORKBUDDY：让多模型实验更有条理 在 WorkBuddy 中探索 模型时，你可能希望测试新的配置，同时保留现有设置以供继… · [详情](../items/workbuddy-597.md) 𝕏
 - [羊毛党狂喜。免费 DeepSeek Flash 4.1 全套路线图，M…](https://x.com/caibao_ai/status/2112353347349123171) — 羊毛党狂喜。免费 DeepSeek Flash 4.1 全套路线图，Magpie+Workbuddy 一次讲透——优先用免费、用完再用付费… · [详情](../items/deepseek-flash-4-1-m.md) 𝕏
-- [既然现在这么多好用的开源，为什么还有人花钱买？难道信息差永远都存在吗？…](https://x.com/songdesheng1231/status/2094000027903602879) — 既然现在这么多好用的开源，为什么还有人花钱买？难道信息差永远都存在吗？就好比有人花钱去学WorkBuddy，但实际上可以免费找到很多教程的… · [详情](../items/x-03602879.md) 𝕏
 - [WorkBuddy 直接出高品质口播数字人这套，比我自己开剪映抠动效省…](https://x.com/forrestbit/status/2116789293968724314) — WorkBuddy 直接出高品质口播数字人这套，比我自己开剪映抠动效省太多。一人公司真正缺的不是特效，是能复用的编排。这条教程骨架很清晰，… · [详情](../items/workbuddy-649.md) 𝕏
 - [1、14天领悟种子智慧线上工作坊](https://yun.139.com/shareweb/#/w/i/2yA8Ci6D1Nyz3) — 1、14天领悟种子智慧线上工作坊 移动云盘： 百度网盘： 2、【保姆级教程】从0到1带你速通国产Agent之光—WorkBuddy 移动云… · [详情](../items/1-14.md) 𝕏
 - [这是目前让你从零开始掌握WorkBuddy最快的教程](https://www.workbuddy101.com/) — 这是目前让你从零开始掌握WorkBuddy最快的教程 从开箱入门到项目实战到进阶，一步步全栈式教你如何让WorkBuddy变成真正的生产力。 · [详情](../items/workbuddy-659.md) 𝕏
-- [准备给非技术岗写一个 AI 工具安装配置入门指南，国内貌似只能选 wo…](https://x.com/heyvinsen/status/2071594265692782768) — 准备给非技术岗写一个 AI 工具安装配置入门指南，国内貌似只能选 workbuddy 或者 zcode 了。。大家还有更好的推荐吗？ · [详情](../items/ai-wo.md) 𝕏
-- [闲鱼屏蔽了work buddy的会员、会员积分等关键词。现在搜索出来全…](https://x.com/applemars/status/2100482853842899118) — 闲鱼屏蔽了work buddy的会员、会员积分等关键词。现在搜索出来全部都是 Workbuddy的教程了。 阿里为了竞争吗？ · [详情](../items/work-buddy-3.md) 𝕏

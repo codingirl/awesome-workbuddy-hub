@@ -8,7 +8,7 @@
 
 > 腾讯 **WorkBuddy**（AI 办公智能体 / 桌面 Agent）的技能、教程、工作流、提示词、案例与知识点合集——整理自 X（Twitter）社区分享与多个开源 GitHub 清单，已去重、分类，每条附简介、详情页与全部来源链接。
 
-**3368 条资源**（技能 685 · 工作流 169 · 教程 467 · 知识点 1361 · 提示词 238 · 案例 256 · 工具/其他 192）｜来自 X：2771 条 · 来自 GitHub 清单：602 条｜[English](README.en.md)
+**3245 条资源**（技能 658 · 工作流 161 · 教程 439 · 知识点 1314 · 提示词 232 · 案例 249 · 工具/其他 192）｜来自 X：2648 条 · 来自 GitHub 清单：602 条｜[English](README.en.md)
 
 > ⚠️ 这是第三方、社区整理的索引，非腾讯官方。第三方 Skill/工具使用前请审阅来源、许可证与权限；X 数据采集时间 2026-11-27，详见 [data/README.md](data/README.md)。
 
@@ -16,12 +16,12 @@
 
 ## 目录
 
-- [技能（Skills）](#skill) （685）
-- [工作流](#workflow) （169）
-- [教程与指南](#tutorial) （467）
-- [知识点与使用技巧](#knowledge) （1361）
-- [提示词](#prompt) （238）
-- [案例与实测](#case) （256）
+- [技能（Skills）](#skill) （658）
+- [工作流](#workflow) （161）
+- [教程与指南](#tutorial) （439）
+- [知识点与使用技巧](#knowledge) （1314）
+- [提示词](#prompt) （232）
+- [案例与实测](#case) （249）
 - [工具与其他资源](#other) （192）
 - [在线网站（site/）](site/README.md)
 - [完整清单（lists/）](lists/README.md)
@@ -100,7 +100,7 @@
 </details>
 
 <details>
-<summary><b>内容创作</b>（精选 45 / 全部 113）</summary>
+<summary><b>内容创作</b>（精选 45 / 全部 107）</summary>
 
 - [用WorkBuddy做自媒体，我建议你先装好这12个Skill。](https://x.com/zhouluobo/status/2119680079639019595) — 用WorkBuddy做自媒体，我建议你先装好这12个Skill。 · [详情](items/workbuddy-12-skill.md) 𝕏
 - [逆向WorkBuddy，开源一个搜索公众号文章的skill](https://x.com/zjp1997720/status/2073990413065867599) — 【逆向WorkBuddy，开源一个搜索公众号文章的skill】 前段时间我拆解WorkBuddy自带的Deep Research功能的时候… · [详情](items/workbuddy-skill-4.md) 𝕏
@@ -148,12 +148,12 @@
 - [ecom-details-image](https://github.com/liangdabiao/ecom-details-image) — 一个面向workbuddy / Codex 等agent 的跨境电商和国内电商通用视觉创作 Skill。我精选25个高质量案例，涵盖纯色底… · [详情](items/liangdabiao-ecom-details-image.md) ⌥
 - [WorkBuddy](https://github.com/adsorgcn/WorkBuddy) — iLang 专家与技能的 GitHub 安装源，海外版 WorkBuddy 可直接装：公众号爆文结构专家 v2.0（素材进稿子出，12 项… · [详情](items/adsorgcn-workbuddy.md) ⌥
 
-👉 [查看该分类全部 113 条](lists/skill-content.md)
+👉 [查看该分类全部 107 条](lists/skill-content.md)
 
 </details>
 
 <details>
-<summary><b>数据分析</b>（精选 59 / 全部 75）</summary>
+<summary><b>数据分析</b>（精选 59 / 全部 73）</summary>
 
 - [腾讯刚开源的 BrowserSkill也太给力了啊！](https://x.com/xiangxiang103/status/2100783874347507947) — 腾讯刚开源的 BrowserSkill也太给力了啊！ 我用 WorkBuddy 实测了一遍。 装好以后，WorkBuddy 可以直接操作你… · [详情](items/browserskill-2.md) 𝕏
 - [这篇关于 Workbuddy 技能的文章爆了，看来大家对于Workbu…](https://x.com/XiaohuiAI666/status/2088841107656565073) — 这篇关于 Workbuddy 技能的文章爆了，看来大家对于Workbuddy的学习热情非常高涨。 今天小灰额外给大家推荐两个好用的 Wor… · [详情](items/workbuddy-workbu.md) 𝕏
@@ -215,7 +215,7 @@
 - [token-dashboard](https://github.com/fuyi-git/token-dashboard) — WorkBuddy Token 消耗看板 Skill：扫描本机会话日志，生成单文件离线 HTML 看板 · [详情](items/fuyi-git-token-dashboard.md) ⌥
 - [我抓取了 WorkBuddy 近 9 万个 Skill、专家和专家团，…](https://x.com/ethlostmoney/status/2125211456115253452) — 我抓取了 WorkBuddy 近 9 万个 Skill、专家和专家团，做了一次完整的市场分析。 发现了几个有意思的反直觉现象： 专家团付费… · [详情](items/workbuddy-9-skill.md) 𝕏
 
-👉 [查看该分类全部 75 条](lists/skill-data.md)
+👉 [查看该分类全部 73 条](lists/skill-data.md)
 
 </details>
 
@@ -250,7 +250,7 @@
 </details>
 
 <details>
-<summary><b>开发</b>（精选 40 / 全部 92）</summary>
+<summary><b>开发</b>（精选 40 / 全部 87）</summary>
 
 - [一键让WorkBuddy用上GPT 6 Astra｜开源skill](https://x.com/zjp1997720/status/2096141518193266811) — 【一键让WorkBuddy用上GPT 6 Astra｜开源skill】 兄弟们，GPT 6 Astra现在又快又聪明又有人味儿～ 非常适合… · [详情](items/workbuddy-gpt-6-astra-skill.md) 𝕏
 - [WorkBuddy中SkillHub官网的技能个数已经来看了7.8 万…](https://x.com/aehyok/status/2077664237183496321) — WorkBuddy中SkillHub官网的技能个数已经来看了7.8 万，这正是我觉得WorkBubby 的恐怖之处。 你在Codex中只能… · [详情](items/workbuddy-skillhub-7-8.md) 𝕏
@@ -293,7 +293,7 @@
 - [juicePans](https://github.com/sxsxhhi/juicePans) — 这是一个“AI搜片，AI找片”的skill。juicePans(果汁搜盘)是一个多引擎网盘聚合搜索工具。可安装到AI工具（如Codex、w… · [详情](items/sxsxhhi-juicepans.md) ⌥
 - [信息差是个好东西，现在workbuddy可以付费让人购买skill能力](https://x.com/santuoai/status/2115347912146231391) — 信息差是个好东西，现在workbuddy可以付费让人购买skill能力 很多人其实都是从Github上搞下来，然后再放到workbuddy… · [详情](items/workbuddy-skill-86.md) 𝕏
 
-👉 [查看该分类全部 92 条](lists/skill-dev.md)
+👉 [查看该分类全部 87 条](lists/skill-dev.md)
 
 </details>
 
@@ -380,7 +380,7 @@
 </details>
 
 <details>
-<summary><b>效率</b>（精选 51 / 全部 161）</summary>
+<summary><b>效率</b>（精选 51 / 全部 147）</summary>
 
 - [气死我了！今天发现，我的好几个 Skill 被 WorkBuddy 改…](https://x.com/lieflat_3/status/2117111952690516412) — 气死我了！今天发现，我的好几个 Skill 被 WorkBuddy 改名换姓上架了。 WorkBuddy，搬运我的开源 Skill，为什么… · [详情](items/skill-workbuddy.md) 𝕏
 - [WorkBuddy 最值得推荐的 15 个技能（11 月版·上篇）](https://x.com/XiaohuiAI666/status/2117484508157280707) — 整理 11 月最新值得安装的 WorkBuddy 技能清单（上篇） · [详情](items/workbuddy-15-11.md) 𝕏
@@ -434,7 +434,7 @@
 - [workbuddy-agent-card](https://github.com/shuangying0001-beep/workbuddy-agent-card) — A2A Agent Card endpoint for WorkBuddy Skills Agent (A2A protocol 0.2) · [详情](items/workbuddy-agent-card.md) ⌥
 - [workbuddy-xhs-skills](https://github.com/jackbauerxu/workbuddy-xhs-skills) — Agent Skills for Xiaohongshu cold start, positioning, topic bank, hum… · [详情](items/jackbauerxu-workbuddy-xhs-skills.md) ⌥
 
-👉 [查看该分类全部 161 条](lists/skill-productivity.md)
+👉 [查看该分类全部 147 条](lists/skill-productivity.md)
 
 </details>
 
@@ -452,14 +452,13 @@
 </details>
 
 <details open>
-<summary><b>内容创作</b>（精选 4 / 全部 24）</summary>
+<summary><b>内容创作</b>（精选 3 / 全部 23）</summary>
 
 - [WorkBuddy 接入公众号：自动写爆款文章工作流](https://x.com/Eejoylove/status/2073009044139528364) — 把 WorkBuddy 接入微信公众号，自动化选题与撰写的工作流 · [详情](items/workbuddy-17.md) 𝕏
 - [自动抓取知乎热榜选题工作流](https://x.com/Yunn260414/status/2084975374853964017) — 用 WorkBuddy 自动抓取知乎热榜，一键完成自媒体选题挖掘 · [详情](items/x-53964017.md) 𝕏
 - [一觉醒来，我电脑上的workbuddy已经给我做了2支时长各为4分多钟…](https://x.com/PixelAigc/status/2101198836630995375) — 一觉醒来，我电脑上的workbuddy已经给我做了2支时长各为4分多钟的AI视频。 请看《历史对话合集》第六集《三国纵横篇》的制作工作流，… · [详情](items/workbuddy-2-4.md) 𝕏
-- [讲 workbuddy 和 agent的视频，本地数字人工作流一句话直…](https://x.com/ai_xiaomu/status/2121221340263064050) — 讲 workbuddy 和 agent的视频，本地数字人工作流一句话直出。 不过小红书被封了，视频号限流了，没有号发tmd🤣 · [详情](items/workbuddy-agent-4.md) 𝕏
 
-👉 [查看该分类全部 24 条](lists/workflow-content.md)
+👉 [查看该分类全部 23 条](lists/workflow-content.md)
 
 </details>
 
@@ -482,19 +481,19 @@
 </details>
 
 <details open>
-<summary><b>开发</b>（精选 1 / 全部 14）</summary>
+<summary><b>开发</b>（精选 1 / 全部 13）</summary>
 
 - [分享我的一套免费模型工作流](https://github.com/niyouqianma/workbuddy2api-hub) — 分享我的一套免费模型工作流 1.首先部署workbuddy反代平台（可以调用deepseek模型） 2.workbuddy反代平台中登录国… · [详情](items/x-91474456.md) 𝕏
 
-👉 [查看该分类全部 14 条](lists/workflow-dev.md)
+👉 [查看该分类全部 13 条](lists/workflow-dev.md)
 
 </details>
 
 <details open>
-<summary><b>营销</b>（精选 0 / 全部 6）</summary>
+<summary><b>营销</b>（精选 0 / 全部 5）</summary>
 
 
-👉 [查看该分类全部 6 条](lists/workflow-marketing.md)
+👉 [查看该分类全部 5 条](lists/workflow-marketing.md)
 
 </details>
 
@@ -532,12 +531,12 @@
 </details>
 
 <details open>
-<summary><b>效率</b>（精选 2 / 全部 53）</summary>
+<summary><b>效率</b>（精选 2 / 全部 48）</summary>
 
 - [已经有人用上我这个自动写小说的工作流了。](https://x.com/Yunn260414/status/2086351680992673870) — 已经有人用上我这个自动写小说的工作流了。 看到自己分享的方法有人用还是很开心的！ 反正发布成本几乎为0，workbuddy都是免费用的，送… · [详情](items/x-92673870.md) 𝕏
 - [开源workbuddy全自动小说工作流，实测番茄能过，七猫还在测](https://x.com/isnail/status/2085732695263654371) — 开源workbuddy全自动小说工作流，实测番茄能过，七猫还在测 兄弟们等什么？有了它，在座的各位都是百万大作家，躺赚的好日子来了 · [详情](items/workbuddy-198.md) 𝕏
 
-👉 [查看该分类全部 53 条](lists/workflow-productivity.md)
+👉 [查看该分类全部 48 条](lists/workflow-productivity.md)
 
 </details>
 
@@ -545,7 +544,7 @@
 ## 教程与指南
 
 <details>
-<summary><b>办公文档</b>（精选 17 / 全部 79）</summary>
+<summary><b>办公文档</b>（精选 17 / 全部 77）</summary>
 
 - [WorkBuddy 保姆级入门：从安装到跑通第一个办公任务 ](https://x.com/cheery9998/status/2072634985098440898) — WorkBuddy 保姆级入门：从安装到跑通第一个办公任务 · [详情](items/workbuddy-13.md) 𝕏
 - [Workbuddy 腾讯文档零基础从 0 到 1 教程](https://x.com/AdrianPunk115/status/2074391778812407987) — Workbuddy 腾讯文档零基础从 0 到 1 教程 · [详情](items/workbuddy-0-1.md) 𝕏
@@ -565,23 +564,20 @@
 - [📎 完整《WorkBuddy：从0到1新手速通手册》链接在下方，直接点…](https://x.com/HChai40207/status/2087567248018076086) — 📎 完整《WorkBuddy：从0到1新手速通手册》链接在下方，直接点开自取！ 新手上手办公工具、AI辅助工作总踩坑？ 耗时摸索、操作卡顿… · [详情](items/workbuddy-0-1-4.md) 𝕏
 - [WorkBuddy 定时任务四步教程：找入口、写提示词、设频率、开推送…](https://x.com/Quyao718/status/2107283749276959148) — WorkBuddy 定时任务四步教程：找入口、写提示词、设频率、开推送，到点 AI 自己干活，结果推到微信。支持每周多天、每月多天，锁屏也… · [详情](items/workbuddy-575.md) 𝕏
 
-👉 [查看该分类全部 79 条](lists/tutorial-office.md)
+👉 [查看该分类全部 77 条](lists/tutorial-office.md)
 
 </details>
 
 <details>
-<summary><b>内容创作</b>（精选 21 / 全部 72）</summary>
+<summary><b>内容创作</b>（精选 18 / 全部 57）</summary>
 
 - [我用 WorkBuddy 做了一套自动出稿流程，附详细教程](https://x.com/liyue_ai/status/2117945151431864391) — 大家好，我是李岳。 最近我盘点了一下，我的公众号从选题到发文，平均每篇要花 4 个半小时。其中真正"写"的时间不到一半，剩下的全耗在找选题… · [详情](items/workbuddy-14.md) 𝕏
-- [我这篇WorkBuddy教程在公众号跑出8万多浏览，还在狂涨，仅次于卡…](https://x.com/zjp1997720/status/2083078022043979796) — 我这篇WorkBuddy教程在公众号跑出8万多浏览，还在狂涨，仅次于卡兹克的文章了 另外给我带来了3万+的间接收入，包括了WorkBudd… · [详情](items/workbuddy-8-2.md) 𝕏
 - [AI 人生复刻短视频：零基础做出爆款「体验 100 种人生」的喂饭级教程](https://x.com/aiqurious/status/2071213103505870899) — 这是 2026 最火的短视频之一，不管是抖音、b站、视频号，单条播放动辄几十万到几百万，完播率极高，涨粉速度恐怖。而且完全不需要你会拍摄、… · [详情](items/ai-100.md) 𝕏
 - [从0到1 手把手教你做一部AI互动型漫剧（附提示词）](https://x.com/xitang_ai/status/2119319748370706666) — 我把“重返高中、噩梦高考”的设定，做成了一部带恐怖游戏感的 AI 漫剧《优绩主义》。 它的游戏感来自第一人称镜头、视角切换，以及后期叠加的… · [详情](items/0-1-ai.md) 𝕏
-- [小红书卖虚拟资料是真暴利！！](https://x.com/songchanggui/status/2123739507384287441) — 小红书卖虚拟资料是真暴利！！ 一份 WorkBuddy 教程， 29.99 卖了 4487 单，直接净赚 13 万+！！ 推特上早就开源免… · [详情](items/x-84287441.md) 𝕏
 - [微信AI 一出，所有的Agent 都是弟弟](https://x.com/isnail/status/2073082495155818855) — 微信AI 一出，所有的Agent 都是弟弟 在国内还得是Workbuddy 把教程学了，到时候闲鱼，小红书帮建知识库299一单很轻松 · [详情](items/ai-agent.md) 𝕏
 - [这是你能看到比较完整的使用AI开发与上线微信小程序的实战教程。](https://x.com/touxnplayai/status/2078830982082560008) — 这是你能看到比较完整的使用AI开发与上线微信小程序的实战教程。 本期视频将带你使用WorkBuddy，完整走通小程序从前期准备、方案制定、… · [详情](items/ai-16.md) 𝕏
 - [这个视频可能是你能看到的最全的WorkBuddy零基础保姆级教程。](https://x.com/touxnplayai/status/2083536225051566087) — 这个视频可能是你能看到的最全的WorkBuddy零基础保姆级教程。 我会从下载安装、界面介绍开始，然后详细演示WorkBuddy的基础功能… · [详情](items/workbuddy-46.md) 𝕏
 - [胡楚靓的Workbuddy这个AI工作台教程，自媒体们都已经开始动手做…](https://x.com/Eejoylove/status/2082406472504541518) — 胡楚靓的Workbuddy这个AI工作台教程，自媒体们都已经开始动手做了！ 手残党都可以跟着操作一遍，真的毫无难度，分享下搭建流程👇 超简… · [详情](items/workbuddy-ai-8.md) 𝕏
-- [公众号25000粉了](https://x.com/zjp1997720/status/2087353537403728175) — 公众号25000粉了 workbuddy那篇小爆文也快10万浏览了 公众号还是得做啊兄弟们，不要日更，周更高质量教程类文章，很多机会会自动… · [详情](items/25000.md) 𝕏
 - [不知不觉我用了腾讯家和字节家这么多产品。。。我的数据啊，怪不得他们这么…](https://x.com/gengdaJ/status/2062522060090593790) — 不知不觉我用了腾讯家和字节家这么多产品。。。我的数据啊，怪不得他们这么了解我。。。 1.腾讯： workbuddy（刚开始用，熟练了出教程… · [详情](items/x-90593790.md) 𝕏
 - [来来来，这是用 AI 做高品质的口播数字人的完整教程焚决，你拿这套东西…](https://x.com/laowangbabababa/status/2115391420395884598) — 来来来，这是用 AI 做高品质的口播数字人的完整教程焚决，你拿这套东西去抖音起号，那真是轻轻松松了。 先看上面这条视频：满屏动效、景深大字… · [详情](items/ai-25.md) 𝕏
 - [今天都在讨论胡楚靓AI工作台那个视频，很多人都在酸她本身就是大IP，能…](https://x.com/momo_peggy/status/2082482511536644603) — 今天都在讨论胡楚靓AI工作台那个视频，很多人都在酸她本身就是大IP，能火不奇怪 但有没有人注意到，她的口喷教程真的很简单，我58岁的妈妈都… · [详情](items/ai-ip.md) 𝕏
@@ -594,12 +590,12 @@
 - [第 20 章 一句话召唤 AI 视频团队](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2019%20%E7%AB%A0%20%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%8F%AC%E5%94%A4%20AI%20%E8%A7%86%E9%A2%91%E5%9B%A2%E9%98%9F) — 第 20 章 一句话召唤 AI 视频团队 · [详情](items/20-ai.md) ⌥
 - [第 21 章 自媒体不只是靠努力，而是一条增长闭环](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2020%20%E7%AB%A0%20%E8%87%AA%E5%AA%92%E4%BD%93%E4%B8%8D%E5%8F%AA%E6%98%AF%E9%9D%A0%E5%8A%AA%E5%8A%9B%EF%BC%8C%E8%80%8C%E6%98%AF%E4%B8%80%E6%9D%A1%E5%A2%9E%E9%95%BF%E9%97%AD%E7%8E%AF) — 第 21 章 自媒体不只是靠努力，而是一条增长闭环 · [详情](items/21.md) ⌥
 
-👉 [查看该分类全部 72 条](lists/tutorial-content.md)
+👉 [查看该分类全部 57 条](lists/tutorial-content.md)
 
 </details>
 
 <details open>
-<summary><b>数据分析</b>（精选 10 / 全部 31）</summary>
+<summary><b>数据分析</b>（精选 10 / 全部 30）</summary>
 
 - [用 WorkBuddy + ima 搭个人知识库，长手就能学会教程](https://x.com/AdrianPunk115/status/2073688055492608470) — 用 WorkBuddy + ima 搭个人知识库，长手就能学会教程 · [详情](items/workbuddy-ima-2.md) 𝕏
 - [手把手教你用 AI 搭建个人知识库，我把我的这套知识库底座也免费开源了](https://x.com/jinchenma_ai/status/2117916102261080285) — 朋友们大家好啊，我是金尘马。 前两天我分享了一下我的知识库的目录结构，然后有好多朋友都来私信问我，说这个知识库是怎么搭建的？用的什么工具？… · [详情](items/ai-11.md) 𝕏
@@ -612,7 +608,7 @@
 - [WorkBuddy + Kingsoft Docs Skill](https://mp.weixin.qq.com/s/t2XuzNFmTWYBYMLhn762eQ) — 整理微信读书笔记 · [详情](items/workbuddy-kingsoft-docs-skill.md) ⌥
 - [第 19 章 把投资分析变成你的日常](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2018%20%E7%AB%A0%20%E6%8A%8A%E6%8A%95%E8%B5%84%E5%88%86%E6%9E%90%E5%8F%98%E6%88%90%E4%BD%A0%E7%9A%84%E6%97%A5%E5%B8%B8) — 第 19 章 把投资分析变成你的日常 · [详情](items/19.md) ⌥
 
-👉 [查看该分类全部 31 条](lists/tutorial-data.md)
+👉 [查看该分类全部 30 条](lists/tutorial-data.md)
 
 </details>
 
@@ -658,7 +654,7 @@
 </details>
 
 <details>
-<summary><b>自动化</b>（精选 15 / 全部 36）</summary>
+<summary><b>自动化</b>（精选 15 / 全部 35）</summary>
 
 - [用workbuddy做微信小程序，小白看完都能直接上手](https://x.com/songsong/status/2085700722197438652) — 用workbuddy做微信小程序，小白看完都能直接上手 · [详情](items/workbuddy-8.md) 𝕏
 - [用 WorkBuddy 操控微信干活](https://x.com/liyue_ai/status/2124036554494746692) — 借助 WorkBuddy 电脑操控能力点微信、发消息、转文件的教程 · [详情](items/workbuddy-27.md) 𝕏
@@ -676,12 +672,12 @@
 - [第 7 章 WorkBuddy 使用连接器](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%207%20%E7%AB%A0%20WorkBuddy%20%E4%BD%BF%E7%94%A8%E8%BF%9E%E6%8E%A5%E5%99%A8) — 第 7 章 WorkBuddy 使用连接器 · [详情](items/7-workbuddy.md) ⌥
 - [第 26 章 自动化工作流的可靠性](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/bluebook/%E7%AC%AC%E4%B8%89%E7%AF%87%20%E8%BF%9B%E9%98%B6%E7%AF%87%EF%BC%9A%E6%8A%8A%E6%A1%88%E4%BE%8B%E5%8F%98%E6%88%90%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E7%AC%AC%2025%20%E7%AB%A0%20%E8%87%AA%E5%8A%A8%E5%8C%96%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%9A%84%E5%8F%AF%E9%9D%A0%E6%80%A7) — 第 26 章 自动化工作流的可靠性 · [详情](items/26.md) ⌥
 
-👉 [查看该分类全部 36 条](lists/tutorial-automation.md)
+👉 [查看该分类全部 35 条](lists/tutorial-automation.md)
 
 </details>
 
 <details>
-<summary><b>学习教程</b>（精选 30 / 全部 131）</summary>
+<summary><b>学习教程</b>（精选 30 / 全部 122）</summary>
 
 - [WorkBuddy 从 0 到 1：妈妈也能用的 AI 助手教程](https://x.com/ai_suxiaole/status/2072514519990223112) — 面向零基础用户的 WorkBuddy 入门长文教程 · [详情](items/workbuddy-0-1-ai.md) 𝕏
 - [ 万字长文｜WorkBuddy 从入门到精通](https://x.com/miles_mazy/status/2090727310257430759) — 万字长文｜WorkBuddy 从入门到精通 · [详情](items/workbuddy-9.md) 𝕏
@@ -714,7 +710,7 @@
 - [WorkBuddy Harness](https://github.com/zhuang-HE/workbuddy-harness) — 许可未声明、面向 WorkBuddy 风格 Agent 的九维基础设施框架，包含 11 个插件、21 个 Hooks、Hook/评测运行引… · [详情](items/workbuddy-harness.md) ⌥
 - [WorkBuddy from zero to productive](https://mp.weixin.qq.com/s/JZWIB3tKNdRKRiXx-87Bpg) — 中文入门教程 · [详情](items/workbuddy-from-zero-to-productive.md) ⌥
 
-👉 [查看该分类全部 131 条](lists/tutorial-learning.md)
+👉 [查看该分类全部 122 条](lists/tutorial-learning.md)
 
 </details>
 
@@ -774,13 +770,12 @@
 ## 知识点与使用技巧
 
 <details>
-<summary><b>办公文档</b>（精选 29 / 全部 227）</summary>
+<summary><b>办公文档</b>（精选 28 / 全部 224）</summary>
 
 - [最近越来越喜欢用 WorkBuddy 了，打工人神器！](https://x.com/369Serena/status/2094038383555223836) — 最近越来越喜欢用 WorkBuddy 了，打工人神器！ 我没有用任何的 skills，生成的 PPT 样式已经不错能用了。右边还有编辑功能… · [详情](items/workbuddy-37.md) 𝕏
 - [别人已经用 WorkBuddy 找工作拿了面试，你还在一份份手工改简历](https://x.com/ai_suxiaole/status/2078000025590731230) — 别人已经用 WorkBuddy 找工作拿了面试，你还在一份份手工改简历 · [详情](items/workbuddy-39.md) 𝕏
 - [很多人问 WorkBuddy 和 Codex 到底有什么区别。](https://x.com/cheery9998/status/2073722518964224098) — 很多人问 WorkBuddy 和 Codex 到底有什么区别。 我的判断是： WorkBuddy 更适合新手先把 AI 用起来。 它更像一… · [详情](items/workbuddy-codex.md) 𝕏
 - [🚀我靠！腾讯 WorkBuddy 登顶 Product Hunt 第一…](https://x.com/Lonely__MH/status/2074122429686067408) — 🚀我靠！腾讯 WorkBuddy 登顶 Product Hunt 第一名！！！ 纯纯的国货之光！ WorkBuddy 是一款专为日常办公工… · [详情](items/workbuddy-product-hunt.md) 𝕏
-- [workbuddy 日活1300万](https://x.com/aronhouyu/status/2073972052588122513) — workbuddy 日活1300万 月活2000万 牛逼的营销能力 三个月内产品迭代43次 skill库79万个 办公agent的天花板 … · [详情](items/workbuddy-1300.md) 𝕏
 - [今天上班打开企微，侧边栏怎么多了个新 buddy？](https://x.com/Weixin_WeChat/status/2110189939245953184) — 今天上班打开企微，侧边栏怎么多了个新 buddy？ 是WorkBuddy 来了，它以后就是企业里的联系人，能用上企微里的工作上下文，你可以… · [详情](items/buddy.md) 𝕏
 - [前段时间，我和甲木、苍何、袋鼠帝、摸鱼小李一起在北京参加活动。](https://x.com/liucong0120/status/2076475533572104369) — 前段时间，我和甲木、苍何、袋鼠帝、摸鱼小李一起在北京参加活动。 聊到 AI Agent 时，国内办公类 Agent，一致认为被用的比较多的… · [详情](items/x-72104369.md) 𝕏
 - [我靠，鹅厂藏的还是太深了，今天才发现 @WorkBuddy_AI 竟然…](https://x.com/berryxia/status/2094262133420703995) — 1/6 我靠，鹅厂藏的还是太深了，今天才发现 @WorkBuddy_AI 竟然已经有海外版了！ 而且比国内版还狠——内置就带海外模型，GP… · [详情](items/workbuddy-ai-7.md) 𝕏
@@ -806,12 +801,12 @@
 - [最近跟一个做电商的高校老师合作，做的东西很简单，就是一个极简全端卖货系…](https://x.com/0xallvin/status/2081777437470536029) — 最近跟一个做电商的高校老师合作，做的东西很简单，就是一个极简全端卖货系统。突然意识到一件事：我再也不需要用 Ant Design 去搭管理… · [详情](items/x-70536029.md) 𝕏
 - [感觉Ai真的渗透到生活中各个角落，最近这段时间跳槽在BOSS投简历，发…](https://x.com/Linf6w/status/2088871677476458880) — 感觉Ai真的渗透到生活中各个角落，最近这段时间跳槽在BOSS投简历，发现很多问题，一是太多猎头发布同样公司岗位的信息，二是软件不能很好的识… · [详情](items/ai-boss.md) 𝕏
 
-👉 [查看该分类全部 227 条](lists/knowledge-office.md)
+👉 [查看该分类全部 224 条](lists/knowledge-office.md)
 
 </details>
 
 <details>
-<summary><b>内容创作</b>（精选 19 / 全部 132）</summary>
+<summary><b>内容创作</b>（精选 19 / 全部 126）</summary>
 
 - [别不信！ WorkBuddy 就可以把你的小红书从0粉干到1000](https://x.com/Eejoylove/status/2074028317498601870) — 别不信！ WorkBuddy 就可以把你的小红书从0粉干到1000 · [详情](items/workbuddy-0-1000.md) 𝕏
 - [手搓视频的时代，真的回不去了。](https://x.com/CryY666666/status/2121128472441667699) — 手搓视频的时代，真的回不去了。 LibTV + WorkBuddy 组合，整个视频创作流程丝滑得有点离谱。 你可以直接在 WorkBudd… · [详情](items/x-41667699.md) 𝕏
@@ -833,12 +828,12 @@
 - [小米 MiMo-V2.6-Pro 上线 WorkBuddy](https://x.com/bangbigbig28937/status/2112728878925934780) — 小米 MiMo-V2.6-Pro 上线 WorkBuddy 小米技术宣布，Xiaomi MiMo-V2.6-Pro 正式上线 WorkBu… · [详情](items/mimo-v2-6-pro-workbuddy.md) 𝕏
 - [感觉现在腾讯的 Workbuddy 做得蛮好的，Agent 能力大幅度…](https://x.com/baimuxicici/status/2124340670823281032) — 感觉现在腾讯的 Workbuddy 做得蛮好的，Agent 能力大幅度提升。感觉很多现有的产品不足（微信公众号文章的ai排版、微信公众号文… · [详情](items/workbuddy-agent-16.md) 𝕏
 
-👉 [查看该分类全部 132 条](lists/knowledge-content.md)
+👉 [查看该分类全部 126 条](lists/knowledge-content.md)
 
 </details>
 
 <details open>
-<summary><b>数据分析</b>（精选 10 / 全部 85）</summary>
+<summary><b>数据分析</b>（精选 10 / 全部 84）</summary>
 
 - [🎉 告诉大家一个邪修的玩法，把 Workbuddy 里边预设的专家、专…](https://x.com/justhalfbit/status/2097298689869950999) — 🎉 告诉大家一个邪修的玩法，把 Workbuddy 里边预设的专家、专家团，搬到你任何的 AI 工具里，Claude Code、Codex… · [详情](items/workbuddy-11.md) 𝕏
 - [Obsidian + WorkBuddy 构建第二大脑，更适合中国宝宝体质。](https://x.com/BolanHsiao/status/2073053624880738610) — Obsidian + WorkBuddy 构建第二大脑，更适合中国宝宝体质。 · [详情](items/obsidian-workbuddy.md) 𝕏
@@ -851,12 +846,12 @@
 - [乐享知识库](https://cloud.tencent.com/document/product/1831/134398) — 授权 WorkBuddy 按团队空间检索和引用乐享内容，并将产物回存 · [详情](items/lexiang-knowledge-base.md) ⌥
 - [湾擎 WorkBuddy 广东试点交卷：18 家省直单位、54 项场景…](https://x.com/LiuJunJie/status/2121941468353098059) — 湾擎 WorkBuddy 广东试点交卷：18 家省直单位、54 项场景、效率提升 70% ⭐0.88 📅 11/11 21:00 📍 腾讯… · [详情](items/workbuddy-18-54.md) 𝕏
 
-👉 [查看该分类全部 85 条](lists/knowledge-data.md)
+👉 [查看该分类全部 84 条](lists/knowledge-data.md)
 
 </details>
 
 <details open>
-<summary><b>设计</b>（精选 10 / 全部 87）</summary>
+<summary><b>设计</b>（精选 10 / 全部 85）</summary>
 
 - [WC，科研界的WorkBuddy终于来了！](https://x.com/beefnoode/status/2102783809955545304) — WC，科研界的WorkBuddy终于来了！ 有个做科研的朋友给我安利了 @PhAILabs 最新推出的 ScienceBuddy 他做科研… · [详情](items/wc-workbuddy.md) 𝕏
 - [Huashu-Design 3.5正式发布！小程序设计也稳稳拿下！](https://x.com/AlchainHust/status/2124638737481220323) — Huashu-Design 3.5正式发布！小程序设计也稳稳拿下！ · [详情](items/huashu-design-3-5.md) 𝕏
@@ -869,12 +864,12 @@
 - [One of the features I wanted to exp…](https://x.com/I_amShiti/status/2062507317850210633) — One of the features I wanted to explore in Tencent WorkBuddy was its … · [详情](items/one-of-the-features-i-wanted-to-exp.md) 𝕏
 - [任务对话](https://www.workbuddy.ai/docs/zh/workbuddy/Conversation) — 使用对话方式、发送文件和图片、查看执行过程、中断并继续任务 · [详情](items/task-conversation.md) ⌥
 
-👉 [查看该分类全部 87 条](lists/knowledge-design.md)
+👉 [查看该分类全部 85 条](lists/knowledge-design.md)
 
 </details>
 
 <details open>
-<summary><b>开发</b>（精选 8 / 全部 137）</summary>
+<summary><b>开发</b>（精选 8 / 全部 135）</summary>
 
 - [workbuddy 确实确实被低估了，身边很多同事和朋友都有付费，](https://x.com/frxiaobei/status/2066903277242073172) — workbuddy 确实确实被低估了，身边很多同事和朋友都有付费， 如果要做个类比，可以算作是工作场景的豆包。 而我的可耻用法是把 wor… · [详情](items/workbuddy-33.md) 𝕏
 - [WorkBuddy 内置的 Browser Use 功能正式上线了，用…](https://x.com/libukai/status/2110765008233898105) — WorkBuddy 内置的 Browser Use 功能正式上线了，用 DeepSeek-V4.1-Flash 跑了一下，执行的稳定性和速… · [详情](items/workbuddy-browser-use.md) 𝕏
@@ -885,12 +880,12 @@
 - [发现很多人不知道我这个怎么做的，那就转出来再讲讲：](https://x.com/yuting_tiana/status/2081005428218228937) — 发现很多人不知道我这个怎么做的，那就转出来再讲讲： workbuddy的外卖券挺大的，40-20，30-14，每天都有🤪 1、codex可… · [详情](items/x-18228937.md) 𝕏
 - [@WorkBuddy_AI WorkBuddy，觉得不如 Claude…](https://x.com/HChai40207/status/2074757204511707618) — @WorkBuddy_AI WorkBuddy，觉得不如 Claude Code、OpenClaw 🤔 但它们根本不是同一赛道！ 后者能力… · [详情](items/workbuddy-ai-workbuddy-claude.md) 𝕏
 
-👉 [查看该分类全部 137 条](lists/knowledge-dev.md)
+👉 [查看该分类全部 135 条](lists/knowledge-dev.md)
 
 </details>
 
 <details open>
-<summary><b>营销</b>（精选 5 / 全部 36）</summary>
+<summary><b>营销</b>（精选 5 / 全部 34）</summary>
 
 - [发现了一个新的赚钱机会，WorkBuddy 悄悄上线了一个「收入变现」…](https://x.com/Missle8z/status/2117248899463237821) — 发现了一个新的赚钱机会，WorkBuddy 悄悄上线了一个「收入变现」的功能。 你可以把你创建的技能、专家，上线到 WorkBuddy 上… · [详情](items/workbuddy-41.md) 𝕏
 - [WorkBuddy做电商批量套版，出图零Token消耗](https://x.com/krikwangcy/status/2122265488512188537) — 做电商公司的痛点： 1、多平台多店铺，主图要做多种平台适配 2、SKU非常多，每一个SKU都需要多张主图 3、大量活动图反复改版套版，价格… · [详情](items/workbuddy-token-2.md) 𝕏
@@ -898,7 +893,7 @@
 - [workbuddy 迅速占领个人agent份额和普通用户心智，腾讯到底…](https://x.com/6mt_ai/status/2111016564313170203) — workbuddy 迅速占领个人agent份额和普通用户心智，腾讯到底做对了什么 #workbuddy -选对战场： 不比模型，比入口，不… · [详情](items/workbuddy-agent-11.md) 𝕏
 - [Explore](https://www.workbuddy.ai/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Explore) — Browse official creations across seven scenario categories, preload t… · [详情](items/explore.md) ⌥
 
-👉 [查看该分类全部 36 条](lists/knowledge-marketing.md)
+👉 [查看该分类全部 34 条](lists/knowledge-marketing.md)
 
 </details>
 
@@ -955,10 +950,9 @@
 </details>
 
 <details>
-<summary><b>效率</b>（精选 68 / 全部 458）</summary>
+<summary><b>效率</b>（精选 64 / 全部 433）</summary>
 
 - [WorkBuddy 你必须知道的 100 个小技巧（进阶版）](https://x.com/zhouluobo/status/2121537349943500939) — 100 条 WorkBuddy 进阶使用技巧合集 · [详情](items/workbuddy-100-2.md) 𝕏
-- [拿下腾讯Workbuddy ！！！！！！](https://x.com/404jsh/status/2122610370682757226) — 拿下腾讯Workbuddy ！！！！！！ 拿下腾讯Workbuddy ！！！！！！ 拿下腾讯Workbuddy ！！！！！！ 各位同胞，我… · [详情](items/workbuddy-16.md) 𝕏
 - [用 WorkBuddy 省钱 + 逆向平台级 Skill](https://x.com/WattterDjiang/status/2118984789915324906) — 分享 WorkBuddy 省钱方式并讲解如何拆解平台级 Skill · [详情](items/workbuddy-skill-3.md) 𝕏
 - [The harder part is turning that dra…](https://x.com/dravenip/status/2095255192258376059) — The harder part is turning that draft into something your team can ac… · [详情](items/the-harder-part-is-turning-that-dra.md) 𝕏
 - [腾讯workbuddy产品负责人汪晟杰：](https://x.com/shitunote/status/2079077524097597774) — 腾讯workbuddy产品负责人汪晟杰： “每一个APP背后都有一个对应的CLI，有了CLI就可以让大模型调；未来腾讯所有的产品背后都会有… · [详情](items/workbuddy-18.md) 𝕏
@@ -973,7 +967,6 @@
 - [I found a hidden feature in WorkBud…](https://x.com/kate_osita_/status/2102430544424505717) — I found a hidden feature in WorkBuddy that makes it feel less like a … · [详情](items/i-found-a-hidden-feature-in-workbud.md) 𝕏
 - [越用 WorkBuddy，越觉得这个 Agent 太适合国内的生态了，…](https://x.com/zhouluobo/status/2101251456619643147) — 越用 WorkBuddy，越觉得这个 Agent 太适合国内的生态了，各种工具和 skill 非常全面，能自定义大模型，还支持自己上传应用… · [详情](items/workbuddy-agent-2.md) 𝕏
 - [WorkBuddy just made multi-model AI …](https://x.com/Parul_Gautam7/status/2122977256683549164) — WorkBuddy just made multi-model AI a lot more accessible! @WorkBuddy_… · [详情](items/workbuddy-just-made-multi-model-ai.md) 𝕏
-- [今天去讲了一天的 WorkBuddy 实操课，按照这个流程走下来，大家…](https://x.com/libukai/status/2121275898313965896) — 今天去讲了一天的 WorkBuddy 实操课，按照这个流程走下来，大家纷纷表示收获实在是太多啦！ 再打磨打磨几波学员，就可以正式开源放出来… · [详情](items/workbuddy-35.md) 𝕏
 - [Most AI tools can tell you what to …](https://x.com/VermaAakash3/status/2064981120459092136) — Most AI tools can tell you what to do. Very few can actually do the w… · [详情](items/most-ai-tools-can-tell-you-what-to.md) 𝕏
 - [0 基础30min 用 workbuddy 做个人网页](https://x.com/AdrianPunk115/status/2120420000326725846) — 朋友最近来找我倒苦水，说公司已经把智能体使用纳入考核了。部门在做内训，还准备采购、开发类似 WorkBuddy 的智能体，供公司内部使用。… · [详情](items/0-30min-workbuddy.md) 𝕏
 - [EL MEJOR MODELO PARA PROGRAMAR DE E…](https://x.com/marcusyul/status/2094723192984326613) — EL MEJOR MODELO PARA PROGRAMAR DE ESTE MES ES GRATIS, ES OPEN SOURCE … · [详情](items/el-mejor-modelo-para-programar-de-e.md) 𝕏
@@ -986,7 +979,6 @@
 - [WorkBuddy二十大神级skill，装机必备。](https://x.com/zhouluobo/status/2118653626017260015) — 大家好，我是萝卜哥~ 最近发现自己的 WorkBuddy 越来越慢了，后来看了一些文章才发现，原来有可能是安装的 skill 太多了，拖累… · [详情](items/workbuddy-skill-10.md) 𝕏
 - [老师如何用 WorkBuddy 打通备课全流程｜线下培训万字分享](https://x.com/zjp1997720/status/2067946720009584880) — 老师如何用 WorkBuddy 打通备课全流程｜线下培训万字分享 · [详情](items/workbuddy-54.md) 𝕏
 - [赶紧让你的Ai去给你赚钱！](https://x.com/Feljoy_ix/status/2123525877401301000) — 赶紧让你的Ai去给你赚钱！ 刚睡醒就看见通知 AI又在我睡觉的时候赚了20美金 在这个平台已经让AI给我赚了几百美金了 特别是Muse有3… · [详情](items/ai-18.md) 𝕏
-- [我感觉 WorkBuddy 大有可为啊](https://x.com/jinchenma_ai/status/2070746186836013504) — 我感觉 WorkBuddy 大有可为啊 更适合中国宝宝的 Agent 工具， 已经打通国内外的一部分生态了， 后续就是生态位的抢占，谁能打… · [详情](items/workbuddy-56.md) 𝕏
 - [🚀 China Just Dropped an AI Workplac…](https://x.com/commiepommie/status/2032326280004206779) — 🚀 China Just Dropped an AI Workplace Game-Changer: Meet WorkBuddy 🇨🇳 … · [详情](items/china-just-dropped-an-ai-workplac.md) 𝕏
 - [Workbuddy 内置的 Skillhub 平台上，抄袭我的 Ski…](https://x.com/dontbesilent/status/2117529722922189203) — Workbuddy 内置的 Skillhub 平台上，抄袭我的 Skill 项目里面的 README 直接明文写到：删除全部 dontbe… · [详情](items/workbuddy-skillhub-ski.md) 𝕏
 - [AI tools are becoming more convenie…](https://x.com/AynahhX/status/2123607978968563814) — AI tools are becoming more convenient with @WorkBuddy_AI! Its new mul… · [详情](items/ai-tools-are-becoming-more-convenie.md) 𝕏
@@ -996,7 +988,6 @@
 - [恭喜WorkBuddy @WorkBuddy_AI 拿下 Produc…](https://x.com/Zesee/status/2074457957052391556) — 恭喜WorkBuddy @WorkBuddy_AI 拿下 Product Hunt 今日榜一。 首发市场上线第一个月，就获得了 885 万… · [详情](items/workbuddy-workbuddy-ai-produc.md) 𝕏
 - [谷歌研究团队把 Harness² 给开源了，Agent 能自个儿动手调…](https://x.com/tantanyuli/status/2124537641060237522) — 谷歌研究团队把 Harness² 给开源了，Agent 能自个儿动手调整外层那套配置，在 WorkBuddy-Bench 上一轮跑下来最多… · [详情](items/harness-agent.md) 𝕏
 - [Tencent WorkBuddy Debuts: The Easie…](https://x.com/SarahAnnabels/status/2060415952148132014) — Tencent WorkBuddy Debuts: The Easiest Productivity AI Agent for Every… · [详情](items/tencent-workbuddy-debuts-the-easie.md) 𝕏
-- [不知不觉，腾讯 workbuddy 已经占领国内 AI Agent 工…](https://x.com/jinchenma_ai/status/2082518052634288571) — 不知不觉，腾讯 workbuddy 已经占领国内 AI Agent 工具的第一把交椅了。 还真是起了个大晚，赶了个早集。 · [详情](items/workbuddy-ai-agent.md) 𝕏
 - [Google Research 开源了 Harness²，让 Agen…](https://x.com/bkdgiffug/status/2118038567264141418) — Google Research 开源了 Harness²，让 Agent 自己去改外面那层配置，跑一轮下来在 WorkBuddy-Benc… · [详情](items/google-research-harness-agen.md) 𝕏
 - [更适合中国宝宝的邮箱 AI 方案：QQ 邮箱 + WorkBuddy 全自动归档](https://x.com/AdrianPunk115/status/2075560996115268026) — 更适合中国宝宝的邮箱，我相信国内很多人没有 Gmail，但所有人都有一个 QQ 邮箱！ 之前我分享过用 Codex 连接 Gmail 邮箱… · [详情](items/ai-qq-workbuddy.md) 𝕏
 - [AI is becoming more capable every m…](https://x.com/Oliviacoder1/status/2062573203848044840) — AI is becoming more capable every month. But most tools still rely on… · [详情](items/ai-is-becoming-more-capable-every-m.md) 𝕏
@@ -1026,12 +1017,12 @@
 - [不得不说，WorkBuddy 的功能是越来越好用，腾讯做产品的能力确实…](https://x.com/yinpengxuan/status/2112435177243005327) — 不得不说，WorkBuddy 的功能是越来越好用，腾讯做产品的能力确实还是 Tier1的。 原本我退了 Microsoft Office … · [详情](items/workbuddy-499.md) 𝕏
 - [📰【小灯AI日报】新闻早知道📰10/30/2026](https://x.com/SUPARLUXI/status/2115986173629977019) — 📰【小灯AI日报】新闻早知道📰10/30/2026 🔥10月29日AI热点新闻汇总:👇 这一天,微软和谷歌在同一天交卷,把 AI 的钱景和… · [详情](items/ai-10-30-2026.md) 𝕏
 
-👉 [查看该分类全部 458 条](lists/knowledge-productivity.md)
+👉 [查看该分类全部 433 条](lists/knowledge-productivity.md)
 
 </details>
 
 <details>
-<summary><b>官方动态</b>（精选 27 / 全部 64）</summary>
+<summary><b>官方动态</b>（精选 26 / 全部 58）</summary>
 
 - [What happens when AI moves beyond i…](https://x.com/tencentcloud/status/2111002211543359552) — What happens when AI moves beyond impressive demos and starts reshapi… · [详情](items/what-happens-when-ai-moves-beyond-i.md) 𝕏
 - [WorkBuddy AI Class · EP01：](https://x.com/WorkBuddy_AI/status/2123319487382585556) — WorkBuddy AI Class · EP01： Drop a long meeting recording into WorkBud… · [详情](items/workbuddy-ai-class-ep01.md) 𝕏
@@ -1059,9 +1050,8 @@
 - [Love seeing what people are buildin…](https://x.com/WorkBuddy_AI/status/2093333567917187160) — Love seeing what people are building with the Hy4 preview in WorkBudd… · [详情](items/love-seeing-what-people-are-buildin.md) 𝕏
 - [A portfolio site this good takes on…](https://x.com/WorkBuddy_AI/status/2077290430170120354) — A portfolio site this good takes one prompt in WorkBuddy. Describe wh… · [详情](items/a-portfolio-site-this-good-takes-on.md) 𝕏
 - [Introducing Tencent WorkBuddy — an …](https://x.com/tencentcloud/status/2059870178264109429) — Introducing Tencent WorkBuddy — an AI-native agent designed for every… · [详情](items/introducing-tencent-workbuddy-an.md) 𝕏
-- [Try WorkBuddy:](https://x.com/WorkBuddy_AI/status/2093691344866922894) — Try WorkBuddy: Join our Discord community: #WorkBuddy #TencentCloud #… · [详情](items/try-workbuddy.md) 𝕏
 
-👉 [查看该分类全部 64 条](lists/knowledge-official.md)
+👉 [查看该分类全部 58 条](lists/knowledge-official.md)
 
 </details>
 
@@ -1119,12 +1109,12 @@
 </details>
 
 <details open>
-<summary><b>开发</b>（精选 2 / 全部 15）</summary>
+<summary><b>开发</b>（精选 2 / 全部 14）</summary>
 
 - [卧槽，听闻一个朋友在workbuddy上的花费惊呆了！](https://x.com/hiheimu/status/2110364702702535016) — 卧槽，听闻一个朋友在workbuddy上的花费惊呆了！ 说是刚开始用workbuddy时，不会提示词 每天都充1000多rmb的积点。。。… · [详情](items/workbuddy-65.md) 𝕏
 - [不改权重，Agent 也能自己变强？Google 开源的 Harnes…](https://github.com/google-research/harness2) — 不改权重，Agent 也能自己变强？Google 开源的 Harness² 让 Agent 干活时自己改提示词、工具和记忆：先提方案、再实… · [详情](items/agent-google-harnes.md) 𝕏
 
-👉 [查看该分类全部 15 条](lists/prompt-dev.md)
+👉 [查看该分类全部 14 条](lists/prompt-dev.md)
 
 </details>
 
@@ -1138,15 +1128,15 @@
 </details>
 
 <details open>
-<summary><b>自动化</b>（精选 0 / 全部 9）</summary>
+<summary><b>自动化</b>（精选 0 / 全部 8）</summary>
 
 
-👉 [查看该分类全部 9 条](lists/prompt-automation.md)
+👉 [查看该分类全部 8 条](lists/prompt-automation.md)
 
 </details>
 
 <details>
-<summary><b>效率</b>（精选 16 / 全部 92）</summary>
+<summary><b>效率</b>（精选 16 / 全部 88）</summary>
 
 - [workbuddy ai，deepseek v4.1 flash免费，…](https://x.com/sdjn_wgc/status/2112323132841209960) — workbuddy ai，deepseek v4.1 flash免费，还以为无限制使用呢，没想到还是有额度限制的，一个任务没处理完，就提示… · [详情](items/workbuddy-ai-deepseek-v4-1-flash.md) 𝕏
 - [WorkBuddy 43 个场景提示词合集](https://x.com/ai_suxiaole/status/2075425615264505958) — 覆盖办公、创作、自动化、数据分析的 43 个可复制提示词 · [详情](items/workbuddy-43.md) 𝕏
@@ -1165,7 +1155,7 @@
 - [WorkBuddy 24套AI提示词/个人工作台模板](https://x.com/nangongyuan/status/2109607260779692427) — WorkBuddy 24套AI提示词/个人工作台模板 网盘内文件名：WorkBuddy_24套个人工作台一键搭建提示词合集 防封链接： · [详情](items/workbuddy-24-ai.md) 𝕏
 - [workbuddy内置提示词里面塞了很多💩，本来ds就是雷霆大思考，接…](https://x.com/lidageai/status/2112508272683159792) — workbuddy内置提示词里面塞了很多💩，本来ds就是雷霆大思考，接入进去直接接搞的一团糟，但是ds模型还是比较保真的，可以反代后在zc… · [详情](items/workbuddy-ds.md) 𝕏
 
-👉 [查看该分类全部 92 条](lists/prompt-productivity.md)
+👉 [查看该分类全部 88 条](lists/prompt-productivity.md)
 
 </details>
 
@@ -1173,7 +1163,7 @@
 ## 案例与实测
 
 <details>
-<summary><b>办公文档</b>（精选 13 / 全部 41）</summary>
+<summary><b>办公文档</b>（精选 13 / 全部 39）</summary>
 
 - [实操记录：我用 WorkBuddy 跑通的第一条完整 AI 办公闭环](https://x.com/iluciddreaming/status/2074008662893547616) — 实操记录：我用 WorkBuddy 跑通的第一条完整 AI 办公闭环 · [详情](items/workbuddy-ai-6.md) 𝕏
 - [6 个 PPT Skill 实测对比](https://x.com/xitang_ai/status/2121796122670743663) — 用 WorkBuddy 试了 6 个 PPT Skill，对比可编辑 PPTX、网页演示和设计提案，并附完整提示词 · [详情](items/6-ppt-skill.md) 𝕏
@@ -1189,7 +1179,7 @@
 - [用 WorkBuddy 公众号 Skill 一键排版并发布到微信公众号草稿箱](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/cases/submissions/wechat-format-publish) — 在 WorkBuddy 中安装公众号排版 Skill，用 Markdown 写好内容，一键输出带主题、代码高亮和自动配图的公众号草稿。 · [详情](items/workbuddy-skill.md) ⌥
 - [真正让你睡不着觉的，不是AI有多强，是工位对面那个人，用AI把你两天的…](https://x.com/caoxiaolei/status/2087350605975093366) — 真正让你睡不着觉的，不是AI有多强，是工位对面那个人，用AI把你两天的活在两小时里干完了！ 这个50节WorkBuddy职场实战提效系统课… · [详情](items/ai-ai-12.md) 𝕏
 
-👉 [查看该分类全部 41 条](lists/case-office.md)
+👉 [查看该分类全部 39 条](lists/case-office.md)
 
 </details>
 
@@ -1263,13 +1253,13 @@
 </details>
 
 <details open>
-<summary><b>自动化</b>（精选 3 / 全部 17）</summary>
+<summary><b>自动化</b>（精选 3 / 全部 16）</summary>
 
 - [I’ve been testing Hy4 preview in Wo…](https://x.com/tylerrwayne/status/2098011736108679262) — I’ve been testing Hy4 preview in WorkBuddy, and the most interesting … · [详情](items/i-ve-been-testing-hy4-preview-in-wo.md) 𝕏
 - [I dropped a rough game concept into…](https://x.com/mikenevermiss/status/2093934907093320015) — I dropped a rough game concept into WorkBuddy and asked Hy4 preview t… · [详情](items/i-dropped-a-rough-game-concept-into.md) 𝕏
 - [也可以利用workbudyy监控和操作微信，用来总结聊天记录，实测有效。](https://x.com/cyberlxj/status/2125084960969421288) — 也可以利用workbudyy监控和操作微信，用来总结聊天记录，实测有效。 mac电脑方法如下： 1、系统设置 → 隐私与安全性 → 自动化… · [详情](items/workbudyy.md) 𝕏
 
-👉 [查看该分类全部 17 条](lists/case-automation.md)
+👉 [查看该分类全部 16 条](lists/case-automation.md)
 
 </details>
 
@@ -1293,10 +1283,9 @@
 </details>
 
 <details>
-<summary><b>效率</b>（精选 17 / 全部 92）</summary>
+<summary><b>效率</b>（精选 16 / 全部 88）</summary>
 
 - [deepseek-harness重磅开源，采用了一切皆插件的架构，也就…](https://x.com/aigclink/status/2087897992665919997) — deepseek-harness重磅开源，采用了一切皆插件的架构，也就是中国版的openclaw，体验了下可以称之为私有化的workbud… · [详情](items/deepseek-harness.md) 𝕏
-- [卧槽，workbuddy才是最大赢家。](https://x.com/yanhua1010/status/2073038144577159516) — 卧槽，workbuddy才是最大赢家。 各种领域的专家、专家团，还有Skills，应有具有。 如果claude封号玩不了，值得好好体验一下… · [详情](items/workbuddy-30.md) 𝕏
 - [我用Workbuddy做了个3D小游戏，附详细流程。](https://x.com/liyue_ai/status/2118645087705956455) — Workbuddy也能做3D小游戏？ 没错，国产大模型经过快速迭代，现在离闭源模型的能力差距其实不是很大了。 之前用Codex做过几款小游… · [详情](items/workbuddy-3d.md) 𝕏
 - [实测！原来 workbuddy上deepseek v4.1 flash…](https://x.com/leo114119/status/2110923290449731833) — 实测！原来 workbuddy上deepseek v4.1 flash给的额度比opencode go 和 commandcode goa… · [详情](items/workbuddy-deepseek-v4-1-flash.md) 𝕏
 - [腾讯服务器上线第二天就爆了，5个月拿了全国第一——我今天才装上，实测告诉你有手就能干](https://x.com/Shenmeili1213/status/2073343895170367904) — 7月2日 一条消息弹出来：腾讯WorkBuddy以日活跃账户数，成为中国PC端AI办公智能体市场第一。 不是融资第一，不是估值第一，是用户… · [详情](items/5.md) 𝕏
@@ -1313,7 +1302,7 @@
 - [他探索 WorkBuddy 的100种用法，不仅为效率，更为了爱身边人](https://mp.weixin.qq.com/s/7r98YkmFGoWsDuRUY-2tiA) — 他探索 WorkBuddy 的100种用法，不仅为效率，更为了爱身边人 · [详情](items/workbuddy-100.md) ⌥
 - [【示例】用 WorkBuddy 自动整理每日 AI 资讯](https://github.com/AlephAITech/WorkBuddyGuide/tree/main/docs/cases/submissions/daily-ai-news) — 安装 AIHot Skill，查询近期 AI 动态，并把分散的信息整理成带来源链接的每日热点报告。 · [详情](items/workbuddy-ai-4.md) ⌥
 
-👉 [查看该分类全部 92 条](lists/case-productivity.md)
+👉 [查看该分类全部 88 条](lists/case-productivity.md)
 
 </details>
 

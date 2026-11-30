@@ -1,4 +1,4 @@
-# 工作流 · 效率（53）
+# 工作流 · 效率（48）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -18,8 +18,6 @@
 - [Bring more AI into your workflow. 🚀](https://x.com/disc_wei/status/2104480059931410580) — Bring more AI into your workflow. 🚀 WorkBuddy lets developers connect… · [详情](../items/bring-more-ai-into-your-workflow.md) 𝕏
 - [🎙️ Bring Your Own Models to WorkBud…](https://B.AI) — 🎙️ Bring Your Own Models to WorkBuddy: Flexible AI for Your Workflow … · [详情](../items/bring-your-own-models-to-workbud.md) 𝕏
 - [我觉得这次最有意思的信号，是模型更新开始把“模型本身”和“工作流”一起…](https://x.com/fireandstart/status/2111713345011081349) — 我觉得这次最有意思的信号，是模型更新开始把“模型本身”和“工作流”一起交付：V4.1-Flash 强调速度、性能与更短输出，Harness… · [详情](../items/x-11081349.md) 𝕏
-- [周围同事都在暗戳戳的用workbuddy 工作](https://x.com/catboy1006/status/2120718837033435228) — 央企 周围同事都在暗戳戳的用workbuddy 工作 但谁都不说破 谁都不愿意分享自己的工作流 大家都当ai 不存在 挺有意思的 · [详情](../items/workbuddy-277.md) 𝕏
-- [周末，腾讯WorkBuddy FDE继续学习](https://x.com/whb0821/status/2124324944288923851) — 周末，腾讯WorkBuddy FDE继续学习 #Workflow #FDE #AI #Agent #AI应用 #Workflow #AI落地 · [详情](../items/workbuddy-fde-2.md) 𝕏
 - [今天打开 WorkBuddy 感觉天塌了！](https://x.com/Sunkeke_AI/status/2075876200212484472) — 今天打开 WorkBuddy 感觉天塌了！ 拼命做AI工作流的我做了个寂寞！ 腾讯你上架专家也就算了， 还整个专家团？ 让我们普通人还怎么… · [详情](../items/workbuddy-336.md) 𝕏
 - [🚀 CONNECT TO WORKBUDDY: THE COMPLET…](https://B.AI) — 🚀 CONNECT TO WORKBUDDY: THE COMPLETE WORKFLOW Want to use models dire… · [详情](../items/connect-to-workbuddy-the-complet.md) 𝕏
 - [FDE这门生意，会不会也面临平台的挤压？](https://x.com/HeyJinShu/status/2125105343357391151) — FDE这门生意，会不会也面临平台的挤压？ 豆包工作已经可以把常用的工作流程做成Skill，团队内部重复使用。腾讯WorkBuddy也开始提… · [详情](../items/fde-4.md) 𝕏
@@ -29,7 +27,6 @@
 - [总算学到了非常系统化又清晰明了的WorkBuddy的知识，之前学的太碎…](https://x.com/Sunkeke_AI/status/2077022322452734247) — 总算学到了非常系统化又清晰明了的WorkBuddy的知识，之前学的太碎片化了，总算搞懂了AI的工作原理，Agent、Workflow、Sk… · [详情](../items/workbuddy-389.md) 𝕏
 - [最近用 Workbuddy 的时候，我有个感觉越来越强：](https://x.com/smart_wang_/status/2090461505175384401) — 最近用 Workbuddy 的时候，我有个感觉越来越强： AI 在 To C 端最先真正普及的，可能就是这种直接嵌进工作流里的协同软件。 … · [详情](../items/workbuddy-411.md) 𝕏
 - [豆包工作这下是开窍了，不仅支持了不少第三方模型，部分模型倍率0.01起…](https://x.com/TaXue2025/status/2121247976484122774) — 豆包工作这下是开窍了，不仅支持了不少第三方模型，部分模型倍率0.01起。还引入了工作台，针对不同人群，都有更细致的工作流，其中有些还有专门… · [详情](../items/0-01.md) 𝕏
-- [nice move! it is fun to use it on d…](https://x.com/zhuohaol/status/2111520118668984418) — nice move! it is fun to use it on dhs, workbuddy and codebuddy in my … · [详情](../items/nice-move-it-is-fun-to-use-it-on-d.md) 𝕏
 - [WorkBuddy 得这么用](https://x.com/iluciddreaming/status/2093392928681099302) — WorkBuddy 得这么用 这才叫本地化 很多 AI 工具差评 其实骂的是默认配置 不是能力上限 我看成一句很土但真的话 工具要长在你的… · [详情](../items/workbuddy-438.md) 𝕏
 - [🚀 WorkBuddy 使用体验：几个月搞不定的事，一天就解决了！](https://x.com/Mike39602260/status/2073941442624688370) — 🚀 WorkBuddy 使用体验：几个月搞不定的事，一天就解决了！ 之前有个工作流程卡了好几个月，各种工具试遍了还是乱成一团。用了 Wor… · [详情](../items/workbuddy-446.md) 𝕏
 - [今天公司法务突然主动约我问我怎么搭ai工作流的，聊了很久。说听我分享后…](https://x.com/msjessies/status/2123640857320620397) — 今天公司法务突然主动约我问我怎么搭ai工作流的，聊了很久。说听我分享后看了xhs很多反而不知道怎么下手。聊了一下发现ai培训和博主的空间还… · [详情](../items/ai-169.md) 𝕏
@@ -52,6 +49,4 @@
 - [🤖【AI HOT】WorkBuddy 接入 Gmail 处理邮件将 G…](https://x.com/ppmmzzcn/status/2109046775256674752) — 🤖【AI HOT】WorkBuddy 接入 Gmail 处理邮件将 Gmail 与 WorkBuddy 连接。简化你的邮件工作流，把重复的… · [详情](../items/ai-hot-workbuddy-gmail-g.md) 𝕏
 - [马上金融把自研 Agent 大几十人整队裁掉，据说用 workbudd…](https://x.com/nickling017/status/2118189861253284294) — 马上金融把自研 Agent 大几十人整队裁掉，据说用 workbuddy 顶上。 企业买的不是「有个模型」，是可替换的工作流——自家团队一… · [详情](../items/agent-workbudd.md) 𝕏
 - [感谢孙割！！！ 是真的有免费的ds4f可以用，我拿来给workbudd…](https://B.AI) — 感谢孙割！！！ 是真的有免费的ds4f可以用，我拿来给workbuddy工作流用了，就是偶尔会断，上下文也不长需要频繁开启新对话，这个是链… · [详情](../items/ds4f-workbudd.md) 𝕏
-- [豆包加WorkBuddy，可以组成一台自动赚钱机器。一个负责对话、整理…](https://x.com/JianXiangV/status/2125972614396977521) — 豆包加WorkBuddy，可以组成一台自动赚钱机器。一个负责对话、整理和生成，一个负责把复杂任务拆成连续工作流，两边接起来，个人也能拥有持… · [详情](../items/workbuddy-654.md) 𝕏
-- [WorkBuddy只是工具，不是平台](https://x.com/big_ghost_smith/status/2123430982552608854) — WorkBuddy只是工具，不是平台 它只是在证明一件事情，现在的AI智能已经对于大多数人的日常工作流溢出了。 在他之前，豆包已经证明了这… · [详情](../items/workbuddy-656.md) 𝕏
 - [试用了workbuddy，感觉很普通啊，还经常卡顿。最大的差异就是内置…](https://x.com/Maple_LH/status/2073613135349760368) — 试用了workbuddy，感觉很普通啊，还经常卡顿。最大的差异就是内置很多专家模板，但多Agent协同、WorkFlow这些差异化能力都没… · [详情](../items/workbuddy-657.md) 𝕏

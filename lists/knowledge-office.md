@@ -1,4 +1,4 @@
-# 知识点与使用技巧 · 办公文档（227）
+# 知识点与使用技巧 · 办公文档（224）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -6,7 +6,6 @@
 - [别人已经用 WorkBuddy 找工作拿了面试，你还在一份份手工改简历](https://x.com/ai_suxiaole/status/2078000025590731230) — 别人已经用 WorkBuddy 找工作拿了面试，你还在一份份手工改简历 · [详情](../items/workbuddy-39.md) 𝕏
 - [很多人问 WorkBuddy 和 Codex 到底有什么区别。](https://x.com/cheery9998/status/2073722518964224098) — 很多人问 WorkBuddy 和 Codex 到底有什么区别。 我的判断是： WorkBuddy 更适合新手先把 AI 用起来。 它更像一… · [详情](../items/workbuddy-codex.md) 𝕏
 - [🚀我靠！腾讯 WorkBuddy 登顶 Product Hunt 第一…](https://x.com/Lonely__MH/status/2074122429686067408) — 🚀我靠！腾讯 WorkBuddy 登顶 Product Hunt 第一名！！！ 纯纯的国货之光！ WorkBuddy 是一款专为日常办公工… · [详情](../items/workbuddy-product-hunt.md) 𝕏
-- [workbuddy 日活1300万](https://x.com/aronhouyu/status/2073972052588122513) — workbuddy 日活1300万 月活2000万 牛逼的营销能力 三个月内产品迭代43次 skill库79万个 办公agent的天花板 … · [详情](../items/workbuddy-1300.md) 𝕏
 - [今天上班打开企微，侧边栏怎么多了个新 buddy？](https://x.com/Weixin_WeChat/status/2110189939245953184) — 今天上班打开企微，侧边栏怎么多了个新 buddy？ 是WorkBuddy 来了，它以后就是企业里的联系人，能用上企微里的工作上下文，你可以… · [详情](../items/buddy.md) 𝕏
 - [前段时间，我和甲木、苍何、袋鼠帝、摸鱼小李一起在北京参加活动。](https://x.com/liucong0120/status/2076475533572104369) — 前段时间，我和甲木、苍何、袋鼠帝、摸鱼小李一起在北京参加活动。 聊到 AI Agent 时，国内办公类 Agent，一致认为被用的比较多的… · [详情](../items/x-72104369.md) 𝕏
 - [我靠，鹅厂藏的还是太深了，今天才发现 @WorkBuddy_AI 竟然…](https://x.com/berryxia/status/2094262133420703995) — 1/6 我靠，鹅厂藏的还是太深了，今天才发现 @WorkBuddy_AI 竟然已经有海外版了！ 而且比国内版还狠——内置就带海外模型，GP… · [详情](../items/workbuddy-ai-7.md) 𝕏
@@ -18,7 +17,6 @@
 - [这个猛了，WorkBuddy 又有大动作了：感觉WorkBuddy要赢…](https://x.com/lanshu/status/2095061433851797960) — 这个猛了，WorkBuddy 又有大动作了：感觉WorkBuddy要赢得这场work agent 比赛了。有条件的建议大家一定要关注下这个… · [详情](../items/workbuddy-workbuddy.md) 𝕏
 - [WorkBuddy 做 PPT，绰绰有余，更适合中国宝宝体质。](https://x.com/jinchenma_ai/status/2103129326111863006) — WorkBuddy 做 PPT，绰绰有余，更适合中国宝宝体质。 其实无论是 HTML 也好，还是 PPT 也好。 Agent 都是能做的，… · [详情](../items/workbuddy-ppt.md) 𝕏
 - [WorkBuddy 重磅更新，直接下场抢 AI 办公市场了！ 简单来说…](https://x.com/cheery9998/status/2108188920949198942) — WorkBuddy 重磅更新，直接下场抢 AI 办公市场了！ 简单来说，就是你电脑里的 Word、Excel、PPT、PDF 等文件，现在… · [详情](../items/workbuddy-ai-10.md) 𝕏
-- [如果我把这个加到workbuddy，再做成一个ppt专家技能！](https://x.com/yhslgg/status/2123015220113399945) — 如果我把这个加到workbuddy，再做成一个ppt专家技能！ 放到闲鱼，怎么说也得拿个19.9吧！ 如果我直接发到小红书和抖音，他不得给… · [详情](../items/workbuddy-ppt-2.md) 𝕏
 - [WorkBuddy 里的专家、Skill、连接器和专家团，解决的是四种…](https://x.com/ai_xiaomu/status/2077635339875688534) — WorkBuddy 里的专家、Skill、连接器和专家团，解决的是四种不同问题： 专家：换一个专业角色 适合需要某个领域的方法和视角。 S… · [详情](../items/workbuddy-skill-14.md) 𝕏
 - [卧槽！腾讯WorkBuddy已经把AI Agent做成真办公生产力工具…](https://x.com/daweifs/status/2068238045502161083) — 卧槽！腾讯WorkBuddy已经把AI Agent做成真办公生产力工具了？ 我刷到这个帖直接惊了：以前手动整理一堆乱文件、做Excel重复… · [详情](../items/workbuddy-ai-agent-2.md) 𝕏
 - [我的天啊！原来 WorkBuddy 的用户规模已经这么夸张了？](https://x.com/woyaoqifei2027/status/2111043242045395198) — 我的天啊！原来 WorkBuddy 的用户规模已经这么夸张了？ WorkBuddy：日活超 1300 万 Codex：周活500 万 Cl… · [详情](../items/workbuddy-93.md) 𝕏
@@ -107,7 +105,6 @@
 - [不懂技术的领导突然把电梯里的 WorkBuddy 广告发到工作群，还感…](https://x.com/eric20050906/status/2087458869887074365) — 不懂技术的领导突然把电梯里的 WorkBuddy 广告发到工作群，还感慨几句。 天天聊美食的女朋友，突然说要装 WorkBuddy 做 P… · [详情](../items/workbuddy-317.md) 𝕏
 - [腾讯开始把企业办公这张桌子上的东西，一件件往自己盘子里收了。](https://x.com/chakmillion/status/2102610815681712426) — 腾讯开始把企业办公这张桌子上的东西，一件件往自己盘子里收了。 9月23日，就在今天，WorkBuddy 企业版继续升级，腾讯文档、乐享知识… · [详情](../items/x-81712426.md) 𝕏
 - [如果你仍然有一份工作](https://x.com/dashdot1205/status/2107704906950074649) — 如果你仍然有一份工作 我建议你深度研究一下workbuddy 系列1 workbuddy是什么 很多人第一次打开 WorkBuddy，会问… · [详情](../items/x-50074649.md) 𝕏
-- [魔鬼总在细节中。](https://x.com/Dominkall/status/2124794728332108284) — 魔鬼总在细节中。 现在WorkBuddy加上各大模型厂商的官方桌面客户端，靠免费额度、全能对话和系统级常驻，不管是家用还是办公，哪台电脑上… · [详情](../items/x-32108284.md) 𝕏
 - [WorkBuddy 和豆包工作，最近好多人问选哪个。](https://x.com/Keliang65j7/status/2117424838977675415) — WorkBuddy 和豆包工作，最近好多人问选哪个。 我还没测完，先说我会怎么判断，你也能照着试： · 拿这周真实的一件活去试，别用 de… · [详情](../items/workbuddy-321.md) 𝕏
 - [BlockBeats 消息，3 月 9 日，腾讯正式上线 WorkBu…](https://x.com/SpaceXDoge69/status/2030920367565647886) — BlockBeats 消息，3 月 9 日，腾讯正式上线 WorkBuddy 工具，无需复杂部署即可使用。该工具被称为「腾讯版“小龙虾”」… · [详情](../items/blockbeats-3-9-workbu.md) 𝕏
 - [WorkBuddy🔥不是没有原因的，它聚焦的是【没有技术背景的办公人员…](https://x.com/linmugua/status/2067202516706848912) — WorkBuddy🔥不是没有原因的，它聚焦的是【没有技术背景的办公人员】，解决的问题也很直接，整理下桌面，做一份PPT，搞一份简单的Exc… · [详情](../items/workbuddy-332.md) 𝕏

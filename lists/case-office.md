@@ -1,11 +1,10 @@
-# 案例与实测 · 办公文档（41）
+# 案例与实测 · 办公文档（39）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
 - [实操记录：我用 WorkBuddy 跑通的第一条完整 AI 办公闭环](https://x.com/iluciddreaming/status/2074008662893547616) — 实操记录：我用 WorkBuddy 跑通的第一条完整 AI 办公闭环 · [详情](../items/workbuddy-ai-6.md) 𝕏
 - [6 个 PPT Skill 实测对比](https://x.com/xitang_ai/status/2121796122670743663) — 用 WorkBuddy 试了 6 个 PPT Skill，对比可编辑 PPTX、网页演示和设计提案，并附完整提示词 · [详情](../items/6-ppt-skill.md) 𝕏
 - [很多人打开 WorkBuddy，第一反应还是让它写周报、总结文档、生成…](https://x.com/joshesye/status/2080572921852969333) — 很多人打开 WorkBuddy，第一反应还是让它写周报、总结文档、生成标题。 这当然能用。但我实测下来发现，如果只这么用，基本等于把一台工… · [详情](../items/workbuddy-75.md) 𝕏
-- [据说WorkBuddy营销势头很猛，号称办公agent的天花板，技能库…](https://x.com/kafkaup/status/2074503957863411879) — 据说WorkBuddy营销势头很猛，号称办公agent的天花板，技能库据说有几千个 但我自己还没实际用过 用过的朋友，来说说体验感到底怎么… · [详情](../items/workbuddy-agent-8.md) 𝕏
 - [果然，我也没忍住，去 Workbuddy 的 skillhub 里搜了…](https://x.com/dashiAIxz/status/2117816083243770339) — 果然，我也没忍住，去 Workbuddy 的 skillhub 里搜了一下，看到一款 PPT skill。 我没有实测，不能确定它是不是拿… · [详情](../items/workbuddy-skillhub-2.md) 𝕏
 - [🔥 羊毛速报：直接领取亚马逊价值 25 美元/月的 Amazon Qu…](https://x.com/xulijian1994/status/2125822076632318082) — 🔥 羊毛速报：直接领取亚马逊价值 25 美元/月的 Amazon Quick Plus，免费体验 30 天！ Quick 是 AWS 推出… · [详情](../items/25-amazon-qu.md) 𝕏
 - [Workbuddy 原来在内测一个助理功能，今天实测了下，直接绑定个人…](https://x.com/xiaomanhedy/status/2114636976326394196) — Workbuddy 原来在内测一个助理功能，今天实测了下，直接绑定个人微信，在微信发各类信息啊方便很多，毕竟我们在国内很多工作信息都在微信… · [详情](../items/workbuddy-176.md) 𝕏
@@ -18,7 +17,6 @@
 - [各位佬，肝了几天，《关于 WorkBuddy 的 100 个问题》出炉…](https://my.feishu.cn/wiki/Mu5DwGTXGig5Bck16bAc4CAYnqc) — 各位佬，肝了几天，《关于 WorkBuddy 的 100 个问题》出炉啦～ 这份文档，从"为什么会用窄"，一路拆到"Excel→周报→PP… · [详情](../items/workbuddy-100-6.md) 𝕏
 - [实测国产的三个办公软件！！](https://x.com/petch705/status/2120087201639743902) — 实测国产的三个办公软件！！ 最近把 WorkBuddy、千问办公、豆包工作三个办公软件扒了一遍，说点大实话 💼 一句话锐评 ✅ WorkB… · [详情](../items/x-39743902.md) 𝕏
 - [两个供应商明明报了价，Agent 一开始却把它们判成了报价缺失。](https://x.com/qinhaochen1/status/2094011193145114629) — 两个供应商明明报了价，Agent 一开始却把它们判成了报价缺失。 这是 WorkBuddy + TextIn xParse 的一个采购实测… · [详情](../items/agent-21.md) 𝕏
-- [摸透这15个WorkBuddy案例，你离大师不远了!#办公神器 #AI…](https://x.com/wsmlsq/status/2115371053782573405) — 摸透这15个WorkBuddy案例，你离大师不远了!#办公神器 #AI大模型 #职场人必备 #Workbuddy #Workbuddy使用… · [详情](../items/15-workbuddy-ai.md) 𝕏
 - [梁文锋4小时发言实录刷屏后，我用 WorkBuddy 重搭了个选题库](https://x.com/aweiai2035/status/2080669381496025485) — 梁文锋4小时发言实录刷屏后，我用 WorkBuddy 重搭了个选题库 · [详情](../items/4-workbuddy-2.md) 𝕏
 - [腾讯、阿里、字节 AI 办公智能体实测横评来啦！到底谁才是最强“打工替…](https://x.com/WangNextDoor2/status/2096889017069355088) — 腾讯、阿里、字节 AI 办公智能体实测横评来啦！到底谁才是最强“打工替身”？ 腾讯 WorkBuddy：生态最全的“办公全能王”！内置超 … · [详情](../items/ai-116.md) 𝕏
 - [太强了！一条龙AI办公真落地了](https://x.com/Etudecn/status/2074128339716223324) — 太强了！一条龙AI办公真落地了 mousepotato实测WorkBuddy： ✅ Excel整理→周报生成→PPT制作全自动 ✅ 产品资… · [详情](../items/ai-121.md) 𝕏

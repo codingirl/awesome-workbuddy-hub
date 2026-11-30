@@ -1,4 +1,4 @@
-# 知识点与使用技巧 · 开发（137）
+# 知识点与使用技巧 · 开发（135）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -58,7 +58,6 @@
 - [吹完workbuddy后](https://x.com/kanvis_chen/status/2084447170070200680) — 吹完workbuddy后 我觉得出图我还是得回归GPT 不是Codex 是GPT 在多图场景下，GPT出图更快、效率更高 workbudd… · [详情](../items/workbuddy-338.md) 𝕏
 - [10几分钟，WorkBuddy把 ChemAI Atlas的Recip…](https://x.com/ikanhoi/status/2112456898410889612) — 10几分钟，WorkBuddy把 ChemAI Atlas的Recipe全部实现了，并且建议我在主页个增加一键跳到WorkBuddy运行的… · [详情](../items/10-workbuddy-chemai-atlas-recip.md) 𝕏
 - [刚刚看到一个朋友，说github上看到了项目，不会装。 这里有一个最简…](https://x.com/WuBuKongAi/status/2106943607328702926) — 刚刚看到一个朋友，说github上看到了项目，不会装。 这里有一个最简单的办法：随便装一个workbuddy, 里面一堆免费的大模型，然后… · [详情](../items/github.md) 𝕏
-- [如果你觉得垂直Agent，就是一个类似workbuddy的agent加…](https://x.com/ama_huangama/status/2091216597457203311) — 如果你觉得垂直Agent，就是一个类似workbuddy的agent加上一堆的skill 和mcp，然后进行一轮培训，那请把垂直Agent… · [详情](../items/agent-workbuddy-agent.md) 𝕏
 - [AI虽然方便，但长期闲置的插件、Skill可能在后台持续注入提示词说明…](https://www.uisdc.com/hunter/0221688475.html) — AI虽然方便，但长期闲置的插件、Skill可能在后台持续注入提示词说明吞噬上下文窗口，更把本地文件读取、网络请求等高危接口长期暴露。有安全… · [详情](../items/ai-skill-8.md) 𝕏
 - [Tencent Map Opens Its Agent Capabilities to Developers Through MCP, Agent Skills and Connectors](https://x.com/thePandaily/status/2116465411952652526) — Tencent presented a full map of the agent capabilities in Tencent Map… · [详情](../items/tencent-map-opens-its-agent-capabilities-to-deve.md) 𝕏
 - [🚨 THE DOUBLE-PATH ERROR BEHIND MANY…](https://x.com/urdav3/status/2102364012063371686) — 🚨 THE DOUBLE-PATH ERROR BEHIND MANY 404 RESPONSES Your API key is val… · [详情](../items/the-double-path-error-behind-many.md) 𝕏
@@ -85,7 +84,6 @@
 - [把space-bunny接入workbuddy里面使用](https://x.com/chanshuyixia/status/2106049589287801010) — 把space-bunny接入workbuddy里面使用 一个是速度和可靠性，我感觉还是比较不错的，可能是并没有去专门做代码这些，我拿来做一… · [详情](../items/space-bunny-workbuddy.md) 𝕏
 - [腾讯 WorkBuddy 微信小程序发布能力上线，生成、预览、发布均可…](https://x.com/Chat24954Lip/status/2103442907307049117) — 腾讯 WorkBuddy 微信小程序发布能力上线，生成、预览、发布均可在 WorkBuddy 内完成，常规流程无需额外安装开发者工具、配置… · [详情](../items/workbuddy-420.md) 𝕏
 - [最近在搞WorkBuddy的技能/专家的开发](https://x.com/winston13111/status/2121270075651129826) — 最近在搞WorkBuddy的技能/专家的开发 一翻市场密密麻麻的专家技能，一时间人都傻了不知道该从什么场景入手？面向什么人群受众？是免费还… · [详情](../items/workbuddy-426.md) 𝕏
-- [我错了，workbuddy加上dsk4.1 真的很好用，复杂代码我不知…](https://x.com/XiaohuaY45395/status/2116849790206046437) — 我错了，workbuddy加上dsk4.1 真的很好用，复杂代码我不知道，但是很多体力活做得很好，要是腾讯把codex的bu cu技能学过… · [详情](../items/workbuddy-dsk4-1.md) 𝕏
 - [DeepSeek 又推新版本了：V4.1-Flash-1017，网页、…](https://x.com/wlzh/status/2111385706752790803) — DeepSeek 又推新版本了：V4.1-Flash-1017，网页、APP、API 全部同步替换。 官方说这次是性能和成本的双赢：各项基… · [详情](../items/deepseek-v4-1-flash-1017-5.md) 𝕏
 - [腾讯云那帮做CodeBuddy的团队，今年2月6号搞了个内测，3月9号…](https://x.com/yangyue992125/status/2073367812718940291) — 腾讯云那帮做CodeBuddy的团队，今年2月6号搞了个内测，3月9号正式上线了个东西叫WorkBuddy。你别管它名字，说白了就是个能替… · [详情](../items/codebuddy-2-6-3-9.md) 𝕏
 - [如果你想用 AI 搞钱，不要只跟它聊天。这篇文章值得反复读：它拆解了前…](https://x.com/ai_super_niko/status/2081565989531955342) — 如果你想用 AI 搞钱，不要只跟它聊天。这篇文章值得反复读：它拆解了前阿里 P8 用 WorkBuddy 月入 17 万和安全团队、社区团… · [详情](../items/ai-154.md) 𝕏

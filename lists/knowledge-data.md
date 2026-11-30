@@ -1,4 +1,4 @@
-# 知识点与使用技巧 · 数据分析（85）
+# 知识点与使用技巧 · 数据分析（84）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -21,7 +21,6 @@
 - [workbuddy 的 一种妙用，就是用来做调研，可以帮忙区分 李鬼 …](https://x.com/seclink/status/2083394735444729916) — 冷知识： workbuddy 的 一种妙用，就是用来做调研，可以帮忙区分 李鬼 和 李逵。 尤其是当你看到某几个金融大V开始抱团吹某只股票… · [详情](../items/workbuddy-181.md) 𝕏
 - [GPT-6 Astra 修两周没修好的bug，我换 WorkBuddy + Opus 5.5 搞定了！](https://x.com/Sunueeng/status/2119830573338468701) — 一个 bug，Codex 陪我修了两周没好，最后是换到 WorkBuddy 接上 Opus 5.5 搞定的。 事情是这样：我在做的一个工作… · [详情](../items/gpt-6-astra-bug-workbuddy-opus-5-5.md) 𝕏
 - [看不太懂Anthropic这个skill file system 的 …](https://x.com/yifanxu_ephai/status/2111185399158895077) — 看不太懂Anthropic这个skill file system 的 设计，还配了个vm是为了执行skill的脚本吗？ 明明就只是是找个地… · [详情](../items/anthropic-skill-file-system.md) 𝕏
-- [朋友们，请奔走相告!](https://x.com/369Serena/status/2114318500047008034) — 朋友们，请奔走相告! Workbuddy可以卖skill了 这钱到底怎么赚？？？ 桃博给我们分析了卖skill最正确的方式✅ · [详情](../items/x-47008034.md) 𝕏
 - [用WorkBuddy x ima，个人知识库，终于管清爽了](https://x.com/Heidifu666/status/2081012109987463536) — 我是一个资料整理狂魔。我不允许我微信收藏混乱、文件夹混乱，收藏夹混乱，这会严重影响我的inner peace。 为了解决这个问题，我试过很… · [详情](../items/workbuddy-x-ima.md) 𝕏
 - [AI 工具越来越容易上手，真正值钱的是你自己攒下的经验｜从零搭Obsidian知识库](https://x.com/FranKkkklv/status/2116954495913709843) — 最近我一直在想一个问题：我都用 AI 在干什么？ 盘点下来，除了让 AI 帮我完成日常工作、思考、工具开发、网站搭建、视频创作，更多时候，… · [详情](../items/ai-obsidian.md) 𝕏
 - [WorkBuddy存在感极强——腾讯Q2财报电话会的10点观察与思考](https://x.com/huchris007/status/2087731849728815315) — 8月12日，腾讯发布2026年Q2财报，晚8点照例开了业绩电话会。 这次电话会的信息量依然很大，收入增速这些大数，腾讯照旧很稳，但市场真正… · [详情](../items/workbuddy-q2-10.md) 𝕏

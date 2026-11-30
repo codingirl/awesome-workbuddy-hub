@@ -1,4 +1,4 @@
-# 技能（Skills） · 开发（92）
+# 技能（Skills） · 开发（87）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -32,7 +32,6 @@
 - [agent产品内的技能广场，或许是一个很好的分发渠道](https://x.com/duhh4520/status/2083783556816372159) — agent产品内的技能广场，或许是一个很好的分发渠道 比如我要在workbuddy里面组织生产，看到很多skill我很心动（毕竟不用自己再… · [详情](../items/agent-17.md) 𝕏
 - [我靠！腾讯看大哥带你赚钱 WorkBuddy内测上线收入变现功能](https://x.com/JohnsonLay70702/status/2114029656802537875) — 我靠！腾讯看大哥带你赚钱 WorkBuddy内测上线收入变现功能 支持开发者自主定价售卖自身创建的技能、专家服务 无需编写代码，上传对应z… · [详情](../items/workbuddy-284.md) 𝕏
 - [workbuddy 技能适用于codex](https://x.com/ai_suxiaole/status/2074765492976599208) — workbuddy 技能适用于codex 同样codex的 SKILL也可以安装到workbuddy 直接提升生产效率 如何安装？ 从清单… · [详情](../items/workbuddy-codex-8.md) 𝕏
-- [现在WorkBuddy里面的skill 都不叫 skill叫专家，并且…](https://x.com/dragono64v/status/2114335208346653044) — 现在WorkBuddy里面的skill 都不叫 skill叫专家，并且开放了skill买卖 我其实真的想知道，如果你连Github都不会用… · [详情](../items/workbuddy-skill-skill-2.md) 𝕏
 - [报了麦当劳 1024 程序员节开发者挑战。](https://x.com/Kyerensss/status/2110666566228427061) — 报了麦当劳 1024 程序员节开发者挑战。 用腾讯 WorkBuddy 做了个 Skill「麦门 Commit 人格」：读你的 git l… · [详情](../items/1024.md) 𝕏
 - [刷到有人用 DeepSeek Flash + 纯 Canvas 2D …](https://x.com/monigold888/status/2117952882112880995) — 刷到有人用 DeepSeek Flash + 纯 Canvas 2D 硬画地铁 我就使用workbuddy+deepseek做的，便宜模型… · [详情](../items/deepseek-flash-canvas-2d.md) 𝕏
 - [WorkBuddy 付费 skill 有个容易混淆的点](https://x.com/Hacken2077/status/2113980624755413151) — WorkBuddy 付费 skill 有个容易混淆的点 1，Pay Skill 2，开放平台付费技能和专家 对于 1，是要对接阿里的402… · [详情](../items/workbuddy-skill-66.md) 𝕏
@@ -42,7 +41,6 @@
 - [早安！今天整理一波我们在 WorkBuddy 开放平台上架的【销售、B…](https://x.com/lovlace77788191/status/2119240993971249586) — 早安！今天整理一波我们在 WorkBuddy 开放平台上架的【销售、BD 与商业运营免费技能包】（附专属直达推广链接 👇）。 做 ToB … · [详情](../items/workbuddy-b-2.md) 𝕏
 - [别再让 WorkBuddy 从零写了！](https://x.com/gao_le25312/status/2124130503167217728) — 别再让 WorkBuddy 从零写了！ 扎心实话：你让 WorkBuddy 从零搭建的内容，99% GitHub 上早就有免费现成的。 反… · [详情](../items/workbuddy-401.md) 𝕏
 - [现在workbuddy](https://x.com/uuushare/status/2115473685566091710) — 现在workbuddy 可以付费让人购买skill能力 很多人其实都是从Github上搞下来 然后再放到workbuddy上的~~ · [详情](../items/workbuddy-406.md) 𝕏
-- [Github 上有没有自动玩阴阳师的 skills，好想给 Workb…](https://x.com/DaifenShi/status/2113931798342504653) — Github 上有没有自动玩阴阳师的 skills，好想给 Workbuddy 装一个，用免费的 ds 帮我下棋到 2600… · [详情](../items/github-skills-workb.md) 𝕏
 - [说个暴论，WorkBuddy的技能库里面，有一半都是来蹭流量的。](https://x.com/mj_xuminjun/status/2091515324856414240) — 说个暴论，WorkBuddy的技能库里面，有一半都是来蹭流量的。 安装Skill以后，需要在Skill官方后台中去创建 api key 我… · [详情](../items/workbuddy-425.md) 𝕏
 - [SOIA Open Env Skills](https://github.com/soia-team/soia-open-env-skills) — MIT 许可、明确支持 WorkBuddy 的 18 个环境技能，覆盖运行时和 AI CLI 安装、网络诊断、存储清理与安装后验证；默认只… · [详情](../items/soia-open-env-skills.md) ⌥
 - [Skills Hub](https://github.com/qufei1993/skills-hub) — MIT 许可的跨平台 Skills 管理桌面应用，集中安装、整理、更新并同步到 47 个 Agent 工具，明确支持 WorkBuddy … · [详情](../items/skills-hub.md) ⌥
@@ -72,13 +70,11 @@
 - [skill-wb-exec](https://github.com/Luminousyyh/skill-wb-exec) — Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI a… · [详情](../items/luminousyyh-skill-wb-exec.md) ⌥
 - [juicePans](https://github.com/sxsxhhi/juicePans) — 这是一个“AI搜片，AI找片”的skill。juicePans(果汁搜盘)是一个多引擎网盘聚合搜索工具。可安装到AI工具（如Codex、w… · [详情](../items/sxsxhhi-juicepans.md) ⌥
 - [workbuddy开放平台可以有收入变现了，上架一个skill 审核之…](https://x.com/lucas75554093/status/2114333150927093954) — 再说一下 workbuddy开放平台可以有收入变现了，上架一个skill 审核之后就可以开通，定价权全在开发者手上，平台不设指导价 这个事… · [详情](../items/workbuddy-skill-83.md) 𝕏
-- [卧槽！还真有人在 WorkBuddy 上卖 skills 赚到钱啊！](https://x.com/xingzengji/status/2115782702305583524) — 卧槽！还真有人在 WorkBuddy 上卖 skills 赚到钱啊！ 有个朋友在 Github 搬运 skills 到 WorkBuddy… · [详情](../items/workbuddy-skills-13.md) 𝕏
 - [目前搬运 GitHub 开源的 skill，做成自己的技能上架 wor…](https://x.com/Ryan6uoM/status/2117781109459271780) — 目前搬运 GitHub 开源的 skill，做成自己的技能上架 workbuddy 已经是常态了。 平台只会睁一只眼闭一只眼，因为绝大部分… · [详情](../items/github-skill-wor.md) 𝕏
 - [信息差是个好东西，现在workbuddy可以付费让人购买skill能力](https://x.com/santuoai/status/2115347912146231391) — 信息差是个好东西，现在workbuddy可以付费让人购买skill能力 很多人其实都是从Github上搞下来，然后再放到workbuddy… · [详情](../items/workbuddy-skill-86.md) 𝕏
 - [我问WorkBuddy：](https://x.com/Andy268523/status/2091170828822176089) — 我问WorkBuddy： 有没有改写一篇文章的skills，就是把一篇文章重新改写，但是不改变原文表达的意思。去GitHub上找一下 然后… · [详情](../items/workbuddy-490.md) 𝕏
 - [现在用 Workbuddy 越来越顺手了。前两天我还在装一些 SKIL…](https://x.com/duyinong/status/2075167429081399337) — 现在用 Workbuddy 越来越顺手了。前两天我还在装一些 SKILL，都是 GitHub 上爆火的开源技能，像是去除 AI 痕迹的，但… · [详情](../items/workbuddy-skil-4.md) 𝕏
 - [在GitHub上开源skill的各位，别再研究技术了](https://x.com/iecbearli/status/2117528992773492924) — 在GitHub上开源skill的各位，别再研究技术了 眼下当务之急 是去 Workbuddy的 skill 专区，看看你们的项目有没有被别… · [详情](../items/github-skill.md) 𝕏
-- [腾讯的workbuddy确实迭代速度惊人啊，最近直接推出agent专家…](https://x.com/Squidward93/status/2056366747205411177) — 腾讯的workbuddy确实迭代速度惊人啊，最近直接推出agent专家团，为一人公司铺路搭桥。自己手搓个性化skill，还能链接GitHu… · [详情](../items/workbuddy-agent-17.md) 𝕏
 - [早上刷到麦当劳和 WorkBuddy 办的1024程序员节创意开发大赛…](https://x.com/yueshiwa/status/2111036694187147469) — 早上刷到麦当劳和 WorkBuddy 办的1024程序员节创意开发大赛：用麦当劳官方 MCP 做一个 Skill 或小工具，按 GitHu… · [详情](../items/workbuddy-1024.md) 𝕏
 - [在 WorkBuddy 当开发者，终于能实打实赚钱了！](https://x.com/lee19959815/status/2113637446973808862) — 在 WorkBuddy 当开发者，终于能实打实赚钱了！ 把你做的 AI 技能、专家服务直接挂市场里卖 一次性买断 / 按月订阅都行，卖多少… · [详情](../items/workbuddy-523.md) 𝕏
 - [自己在用的两样开源了。](https://x.com/xianjianshenqu/status/2108924159174590525) — 自己在用的两样开源了。 土木 AI 雷达：采采购线索，可自部署。 商务方案 Skill：帮做 To B 方案；Workbuddy 里也能开… · [详情](../items/x-74590525.md) 𝕏
@@ -92,5 +88,4 @@
 - [WorkBuddy 改了一版又一版，任务还是半成品？试着把工作顺序换一…](https://x.com/lutu_ai/status/2113901687815700744) — WorkBuddy 改了一版又一版，任务还是半成品？试着把工作顺序换一下：先接上 GitHub 连接器，找现成的开源工具或 Skills，… · [详情](../items/workbuddy-594.md) 𝕏
 - [最近看到一个赚钱小方法](https://x.com/LyuJot/status/2117523235671515267) — 最近看到一个赚钱小方法 去 GitHub 上下载一些优质 skill 让Workbuddy优化一下Skill内容 直接上架到Workbud… · [详情](../items/x-71515267.md) 𝕏
 - [WorkBuddy内测上线收入变现功能 支持开发者自主定价售卖自身创建…](https://x.com/godworks_lw/status/2114195476128108959) — WorkBuddy内测上线收入变现功能 支持开发者自主定价售卖自身创建的技能、专家服务 无需编写代码，上传对应zip包即可发布 后台签约审… · [详情](../items/workbuddy-623.md) 𝕏
-- [Workbuddy还有另外一个赚钱机会，](https://x.com/jessicachen1988/status/2113892749061578891) — Workbuddy还有另外一个赚钱机会， 就是从github上去搬运一些高star、好用的skill挂到这上面去售卖，拼一个信息差，前期赚… · [详情](../items/workbuddy-642.md) 𝕏
 - [Workbuddy的skill真多，而且是筛选过的，不用去github…](https://skillhub.cn/skills?sortBy=score) — Workbuddy的skill真多，而且是筛选过的，不用去github找了，集成了，连安装提示词都写好了，你可以直接让codex帮你装，真… · [详情](../items/workbuddy-skill-github.md) 𝕏
