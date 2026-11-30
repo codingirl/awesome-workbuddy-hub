@@ -6,9 +6,9 @@ Maintainer: [Azo / 阿佐](https://x.com/azuo_blog) ([@azuo_blog](https://x.com/
 
 Thanks to upstream lists: sandbaseai/awesome-workbuddy, semlinker/awesome-workbuddy, AlephAITech/WorkBuddyGuide, yehuzi2026/workbuddy-skills-hub, shuangying0001-beep/awesome-workbuddy-skills, and sandbaseai/workbuddy-skill, plus everyone who shared on X.
 
-A curated, de-duplicated index of **3368** community resources for Tencent **WorkBuddy** (AI desktop work agent): skills, workflows, tutorials, prompts, cases and tips — collected from X (Twitter) posts and several open-source GitHub lists. Each entry links to its original sources.
+A curated, de-duplicated index of **3245** community resources for Tencent **WorkBuddy** (AI desktop work agent): skills, workflows, tutorials, prompts, cases and tips — collected from X (Twitter) posts and several open-source GitHub lists. Each entry links to its original sources.
 
-Skills 685 · Workflows 169 · Tutorials 467 · Knowledge 1361 · Prompts 238 · Cases 256 · Tools/Other 192
+Skills 658 · Workflows 161 · Tutorials 439 · Knowledge 1314 · Prompts 232 · Cases 249 · Tools/Other 192
 
 - Full list (Chinese-first descriptions): [README.md](README.md)
 - Machine-readable data: [data/items.json](data/items.json); method and limits: [data/README.md](data/README.md)
@@ -41,9 +41,9 @@ Skills 685 · Workflows 169 · Tutorials 467 · Knowledge 1361 · Prompts 238 ·
 - [WorkBuddy 必装的 10 个 Skill 神器](https://x.com/iluciddreaming/status/2073301795762553184) — Skills · [details](items/workbuddy-10-skill.md)
 - [WorkBuddy 你必须知道的 100 个小技巧（进阶版）](https://x.com/zhouluobo/status/2121537349943500939) — Knowledge & Tips · [details](items/workbuddy-100-2.md)
 - [我用 WorkBuddy 做了一套自动出稿流程，附详细教程](https://x.com/liyue_ai/status/2117945151431864391) — Tutorials & Guides · [details](items/workbuddy-14.md)
-- [我这篇WorkBuddy教程在公众号跑出8万多浏览，还在狂涨，仅次于卡…](https://x.com/zjp1997720/status/2083078022043979796) — Tutorials & Guides · [details](items/workbuddy-8-2.md)
 - [WorkBuddy 实战蓝皮书开源发布](https://x.com/canghe/status/2076513303778742620) — Tutorials & Guides · [details](items/workbuddy-15.md)
-- [拿下腾讯Workbuddy ！！！！！！](https://x.com/404jsh/status/2122610370682757226) — Knowledge & Tips · [details](items/workbuddy-16.md)
+- [AI 人生复刻短视频：零基础做出爆款「体验 100 种人生」的喂饭级教程](https://x.com/aiqurious/status/2071213103505870899) — Tutorials & Guides · [details](items/ai-100.md)
+- [workbuddy ai，deepseek v4.1 flash免费，…](https://x.com/sdjn_wgc/status/2112323132841209960) — Prompts · [details](items/workbuddy-ai-deepseek-v4-1-flash.md)
 
 ## Sources
 

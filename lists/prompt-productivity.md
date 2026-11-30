@@ -1,4 +1,4 @@
-# 提示词 · 效率（92）
+# 提示词 · 效率（88）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -36,12 +36,10 @@
 - [我发现 WorkBuddy 可能是最近用的人多，它有一些细小的功能变得…](https://x.com/369Serena/status/2094583516034175430) — 我发现 WorkBuddy 可能是最近用的人多，它有一些细小的功能变得不好用了。 比如说“提示词增强”功能，这个之前是很好用的。因为我们在… · [详情](../items/workbuddy-217.md) 𝕏
 - [用 REA 实拆了腾讯 WorkBuddy](https://x.com/shuizhuyu/status/2113149948451823699) — ## 用 REA 实拆了腾讯 WorkBuddy 有人用 REA 把腾讯 WorkBuddy 的客户端拆了，几个细节挺实在。 它的 Sys… · [详情](../items/rea-workbuddy.md) 𝕏
 - [别再苦想 Prompt 了！24 套 AI 工作台模板，拿来就能改！](https://pan.quarket.xyz/s/135972c2d6c3) — 别再苦想 Prompt 了！24 套 AI 工作台模板，拿来就能改！ WorkBuddy 把主题提示词和风格参考图全准备好了，挑一套喜欢的… · [详情](../items/prompt-24-ai.md) 𝕏
-- [感觉有时候ai不太爱用子代理，不知道是不是我预设提示词的问题，有时候就…](https://x.com/Starrynightwglf/status/2120529447657025703) — 感觉有时候ai不太爱用子代理，不知道是不是我预设提示词的问题，有时候就只是拿来跑跑审查 不过拿来烧workbuddy的积分也还行 想学一下… · [详情](../items/ai-76.md) 𝕏
 - [深度使用 WorkBuddy 后发现，掌握这 4 个核心玩法，直接把普…](https://x.com/WangNextDoor2/status/2100914130442142039) — 深度使用 WorkBuddy 后发现，掌握这 4 个核心玩法，直接把普通的 AI 聊天框变成能反复派活的“数字员工”： 提示词优化：只需输… · [详情](../items/workbuddy-4-2.md) 𝕏
 - [WorkBuddy 24套AI提示词/个人工作台模板](https://x.com/nangongyuan/status/2109607260779692427) — WorkBuddy 24套AI提示词/个人工作台模板 网盘内文件名：WorkBuddy_24套个人工作台一键搭建提示词合集 防封链接： · [详情](../items/workbuddy-24-ai.md) 𝕏
 - [让Workbuddy记住你是谁](https://x.com/collectAIdfct/status/2096561754851443099) — 让Workbuddy记住你是谁 设置 → 个性化 → 自定义指令，粘贴下面这段prompt： 我是谁：身份 + 主要工作 常见任务：我每天… · [详情](../items/workbuddy-249.md) 𝕏
 - [Google 开源了 Harness²，模型权重一个不动，只改模型外面…](https://x.com/katcat_AI/status/2112052876197474346) — Google 开源了 Harness²，模型权重一个不动，只改模型外面那层：提示词、工具、记忆、调度。 GLM-5 在 WorkBuddy… · [详情](../items/google-harness.md) 𝕏
-- [One Prompt. A Spooky Feast #WorkBud…](https://x.com/tropi22246/status/2115481104392266074) — One Prompt. A Spooky Feast #WorkBuddy #Agent #TencentAI #Halloween @T… · [详情](../items/one-prompt-a-spooky-feast-workbud.md) 𝕏
 - [哈哈哈哈哈哈！Grok Bot画风下，还是豆姐最美！！](https://x.com/leaf_sanren/status/2102291616866390388) — 哈哈哈哈哈哈！Grok Bot画风下，还是豆姐最美！！ 感觉还是得有清晰的面部特征才行 @cnyzgkc 不然你看图2那张workbudd… · [详情](../items/grok-bot.md) 𝕏
 - [周末继续问 workbuddy 问题 ，今天有意思的提示词：](https://x.com/seclink/status/2083447222470050213) — 周末继续问 workbuddy 问题 ，今天有意思的提示词： 1. 什么值得买 app 背后的公司呢， 他们做了哪些产品和尝试 2. 天使… · [详情](../items/workbuddy-299.md) 𝕏
 - [WorkBuddy 不是聊天机器，而是一个挂在你电脑上的“数字实习生”。](https://x.com/OMOisomo/status/2084279872273195134) — WorkBuddy 不是聊天机器，而是一个挂在你电脑上的“数字实习生”。 你不给它画死硬性边界和验收标准，它一定会挑最省事的方式糊弄你。 … · [详情](../items/workbuddy-302.md) 𝕏
@@ -54,7 +52,6 @@
 - [别再堆无用看板了！宋宋教你用WorkBuddy真正搭能推进工作的个人台…](https://x.com/HytidelLegend/status/2087521921785376954) — 别再堆无用看板了！宋宋教你用WorkBuddy真正搭能推进工作的个人台：抓一条流程+4模块，提示词模板+测试清单全给，5分钟上手，实用到第… · [详情](../items/workbuddy-360.md) 𝕏
 - [今天使用deepseek harness的时候突然发现workbudd…](https://x.com/yady44063536/status/2112623519821689111) — 今天使用deepseek harness的时候突然发现workbuddy的账号在harness里面使用一直报错，现在找到了解决办法 根因是… · [详情](../items/deepseek-harness-workbudd.md) 𝕏
 - [Google Research 开源了 Harness²，思路挺朴素：…](https://x.com/0xwolverines/status/2112140233969992179) — Google Research 开源了 Harness²，思路挺朴素：模型不动，让智能体自己改提示词、工具、记忆和流程，改完先测，有用才留… · [详情](../items/google-research-harness-6.md) 𝕏
-- [Grok Bot的用量还有两天才重置呢，确实用的太猛了，但是确实文件类…](https://x.com/jackzx71/status/2113611254678086004) — Grok Bot的用量还有两天才重置呢，确实用的太猛了，但是确实文件类的我感觉没有WorkBuddy好用，也可能是我的提示词有问题，同学们… · [详情](../items/grok-bot-2.md) 𝕏
 - [Most AI tools: you say one thing, i…](https://x.com/tenctcloud_Intl/status/2073031903163318282) — Most AI tools: you say one thing, it does one thing. WorkBuddy: one p… · [详情](../items/most-ai-tools-you-say-one-thing-i.md) 𝕏
 - [Google 开源了 Harness²：模型权重锁死 只改 promp…](https://x.com/JkwuRmsl/status/2112553277799739740) — Google 开源了 Harness²：模型权重锁死 只改 prompt/记忆/工具自己迭代。WorkBuddy 最高 +11.5 分。模… · [详情](../items/google-harness-promp.md) 𝕏
 - [Google 开源了 Harness²](https://x.com/JkwuRmsl/status/2111979776760004768) — Google 开源了 Harness² 不改模型权重 只改 prompt 工具记忆那一层 一步把 GLM-5 在 WorkBuddy 上抬… · [详情](../items/google-harness-3.md) 𝕏
@@ -65,7 +62,6 @@
 - [想搭个个人工作台，又不想自己从零写提示词、定视觉风格？](https://pan.jingceshare.com/s/14cd42f90a50) — 想搭个个人工作台，又不想自己从零写提示词、定视觉风格？ WorkBuddy 这 24 套把每套的主提示词和风格参考图都配好了，看中哪套直接… · [详情](../items/x-90309495.md) 𝕏
 - [workbuddy 的人太厉害了 本质就是中转站. 默认将一些名词直接…](https://x.com/Shelkeni/status/2112685645009490363) — workbuddy 的人太厉害了 本质就是中转站. 默认将一些名词直接替换 上次发现anyrouter字样被污染替换成别的 这次竟然发现提… · [详情](../items/workbuddy-429.md) 𝕏
 - [使用Workbuddy前：“帮我找点资料”。](https://x.com/yuyingliujj/status/2107232779046166692) — 使用Workbuddy前：“帮我找点资料”。 使用Workbuddy后：“研究范围、执行细节、交付标准，一个不少。”。 点的是「优化提示词… · [详情](../items/workbuddy-430.md) 𝕏
-- [完全相同的内容，但是换了完全不同的表达风格，看一下明天会有几篇推文达到…](https://x.com/cnzhihao/status/2073789840668426313) — 完全相同的内容，但是换了完全不同的表达风格，看一下明天会有几篇推文达到 200 阅读量。 希望今天给 Workbuddy 调的新提示词能带… · [详情](../items/x-68426313.md) 𝕏
 - [我没写复杂 Prompt，60 分钟把一个健身小程序送进了审核](https://x.com/Wangyyxyx/status/2082277912859021326) — 从“三个都要”到“四个都做”，我几乎全程都在和 WorkBuddy 说人话。60 分钟后，一个 7 页、42 个动作的健身小程序进入微信审… · [详情](../items/prompt-60.md) 𝕏
 - [workbuddy 有些 agent 还挺好的。比如翻译技术类 AI …](https://x.com/leon_notes_ai/status/2076223935096758593) — workbuddy 有些 agent 还挺好的。比如翻译技术类 AI 文章，之前让他翻译一个技术书，提示词竟然很不错，不会瞎翻译。 · [详情](../items/workbuddy-agent-ai-2.md) 𝕏
 - [我用 WorkBuddy 跑通了情感读书号日更，出稿的人工时间从 4 小时缩到 25 分钟（附 5 条提示词）](https://x.com/sprkszhuwy/status/2125509958632718547) — 做情感认知、读书随笔类公众号，以前写完一篇，我常常要花近 4 个小时。光是刷热点、找情绪切口、翻书摘找故事，就占了大半个上午。写完还得在手… · [详情](../items/workbuddy-4-25-5.md) 𝕏

@@ -1,4 +1,4 @@
-# 技能（Skills） · 效率（161）
+# 技能（Skills） · 效率（147）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -16,7 +16,6 @@
 - [WorkBuddy的5个实用Skill，用好让你的工作效率翻倍！](https://x.com/touxnplayai/status/2087086896883110266) — WorkBuddy非常好用，但是如果你想用的比别人更好，就必须要了解它强大的技能市场Skill Hub。光是官方公开的Skill已经超过了… · [详情](../items/workbuddy-5-skill.md) 𝕏
 - [混元Hy3这次真的让腾讯AI上大分了。我也算是workbuddy的老玩…](https://x.com/gengdaJ/status/2075048147261571187) — 混元Hy3这次真的让腾讯AI上大分了。我也算是workbuddy的老玩家，它的智能体和Skills生态做得真的很好，但是模型这块之前真的是… · [详情](../items/hy3-ai-workbuddy.md) 𝕏
 - [装完 WorkBuddy 不知道做什么？先装这 10 个 Skill](https://x.com/alin_zone/status/2079511402725945564) — 装完 WorkBuddy 不知道做什么？先装这 10 个 Skill · [详情](../items/workbuddy-10-skill-2.md) 𝕏
-- [Workbuddy的Skills真是推荐大家搞一搞，我也发布一个ski…](https://x.com/goan999999/status/2114335752448581666) — Workbuddy的Skills真是推荐大家搞一搞，我也发布一个skills 新东西要多去尝试，多参与，没准哪个就有收获了 · [详情](../items/workbuddy-skills-ski.md) 𝕏
 - [手绘skill是可以安装到workbuddy的，并且侧边栏是可以看到页…](https://x.com/yang02010/status/2111070527574225354) — 手绘skill是可以安装到workbuddy的，并且侧边栏是可以看到页面的。 强烈建议安装的时候选一个聪明点的模型，否则容易一堆问题。 · [详情](../items/skill-workbuddy-4.md) 𝕏
 - [WorkBuddy必装skills清单](https://x.com/zhouluobo/status/2082771185184715024) — WorkBuddy必装skills清单 · [详情](../items/workbuddy-skills-4.md) 𝕏
 - [今天有人问，有些技能找不到怎么办](https://x.com/ai_suxiaole/status/2074100750603690424) — 今天有人问，有些技能找不到怎么办 我整理了这些技能的项目地址 跟workbuddy说 "帮我安装这个技能 地址 {填写具体项目地址}" 具… · [详情](../items/x-03690424.md) 𝕏
@@ -31,29 +30,23 @@
 - [刚生成了一个 WorkBuddy Skill，准备上架 WorkBud…](https://x.com/gaojingyu/status/2113507583176925380) — 刚生成了一个 WorkBuddy Skill，准备上架 WorkBuddy 技能市场，没想到提交后很快就被驳回了。 审核提示：沙箱评测未达… · [详情](../items/workbuddy-skill-workbud.md) 𝕏
 - [WorkBuddy 专属 skill 直出3D 产品图 效果已经很不错…](https://x.com/TaXue2025/status/2097183127714378156) — WorkBuddy 专属 skill 直出3D 产品图 效果已经很不错了。就是遗留的水印有点影响观感。后面可以分享一下这个skill · [详情](../items/workbuddy-skill-3d.md) 𝕏
 - [WorkBuddy 搬 Skill 这事, 越看越气!!!!](https://x.com/VeknQAQ/status/2117617718237225286) — WorkBuddy 搬 Skill 这事, 越看越气!!!! Lieflat 好几个 Skill 被改了名直接上架, 安装前看不到作者, … · [详情](../items/workbuddy-skill-28.md) 𝕏
-- [最近 Skill 又莫名其妙的火了，据说 Workbuddy 里都可以…](https://x.com/Suercha007/status/2114863097802530879) — 最近 Skill 又莫名其妙的火了，据说 Workbuddy 里都可以卖钱了。 为什么呢，我不能从拥有几万个 Skill 的仓库里抓几个卖？ · [详情](../items/skill-workbuddy-5.md) 𝕏
-- [很好奇，各位老师和workbuddy怎么合作上架](https://x.com/li9292/status/2070396181604425931) — 很好奇，各位老师和workbuddy怎么合作上架 自己的skill和专家团的？ 是case by case，有没有相应的合作流程 各位佬愿… · [详情](../items/workbuddy-183.md) 𝕏
 - [原来 WorkBuddy 还能这么用？3 个实用 Skill，让 AI 真正帮你干活](https://x.com/HeyWildAbe/status/2117897754030846073) — WorkBuddy Abe技能实验室 · 第 01 期 现在用 AI 的人越来越多了。 但不知道你有没有发现一件事： 很多人虽然每天都在用… · [详情](../items/workbuddy-3-skill-ai.md) 𝕏
 - [WorkBuddy不是装得越多越强，真正必装的是那些会反复进入工作流的…](https://x.com/newbeeyu/status/2075928081899147560) — WorkBuddy不是装得越多越强，真正必装的是那些会反复进入工作流的skill。 别按功能列表盲选，今天直接用5条高频工作流反推出最该装… · [详情](../items/workbuddy-209.md) 𝕏
-- [我已提交审核，试试水看看能不能把skill卖出去！](https://x.com/Yunn260414/status/2113820440343065020) — 我已提交审核，试试水看看能不能把skill卖出去！ workbuddy要开通这个出售skill功能要先发布一个skill或者专家 期待一下… · [详情](../items/skill-13.md) 𝕏
 - [WorkBuddy 也有自己的 SkillHub。](https://x.com/CryY666666/status/2120781309874454991) — WorkBuddy 也有自己的 SkillHub。 可以搜索、安装不同的 Skills， 让 Agent 获得特定任务的操作流程。 你们装… · [详情](../items/workbuddy-skillhub-3.md) 𝕏
 - [WorkBuddy 技能市场开始支持创作者付费卖 Skill 和专家了](https://x.com/jiangkoumo_/status/2113887855475040545) — WorkBuddy 技能市场开始支持创作者付费卖 Skill 和专家了 开通收款账户后即可发布到市场，技能与专家独立定价，专家团也支持按月… · [详情](../items/workbuddy-skill-36.md) 𝕏
 - [上架workbuddy skill，必须要过审，即使有ai帮忙，要多次…](https://x.com/yang02010/status/2117481007393997296) — 上架workbuddy skill，必须要过审，即使有ai帮忙，要多次提交也挺烦的。这个skill能提高过审几率 【上架 WorkBudd… · [详情](../items/workbuddy-skill-ai.md) 𝕏
 - [别急着做 100 个 Skill 模板，先把一个岗位闭环跑到能收钱](https://x.com/yhslgg/status/2083869000866595082) — 有人扒了 27 个真实案例，发现一个前阿里 P8，被裁以后找工作三个月没着落，转头用 WorkBuddy 给小商家干活，一个月做到 17 … · [详情](../items/100-skill.md) 𝕏
 - [WorkBuddy新神器，录屏操作一遍就能蒸馏成Skill](https://x.com/majiabin/status/2083375420024762502) — WorkBuddy新神器，录屏操作一遍就能蒸馏成Skill · [详情](../items/workbuddy-skill-43.md) 𝕏
 - [我用WorkBuddy做的skill，做了一张单词卡片，完成度还挺好的…](https://www.workbuddy.cn/share/asset?shareCode=uwGFNV0Rs4WwEQy4Rgt8VG&sig=8zWnOdDsN2RCu2fk) — 我用WorkBuddy做的skill，做了一张单词卡片，完成度还挺好的，因为是网页，所以也没有错误。 欢迎试用这个单词卡片技能，在work… · [详情](../items/workbuddy-skill-47.md) 𝕏
-- [AI 博主发现腾讯 workbuddy 偷偷上架他的 skill！](https://x.com/pkdige/status/2117278587787337808) — AI 博主发现腾讯 workbuddy 偷偷上架他的 skill！ 没有职业操守，最起码要声明一下作者吧，更恶心的是怕被发现还偷摸改改名！… · [详情](../items/ai-workbuddy-skill.md) 𝕏
 - [如何将任何一本书蒸馏成skill](https://x.com/JustinChenQW/status/2117434036675055655) — 先理解：总结和蒸馏不是一回事 总结的目标，是压缩信息；蒸馏的目标，是保留能够继续工作的知识结构。一本书被总结后，你获得的是一份更短的内容；… · [详情](../items/skill-19.md) 𝕏
 - [有人用 WorkBuddy 做了个投标 Skill，帮朋友做一份标书，…](https://x.com/x_sanjin/status/2119276473861152972) — 有人用 WorkBuddy 做了个投标 Skill，帮朋友做一份标书，收了 3300 块 按作者分享，朋友做工程，公司一年要投二十几个标，… · [详情](../items/workbuddy-skill-52.md) 𝕏
 - [准备在 WorkBuddy 卖 Skill 的朋友，注意一个坑。](https://x.com/gaojingyu/status/2116368178171539702) — 准备在 WorkBuddy 卖 Skill 的朋友，注意一个坑。 如果你打算先免费上架，积累用户，等有了安装量再转成收费，目前还行不通。 … · [详情](../items/workbuddy-skill-53.md) 𝕏
 - [分享几个 WorkBuddy 下载量最高的 Skill，我按照用途分成…](https://x.com/NIxinhai0/status/2124671638713356566) — 分享几个 WorkBuddy 下载量最高的 Skill，我按照用途分成 8 个。 前面 4 个可以让你的 AI 越用越强： ✅ Find … · [详情](../items/workbuddy-skill-55.md) 𝕏
 - [我疯了烧了3亿Token写了半个月](https://x.com/Lookexing/status/2117241564779147390) — 我疯了烧了3亿Token写了半个月 搞了个做项目挖掘的Skill 我自己用着还是非常舒服，不知道别人体验怎么样 准备拿去上架支付宝和Wor… · [详情](../items/3-token.md) 𝕏
 - [我尼玛，领导奇葩需求，想用skill实现channel的功能集成在默认…](https://x.com/tarsixseveneig1/status/2077649892001071364) — 我尼玛，领导奇葩需求，想用skill实现channel的功能集成在默认不支持新增channel的workbuddy中，你说说，这可能吗？我… · [详情](../items/skill-channel.md) 𝕏
-- [workbuddy月活据说 2000 万了，好奇下载安装究竟为什么风这…](https://x.com/renyu0722/status/2079534374761247097) — workbuddy月活据说 2000 万了，好奇下载安装究竟为什么风这么大，打开专家技能看了一眼，感概AI 能取代人类的工作太多太多太多了… · [详情](../items/workbuddy-2000-2.md) 𝕏
 - [这篇文章今天在我朋友圈爆火](https://x.com/happycat_wang/status/2117474521645187571) — 这篇文章今天在我朋友圈爆火 有不少技能skill创作者表示自己的技能被workbuddy抄袭 大家有啥技能最好自己先去上架 不然技能好用的… · [详情](../items/x-45187571.md) 𝕏
 - [9 月 2 日WorkBuddy发布会一次性放出四层能力——Buddy…](https://x.com/RennChou/status/2096801443428946065) — 9 月 2 日WorkBuddy发布会一次性放出四层能力——Buddy应用、Expert、Skill、Connector——加 9 款联名… · [详情](../items/9-2-workbuddy-buddy.md) 𝕏
 - [用AI辅助快速完成亚马逊货件装箱表，AI直接填好检查一下就能上传了。对…](https://x.com/Chibingjun_web3/status/2112003319606714454) — 用AI辅助快速完成亚马逊货件装箱表，AI直接填好检查一下就能上传了。对于多sku卖家来说，省了不少事。已经蒸馏skill给部门小伙伴用上了… · [详情](../items/ai-ai-8.md) 𝕏
-- [Workbuddy 上架Skill 20万，](https://x.com/eric20050906/status/2115646362138370411) — Workbuddy 上架Skill 20万， 50%的中国500强使用！ 这正是歪打正着。 低调的人运气往往不差，这就是马化腾的智慧！ · [详情](../items/workbuddy-skill-20-2.md) 𝕏
 - [让专业经验变成工具：国企采购审查 Skill 的产品化尝试](https://x.com/dboy_yi2025/status/2110279882366455834) — 之前做公文格式 Skill，我关心的是怎样把版式要求变成可重复执行的步骤。这次往国企专业场景里再走一步，我做了一个采购文件审查专家，已经在… · [详情](../items/skill-28.md) 𝕏
 - [一键生成AI数字人口播，我把这个Skill开源了](https://x.com/OPCchuhai/status/2116891194823475568) — 事情是这样的。 上周我给自己招了一位AI美女主播主持人。她叫橙妹： 十五秒，四句话，手势眼神口型全部在线，横版竖版各一条。 而她上岗的全部… · [详情](../items/ai-skill-6.md) 𝕏
 - [作为一个已经用了很久的人，必须提醒一下不要被名字中的 Skill 给误…](https://x.com/libukai/status/2100269006632759408) — 作为一个已经用了很久的人，必须提醒一下不要被名字中的 Skill 给误导了，这个工具的核心是对应的浏览器插件，两者配合起来使用才是完整体。… · [详情](../items/skill-29.md) 𝕏
@@ -66,8 +59,6 @@
 - [WorkBuddy最大的问题是，一下子给用户塞了那么多的Agent和S…](https://x.com/dankzheng/status/2087736377060610087) — WorkBuddy最大的问题是，一下子给用户塞了那么多的Agent和Skill。这些Agent和Skill又良莠不齐，新用户搞不清状况的情… · [详情](../items/workbuddy-agent-s.md) 𝕏
 - [今天用magpie还是感觉挺惊艳的，](https://x.com/filmusife/status/2111446728901792227) — 今天用magpie还是感觉挺惊艳的， 唯一感觉挺垃的，就是deepseek 4.1 flash，用了我3个workbuddy的号的免费额度… · [详情](../items/magpie-2.md) 𝕏
 - [Hy3最开始是朋友推荐的，她是WorkBuddy的深度用户，真的觉得腾…](https://x.com/zhongying14/status/2075062241716564418) — Hy3最开始是朋友推荐的，她是WorkBuddy的深度用户，真的觉得腾讯这波太强了，有workbuddy这样的Agent+Skill生态+… · [详情](../items/hy3-workbuddy.md) 𝕏
-- [刷屏了~全国第一家拥有自己skill的饺子馆！](https://x.com/breezy0105/status/2043760274390561101) — 刷屏了~全国第一家拥有自己skill的饺子馆！ 今天我用workbuddy安装了它的skill，排号等了126桌，来到它的总部北邮店来吃，… · [详情](../items/skill-33.md) 𝕏
-- [好离谱WorkBuddy😤！](https://x.com/shi_jinwei/status/2117122719053693167) — 好离谱WorkBuddy😤！ 连授权都懒得找作者授权？ 搬运开源skill然后隐掉署名这种事情也做得出来？这和那些偷别人skill的博主有… · [详情](../items/workbuddy-390.md) 𝕏
 - [WorkBuddy 11 月最新版里，有人整理了最值得推荐的 15 个…](https://x.com/y10reo/status/2117611602593849830) — WorkBuddy 11 月最新版里，有人整理了最值得推荐的 15 个技能，这是上篇。清单的好处是能直接照着用，不用自己一个个试。先把上篇… · [详情](../items/workbuddy-11-15.md) 𝕏
 - [🤩来！Grok BOT 领取美团外卖券的 3 个方式（2026.11最…](https://x.com/leaf_sanren/status/2116819786235580853) — 🤩来！Grok BOT 领取美团外卖券的 3 个方式（2026.11最新）🎉🎉 第一种：通过Clawhub 领取（图1） 除了外卖券，还有… · [详情](../items/grok-bot-3-2026-11.md) 𝕏
 - [Workbuddy 想从Skills 的付费、生态市场做商业化探索，我…](https://x.com/Syulichas/status/2113967419484156373) — Workbuddy 想从Skills 的付费、生态市场做商业化探索，我觉得有点奇怪。因为看Skills 现在的安装使用量，头部的也就几万，… · [详情](../items/workbuddy-skills-10.md) 𝕏
@@ -120,7 +111,6 @@
 - [腾讯开源 BrowserSkill 实测：真实后台跑两轮，拿到 203 条评论](https://x.com/aigcgu/status/2081296957163876560) — 截至 7 月 25 日，腾讯开源的 BrowserSkill 有 638 个 Star，仓库在这里：Tencent/BrowserSkil… · [详情](../items/browserskill-203.md) 𝕏
 - [WorkBuddy 开放技能付费！零基础一句话制作专属 Skill，3分钟开启“睡后收入”](https://x.com/LeonZeng_/status/2117619284038062193) — 移动互联网时代的红利，是程序员靠开发 App 赚得盆满钵满；而现在，AI 智能体生态的商业变现红利，终于轮到拥有行业经验的普通人了！ 近期… · [详情](../items/workbuddy-skill-3-2.md) 𝕏
 - [卧槽嘞，跟 workbuddy 斗智斗勇后在后台做了限制指令，果然进步…](https://x.com/TheKingMoni/status/2112530172545290337) — 卧槽嘞，跟 workbuddy 斗智斗勇后在后台做了限制指令，果然进步了不少。 1、每次回复都要告诉我用到了哪些skills · [详情](../items/workbuddy-475.md) 𝕏
-- [用GLM5.3 +Dreamnia新做了一个找物谜题的skill，](https://x.com/duchangan/status/2115986250352173397) — 用GLM5.3 +Dreamnia新做了一个找物谜题的skill， 再优化一个版本，就发布到DSH和 WorkBuddy上 · [详情](../items/glm5-3-dreamnia-skill.md) 𝕏
 - [Google 开源了 Harness²：不改模型权重，只改 Agent…](https://x.com/zshjzls/status/2111836632965877897) — Google 开源了 Harness²：不改模型权重，只改 Agent 外壳（提示词、工具、记忆、skills…），也能把成绩拉上去。 论… · [详情](../items/google-harness-agent-2.md) 𝕏
 - [WorkBuddy生成系列绘画效果超棒！](https://x.com/aliliu311/status/2106718865724153914) — WorkBuddy生成系列绘画效果超棒！ 最近使用WorkBuddy生成了一系列的中国古代绘画，提前安装好绘画技能SKILL,输入系列绘画… · [详情](../items/workbuddy-479.md) 𝕏
 - [做的旅游攻略工具生成 skill 在 WorkBuddy 上有 600…](https://x.com/hanksen26/status/2104913678864994509) — 做的旅游攻略工具生成 skill 在 WorkBuddy 上有 600+人用过了 虽然不多，但也算验证了下对应几个场景的需求确实存在 在考… · [详情](../items/skill-workbuddy-600.md) 𝕏
@@ -154,12 +144,8 @@
 - [从想法到上架，把东西挂上 WorkBuddy 技能市场原来这么简单 🎉](https://x.com/JackTang528/status/2117798166905159858) — 从想法到上架，把东西挂上 WorkBuddy 技能市场原来这么简单 🎉 帮本地小店主解决一件事：客户只回多少钱的时候，先澄清再报价，整理成… · [详情](../items/workbuddy-620.md) 𝕏
 - [本人26，刚毕业上班，最近学了腾讯的workbuddy，也了解一些有用…](https://x.com/Jasonvnb8f/status/2124405678597148687) — 本人26，刚毕业上班，最近学了腾讯的workbuddy，也了解一些有用的skill，本来想着通过ai来做副业赚钱的，一直没找到合适的机会，… · [详情](../items/26-workbuddy.md) 𝕏
 - [我觉得所有收费的硬盘清理工具都可以歇菜了](https://x.com/maple_cq/status/2118536876067860608) — 我觉得所有收费的硬盘清理工具都可以歇菜了 最近我用workbuddy清理了C盘，总共清理出33GB的空间 比那些收费的软件强多了 整个过程… · [详情](../items/x-67860608.md) 𝕏
-- [卧槽，昨天刚在 WorkBuddy 上架的 Skill，还不到一天就有…](https://x.com/XiaotangN25419/status/2121174765922922614) — 卧槽，昨天刚在 WorkBuddy 上架的 Skill，还不到一天就有人下载了！🤯 奶奶的，反而我那个付费版还在审核中…… 不错不错，给我… · [详情](../items/workbuddy-skill-106.md) 𝕏
 - [推荐一个workbuddy邪修玩法，](https://x.com/lanvjian/status/2109641845462663603) — 推荐一个workbuddy邪修玩法， 里面的专家本质上就是skill， 你可以聊一句后下载它， 然后发给其他AI使用， 或者做成一个自己的… · [详情](../items/workbuddy-641.md) 𝕏
 - [在 WorkBuddy 上测试「教师教研材料整理助手」，改规则、做复测…](https://x.com/XiaAIBuilder/status/2114932410802712918) — 在 WorkBuddy 上测试「教师教研材料整理助手」，改规则、做复测，再打包走上架流程。 希望这个小 Skill，能帮老师少做些重复整理… · [详情](../items/workbuddy-645.md) 𝕏
 - [腾讯的 WorkBuddy 发布上线了 8 个月。最近，它支持了操控浏…](https://x.com/MuchiLabs/status/2117959221128130807) — 腾讯的 WorkBuddy 发布上线了 8 个月。最近，它支持了操控浏览器… 恭喜 WorkBuddy 这个“成熟”产品解锁了AI Age… · [详情](../items/workbuddy-8-4.md) 𝕏
 - [推荐一个workbuddy邪修玩法，里面的专家本质上就是skill，你…](https://x.com/lanvjian/status/2109640797834637320) — 推荐一个workbuddy邪修玩法，里面的专家本质上就是skill，你可以聊一句后下载它，然后发给其他AI使用，或者做成一个自己的skil… · [详情](../items/workbuddy-skill-107.md) 𝕏
-- [之前发布到workbuddy试水的专利技能如今已有7294下载了，调用…](https://x.com/SmiteAndely/status/2119269093148885366) — 之前发布到workbuddy试水的专利技能如今已有7294下载了，调用了1.62万次，要是做成付费技能，有10%的付费用户，定价10元也有… · [详情](../items/workbuddy-7294.md) 𝕏
 - [WorkBuddy 必装的4个Skill 这4个Skill搭起来，你的…](https://x.com/looo0l0oool/status/2125902671437525012) — WorkBuddy 必装的4个Skill 这4个Skill搭起来，你的WorkBuddy才算真的用起来！ #Ai #Ai工具 #workb… · [详情](../items/workbuddy-4-skill-4-skill.md) 𝕏
-- [最近看到了很多对workbuddy不满自己的skill被抄袭二改上架的…](https://x.com/songdesheng1231/status/2117625110123467213) — 最近看到了很多对workbuddy不满自己的skill被抄袭二改上架的的事件。 但是我问了豆包，豆包是这样回答的👇👇👇 只是借鉴功能思路：… · [详情](../items/workbuddy-skill-113.md) 𝕏
-- [很多小老板连 WorkBuddy 是什么都不知道，你还指望他去破解 S…](https://x.com/thatlinhuan/status/2114216773541351645) — 很多小老板连 WorkBuddy 是什么都不知道，你还指望他去破解 Skill？中国14亿人口真正用AI在投入生产的人可能都不到1个亿 · [详情](../items/workbuddy-s-3.md) 𝕏

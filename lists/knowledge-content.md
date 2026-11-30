@@ -1,4 +1,4 @@
-# 知识点与使用技巧 · 内容创作（132）
+# 知识点与使用技巧 · 内容创作（126）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -45,7 +45,6 @@
 - [马斯克是黄仁勋真正的朋友！](https://x.com/shitunote/status/2122129119207190815) — 马斯克是黄仁勋真正的朋友！ 患难见真情（A friend in need is a friend indeed） Appriciate E… · [详情](../items/x-07190815.md) 𝕏
 - [我和很多大厂的朋友聊天，基本上除了程序员，很多人对 AI 的认知就是豆…](https://x.com/rollingSirius/status/2091893669532180508) — 我和很多大厂的朋友聊天，基本上除了程序员，很多人对 AI 的认知就是豆包和 Workbuddy，多得是不知道 Agent 和 Skill … · [详情](../items/ai-53.md) 𝕏
 - [我在workbuddy里，用HY 4生成了一段给孩子演示太阳系行星运动…](https://x.com/shitunote/status/2119662335673749691) — 我在workbuddy里，用HY 4生成了一段给孩子演示太阳系行星运动的视频，让孩子理解一年的概念以及为什么不同星球的一年长短不同。如下。… · [详情](../items/workbuddy-hy-4.md) 𝕏
-- [就一定有搬运工](https://x.com/yangyi/status/2117246855293931643) — 只要能赚钱 就一定有搬运工 skills被workbuddy搬运了 一分钱没赚到 然后大家开始发帖子给workbuddy做广告 从前不知道… · [详情](../items/x-93931643.md) 𝕏
 - [噪音之后 · 视频播客｜WorkBuddy 能卖 skill 了，是 …](https://x.com/isnail/status/2117995285007790304) — 噪音之后 · 视频播客｜WorkBuddy 能卖 skill 了，是 AI 创作者的机会吗？ 腾讯 WorkBuddy 上线了付费 ski… · [详情](../items/workbuddy-skill-26.md) 𝕏
 - [Workbuddy其实有一个核心的功能被很多人忽略了，那就是自动化定时…](https://x.com/xiaomovps/status/2068934374142480844) — Workbuddy其实有一个核心的功能被很多人忽略了，那就是自动化定时任务。 我自己基本上就拿来搜集AI新闻和做自媒体选题，还有就是内容整… · [详情](../items/workbuddy-172.md) 𝕏
 - [我刚用workbuddy给这段内容生成了一段相关的短视频](https://x.com/shitunote/status/2084567355301195815) — 我刚用workbuddy给这段内容生成了一段相关的短视频 核心就两个步骤： 1.使用 视频生成专家 这个技能，将视频文案内容发给workb… · [详情](../items/workbuddy-173.md) 𝕏
@@ -64,7 +63,6 @@
 - [我并未订阅kimi的coding plan，而是使用的是workbud…](https://x.com/shitunote/status/2115076404920631470) — 我并未订阅kimi的coding plan，而是使用的是workbuddy国际版中的Kimi-K3.1-Pro 。 生成这个视频，仅需两步… · [详情](../items/kimi-coding-plan-workbud.md) 𝕏
 - [蝉镜 AI+ WorkBuddy 做数字人视频太夸张了，我刚刚让 AI…](https://github.com/agidesigner/WorkBuddy-ChanjingAI-Minimax-DigitalHuman-VIDEO-Gen) — 蝉镜 AI+ WorkBuddy 做数字人视频太夸张了，我刚刚让 AI参考一个蝉镜AI 的技能,skill的链接在这里: 我让 WorkB… · [详情](../items/ai-workbuddy-ai-2.md) 𝕏
 - [我用 K3 模型的 WorkBuddy ，解决了中转 CC 登录不了的…](https://x.com/QianWenFlow/status/2087952016706601413) — 我用 K3 模型的 WorkBuddy ，解决了中转 CC 登录不了的问题 又用中转 CC 解决了梯子的问题 最后恢复了网络，用回了原生 … · [详情](../items/k3-workbuddy-cc.md) 𝕏
-- [OK，兄弟们，我现在正在测试一下那个视频号的流量](https://x.com/jaker_Q/status/2120782382965928043) — OK，兄弟们，我现在正在测试一下那个视频号的流量 用 WorkBuddy 来搞 后续我会公布，AI 转接包，大家安装就能直接用了 · [详情](../items/ok.md) 𝕏
 - [啊啊啊啊😭😭！ 国庆了，WorkBuddy 也不给发个大额外卖券啊！！😣](https://x.com/leaf_sanren/status/2105484092703961101) — 啊啊啊啊😭😭！ 国庆了，WorkBuddy 也不给发个大额外卖券啊！！😣 我应该算 WorkBuddy 的铁杆日活了， 每天都用脚本自动打… · [详情](../items/workbuddy-282.md) 𝕏
 - [今天在优化我的AI以及SKILL](https://x.com/aigcgu/status/2107374763475890348) — 今天在优化我的AI以及SKILL (1)优化WORKBUDDY，让它打通并索引我的所有文件夹和数据/人物。是时候让AI进入我们的生活了。 … · [详情](../items/ai-skill-4.md) 𝕏
 - [WorkBuddy + Hyperframes 做视频](https://x.com/leiwh3/status/2113924193616322939) — WorkBuddy + Hyperframes 做视频 不用写代码，也不用一帧帧打关键帧。把一段文字、一个想法或一个文件丢给 WorkBu… · [详情](../items/workbuddy-hyperframes-2.md) 𝕏
@@ -91,10 +89,8 @@
 - [这是我上架的workbuddy专家](https://www.workbuddy.cn/share/asset?shareCode=Y2cXGwR2DgcDB5oF1HuIaE&sig=4jGztiK_kqnNAx30) — 这是我上架的workbuddy专家 这个专家的优点是0成本制作任意时长视频 1、不需要图片模型、 2、不需要声音模型 3、不需要视频模型 … · [详情](../items/workbuddy-409.md) 𝕏
 - [做视频博主的第一原则就是](https://x.com/kongge_space/status/2097951556536557877) — 做视频博主的第一原则就是 把输出视频当做第一要务，也就是把任何动作都当成视频脚本 详细展开下这个方法，就是比如我现在发的这个动态，比如我操… · [详情](../items/x-36557877.md) 𝕏
 - [WorkBuddy的一些隐藏功能，有点强，今晚调试了一个AI模特换装的…](https://x.com/CoderWanFeng/status/2124652095395758112) — WorkBuddy的一些隐藏功能，有点强，今晚调试了一个AI模特换装的skill。完全不用额外接视频、图片大模型就能用，纯花积分，背后是W… · [详情](../items/workbuddy-ai-46.md) 𝕏
-- [WorkBuddy 卖 Skill 这种骚操作是腾讯哪个大神想出来的？…](https://x.com/Jevik_AI/status/2115598298535063947) — WorkBuddy 卖 Skill 这种骚操作是腾讯哪个大神想出来的？这种低级的商业行为也就是一些野路子的自媒体和网创人干的事，他们居然还… · [详情](../items/workbuddy-skill-78.md) 𝕏
 - [踩了几次坑以后，我用 WorkBuddy + ima 搭了个材料写作知识库](https://x.com/XLinhaoAI/status/2077426452321230852) — 踩了几次坑以后，我用 WorkBuddy + ima 搭了个材料写作知识库 · [详情](../items/workbuddy-ima-6.md) 𝕏
 - [AI变现，睡觉也能赚钱？WorkBuddy技能也能卖钱了](https://x.com/juicebro888/status/2114530594168377484) — AI变现，睡觉也能赚钱？WorkBuddy技能也能卖钱了 · [详情](../items/ai-workbuddy-22.md) 𝕏
-- [核心不在WorkBuddy，而在于你这朋友他能找到愿意支付2万定制sk…](https://x.com/zjp1997720/status/2072598927585817007) — 核心不在WorkBuddy，而在于你这朋友他能找到愿意支付2万定制skill的老板，之前有电商的人找我定制一个拆解KOC带货视频脚本的sk… · [详情](../items/workbuddy-2-sk.md) 𝕏
 - [🎬 用 WorkBuddy 一句话就能生成视频！](https://x.com/yu20341365/status/2082116056542568712) — 🎬 用 WorkBuddy 一句话就能生成视频！ 像「把全球 GDP 排名做成 45 秒动态赛跑视频」这种需求，它不是堆特效剪辑，而是用代… · [详情](../items/workbuddy-447.md) 𝕏
 - [聪明人是极少数，很多人赚钱真的只靠信息差，工具使用的好真是改写生产效率…](https://x.com/8964tyrant/status/2120748653497536780) — 聪明人是极少数，很多人赚钱真的只靠信息差，工具使用的好真是改写生产效率，我误打误撞看了视频进了一个AI工具写小说的群，觉得他们卖课很贵不想… · [详情](../items/x-97536780.md) 𝕏
 - [AI 剪视频大盘点！HyperFrames/Remotion/Chatcut 哪个适合普通人搞自媒体？](https://x.com/Yuutofang45/status/2076371691744395352) — HyperFrames、Remotion 和 ChatCut 最近被自媒体博主宣传得神乎其神，号称“颠覆行业、干掉传统剪辑师”。 互联网用… · [详情](../items/ai-hyperframes-remotion-chatcut.md) 𝕏
@@ -127,8 +123,6 @@
 - [竖屏动画成片全程AI自动跑，连剪映都没打开。WorkBuddy装Hyp…](https://x.com/BiyangY57986/status/2117447199047221458) — 竖屏动画成片全程AI自动跑，连剪映都没打开。WorkBuddy装Hyper Frames技能：丢进文案或想法，自动拆分镜排版写动效，20分… · [详情](../items/ai-workbuddy-hyp.md) 𝕏
 - [看到很多财经自媒体开始用Workbuddy了，也愿意开始付费了，就感到…](https://x.com/Aiystansonia/status/2117479809374888375) — 看到很多财经自媒体开始用Workbuddy了，也愿意开始付费了，就感到好奇，之前难道没用吗 我也看到现在开始做做Skill了，感觉这是个一… · [详情](../items/workbuddy-599.md) 𝕏
 - [workbuddy太强了，小红书文案随便做，以前写一个文案，不知道则么…](https://x.com/ming5632xj/status/2118762990099181678) — workbuddy太强了，小红书文案随便做，以前写一个文案，不知道则么写，AI提示几遍都不对，现在只要用上这个skill，描述一下，你要一… · [详情](../items/workbuddy-603.md) 𝕏
-- [好家伙，跟真的一样，我还摆弄发型呢，赶紧冲吧，我了解到很多创业者还在死…](https://x.com/wdw020328/status/2102723779130720758) — 好家伙，跟真的一样，我还摆弄发型呢，赶紧冲吧，我了解到很多创业者还在死磕技术呢，现在是全民自媒体时代，胡楚靓一个视频给workbuddy干… · [详情](../items/x-30720758.md) 𝕏
-- [最近也在尝试用workbuddy 写公众号，之前搞活动领了很多积分](https://x.com/zerowq_eth/status/2073021339007635642) — 最近也在尝试用workbuddy 写公众号，之前搞活动领了很多积分 现在正是到了上战场的时候了 workbuddy 上面有很多skill … · [详情](../items/workbuddy-614.md) 𝕏
 - [梁子又勾引我，刚转到workbuddy就来这处。你们有没有感觉dsh用…](https://x.com/zhaofan201/status/2117416782998937814) — 梁子又勾引我，刚转到workbuddy就来这处。你们有没有感觉dsh用ds官方api，token花的特别快。我就中等强度测试一些代码写视频… · [详情](../items/workbuddy-dsh.md) 𝕏
 - [测试了几个AI视频出分镜的方式，发现用@TuyetloanP81840…](https://x.com/liangsi_x/status/2121332476761235760) — 测试了几个AI视频出分镜的方式，发现用@TuyetloanP81840的提示词+WorkBuddy调用LibTV的效果很有创意。直接用他的… · [详情](../items/ai-tuyetloanp81840.md) 𝕏
 - [给大家一个workbuddy的小技巧，不是特别依赖本地的项目可以在网页…](https://x.com/li_dongqia41191/status/2119785249643307171) — 给大家一个workbuddy的小技巧，不是特别依赖本地的项目可以在网页版制作，比如剪辑或者查资料制作3d建模等等，非常的快！我这个三十秒的… · [详情](../items/workbuddy-643.md) 𝕏

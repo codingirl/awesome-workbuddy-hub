@@ -1,9 +1,8 @@
-# 案例与实测 · 效率（92）
+# 案例与实测 · 效率（88）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
 - [deepseek-harness重磅开源，采用了一切皆插件的架构，也就…](https://x.com/aigclink/status/2087897992665919997) — deepseek-harness重磅开源，采用了一切皆插件的架构，也就是中国版的openclaw，体验了下可以称之为私有化的workbud… · [详情](../items/deepseek-harness.md) 𝕏
-- [卧槽，workbuddy才是最大赢家。](https://x.com/yanhua1010/status/2073038144577159516) — 卧槽，workbuddy才是最大赢家。 各种领域的专家、专家团，还有Skills，应有具有。 如果claude封号玩不了，值得好好体验一下… · [详情](../items/workbuddy-30.md) 𝕏
 - [我用Workbuddy做了个3D小游戏，附详细流程。](https://x.com/liyue_ai/status/2118645087705956455) — Workbuddy也能做3D小游戏？ 没错，国产大模型经过快速迭代，现在离闭源模型的能力差距其实不是很大了。 之前用Codex做过几款小游… · [详情](../items/workbuddy-3d.md) 𝕏
 - [实测！原来 workbuddy上deepseek v4.1 flash…](https://x.com/leo114119/status/2110923290449731833) — 实测！原来 workbuddy上deepseek v4.1 flash给的额度比opencode go 和 commandcode goa… · [详情](../items/workbuddy-deepseek-v4-1-flash.md) 𝕏
 - [腾讯服务器上线第二天就爆了，5个月拿了全国第一——我今天才装上，实测告诉你有手就能干](https://x.com/Shenmeili1213/status/2073343895170367904) — 7月2日 一条消息弹出来：腾讯WorkBuddy以日活跃账户数，成为中国PC端AI办公智能体市场第一。 不是融资第一，不是估值第一，是用户… · [详情](../items/5.md) 𝕏
@@ -49,7 +48,6 @@
 - [用别的 Agent 测试了一下，即使是 Workbuddy 这种相对比…](https://x.com/GuyiCyan/status/2110305035452305842) — 用别的 Agent 测试了一下，即使是 Workbuddy 这种相对比较拉的，也能出到不错的画面。但同时也存在一些问题： 1. 输出真的非… · [详情](../items/agent-workbuddy-4.md) 𝕏
 - [腾讯最近出品的 buddy 有点多，workbuddy、codebud…](https://x.com/Liange1qc/status/2116709058090840453) — 腾讯最近出品的 buddy 有点多，workbuddy、codebuddy、databuddy。 新的MusicBuddy上线，实测惊艳，… · [详情](../items/buddy-workbuddy-codebud.md) 𝕏
 - [WorkBuddy 国际版的免费模型快到头了。](https://x.com/ShawWhile/status/2105881055731622327) — WorkBuddy 国际版的免费模型快到头了。 客户端已接入 DeepSeek V4.1 Flash，第三方实测显示积分倍率为 0.00，… · [详情](../items/workbuddy-333.md) 𝕏
-- [国内的话，腾讯旗下的workbuddy比较火，](https://x.com/GaoYuShow/status/2116199578118795583) — 国内的话，腾讯旗下的workbuddy比较火， 安装了之后，还没有让它干最有价值的事情， 后续有好的体验会及时分享出来 #人工智能 #AI… · [详情](../items/workbuddy-341.md) 𝕏
 - [🤖【量子位】腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBu…](https://x.com/ppmmzzcn/status/2119778138850754616) — 🤖【量子位】腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满 770B总参数、49B激活参数， · [详情](../items/hy4-workbu.md) 𝕏
 - [实测 Trae Work 工程能力确实比 WorkBuddy 好很多。…](https://x.com/MindfulReturn/status/2088807266904580229) — 实测 Trae Work 工程能力确实比 WorkBuddy 好很多。WorkBuddy 虽然功能多一点场景多一点，但是总有这样那样的小问… · [详情](../items/trae-work-workbuddy.md) 𝕏
 - [🔥 还在用积分烧旗舰的，先停一下](https://x.com/halozhangyu/status/2110272955565445136) — 🔥 还在用积分烧旗舰的，先停一下 WorkBuddy 国际端 DeepSeek-V4.1-Flash 免费窗还在（热帖实测到 10/31）… · [详情](../items/x-65445136.md) 𝕏
@@ -89,8 +87,6 @@
 - [说在workbuddy上卖技能挣钱的，都是扯的](https://x.com/woodbear009/status/2117226047725011039) — 说在workbuddy上卖技能挣钱的，都是扯的 这刚起步阶段，审核就一周多了还没动静，这体验，生态怎么建的起来。看了一些已经上线的收费技能… · [详情](../items/workbuddy-608.md) 𝕏
 - [突发：DS V4.1 Pro 疑似出现在 WorkBuddy 模型列表](https://x.com/leo114119/status/2117578062367772684) — 突发：DS V4.1 Pro 疑似出现在 WorkBuddy 模型列表 有群友爆出说tx的workbuddy，获取到deepseek 4.… · [详情](../items/ds-v4-1-pro-workbuddy.md) 𝕏
 - [下午有兄弟问海外版 workbuddy 是否也有反复手机版](https://x.com/mspd4100/status/2112903018505236844) — 下午有兄弟问海外版 workbuddy 是否也有反复手机版 刚才验证来下，反正 apple store 美区没有找到 而且国内版实测网络限… · [详情](../items/workbuddy-632.md) 𝕏
-- [卧槽，workbuddy才是最大赢家。 各种领域的专家、专家团，还有S…](https://x.com/hppzyy/status/2073250630194663441) — 卧槽，workbuddy才是最大赢家。 各种领域的专家、专家团，还有Skills，应有具有。 如果claude封号玩不了，值得好好体验一下… · [详情](../items/workbuddy-s-2.md) 𝕏
 - [阶跃的 Step 5 Preview 上线 WorkBuddy 了，我…](https://x.com/hungryturbo/status/2109612651001364797) — 阶跃的 Step 5 Preview 上线 WorkBuddy 了，我之前写过实测文章，这次确实是实力上桌了。 限时免费到 10 月 25… · [详情](../items/step-5-preview-workbuddy.md) 𝕏
 - [🚀ego lite深度实测！免重复登录、不弹调试提示、独立Space！…](https://youtu.be/2RH73xU6O7M?is=cucjma8fLsxsD6-Y) — 🚀ego lite深度实测！免重复登录、不弹调试提示、独立Space！让WorkBuddy和你同时用一个浏览器互不打扰！终于不用和Agen… · [详情](../items/ego-lite-space.md) 𝕏
-- [最近 WorkBuddy 的风评好像变好了不少。](https://x.com/jerrychen0awi/status/2111479849982251385) — 最近 WorkBuddy 的风评好像变好了不少。 网上有人调侃：如果传闻属实，除了产品外壳是自己的，底层能力大量依赖 Claude，那就难… · [详情](../items/workbuddy-648.md) 𝕏
 - [腾讯混元Hy4开源模型在实测中表现突出，配合WorkBuddy多模态A…](https://www.qbitai.com/2026/11/507843.html) — 腾讯混元Hy4开源模型在实测中表现突出，配合WorkBuddy多模态Agent，交付能力拉满。开源阵营的进步速度，让闭源模型的优势窗口越来… · [详情](../items/hy4-workbuddy-a.md) 𝕏

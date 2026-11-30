@@ -1,4 +1,4 @@
-# 教程与指南 · 办公文档（79）
+# 教程与指南 · 办公文档（77）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -11,7 +11,6 @@
 - [WorkBuddy应该算国内第一个把办公需求作为主要场景的Agent吧](https://x.com/seventhoce56019/status/2072870321200521644) — WorkBuddy应该算国内第一个把办公需求作为主要场景的Agent吧 目前国内平台关于Workbuddy的教程几乎没有，这篇文章直接拿去… · [详情](../items/workbuddy-agent-5.md) 𝕏
 - [腾讯龙虾WorkBuddy多场景AI办公新范式实战](https://x.com/jglcn1991/status/2085589054968771028) — 腾讯龙虾WorkBuddy多场景AI办公新范式实战 每天重复办公事务占满时间，想靠AI提效却不会用？WorkBuddy这套AI办公实战课帮… · [详情](../items/workbuddy-ai-12.md) 𝕏
 - [WorkBuddy办公自动化课程入门到案例实战教程资源](https://x.com/li18875786/status/2080290577493696916) — WorkBuddy办公自动化课程入门到案例实战教程资源 群响七周年超级个体实战课（6月9-12日线下课直播回放） 微微老师·写作掘金训练营… · [详情](../items/workbuddy-123.md) 𝕏
-- [把自己搭AI工作台的过程整理成教程，也会有许多人愿意花钱买！😱😱😱😱😱…](https://x.com/shanyanggm/status/2121148683123323285) — 把自己搭AI工作台的过程整理成教程，也会有许多人愿意花钱买！😱😱😱😱😱😱😱😱 小红书上有人把Workbuddy个人工作台搭建整理成教程卖了… · [详情](../items/ai-41.md) 𝕏
 - [每日理财小技巧：](https://x.com/vincent_ddup/status/2110962728017830320) — 每日理财小技巧： 打开Workbuddy AI（国际版） 还有三个免费模型等你蹬。 做什么？ DeepSeek v4.1 flash把你的… · [详情](../items/x-17830320.md) 𝕏
 - [日常办公事务繁杂、重复工作耗费大量时间？](https://x.com/enoch4306/status/2074852761188130974) — 日常办公事务繁杂、重复工作耗费大量时间？ 本课程全面讲解 WorkBuddy 职场提效工具，从基础入门、任务管理、文件操作起步，手把手教学… · [详情](../items/x-88130974.md) 𝕏
 - [腾讯还是那个腾讯，出品的Agent办公助手WorkBuddy](https://x.com/huoniuniu/status/2068235398414045529) — 腾讯还是那个腾讯，出品的Agent办公助手WorkBuddy 处处体现了对用户体验和需求的重视， 已经看过很多老师分享了， 但是保姆级教程… · [详情](../items/agent-workbuddy.md) 𝕏
@@ -37,7 +36,6 @@
 - [卧槽，删了吧！这篇WorkBuddy教程挂闲鱼，高低卖 998 😂](https://x.com/hzxuang/status/2120463483711942851) — 卧槽，删了吧！这篇WorkBuddy教程挂闲鱼，高低卖 998 😂 零基础 30 分钟用 WorkBuddy 把 PDF 简历做成个人主页… · [详情](../items/workbuddy-998.md) 𝕏
 - [AI提效不是口号，是实实在在省时间⏱️](https://pan.quark.cn/s/881be097b783) — AI提效不是口号，是实实在在省时间⏱️ deepseek+飞书批量处理表格、WorkBuddy自定义Skill，还有80W粉博主的AI漫剧… · [详情](../items/ai-110.md) 𝕏
 - [WorkBuddy办公自动化课程](https://x.com/Mason_ys/status/2072607988020560000) — WorkBuddy办公自动化课程 系统入门+功能详解+案例实战+效率提升，内容全，适合办公、行政、IT、流程管理等人员，零基础也能学，实操… · [详情](../items/workbuddy-322.md) 𝕏
-- [这几天在上班，发现能用workbuddy进行日常办公真的太爽了，现在注…](https://x.com/Ellieorange8/status/2072684714675318978) — 这几天在上班，发现能用workbuddy进行日常办公真的太爽了，现在注册还有积分送！ 教程都给你写好了，就剩你下载一下了 · [详情](../items/workbuddy-325.md) 𝕏
 - [重磅干货！腾讯 WorkBuddy 使用全攻略来了！](https://x.com/FinnTsai88/status/2072703141674717623) — 重磅干货！腾讯 WorkBuddy 使用全攻略来了！ 别再问 AI“你能帮我做什么”，直接扔真实工作流（读Excel出报告、产品资料生成落… · [详情](../items/workbuddy-363.md) 𝕏
 - [从0到1带你速通WorkBuddy](https://x.com/magee0828/status/2073387037630124528) — 从0到1带你速通WorkBuddy WorkBuddy 不只是聊天框，它能读取本地文件、拆解任务、调用工具，最后直接交付文档、表格或网页。… · [详情](../items/0-1-workbuddy.md) 𝕏
 - [《WorkBuddy 从入门到精通》教程](https://x.com/CryptoMetac/status/2073317617822228929) — 《WorkBuddy 从入门到精通》教程 全场景职场AI原生智能体桌面工作台实操手册电子版，内容全，适合想提升办公效率、玩转AI，做创业，… · [详情](../items/workbuddy-387.md) 𝕏

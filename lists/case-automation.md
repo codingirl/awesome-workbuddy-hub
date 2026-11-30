@@ -1,4 +1,4 @@
-# 案例与实测 · 自动化（17）
+# 案例与实测 · 自动化（16）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -7,7 +7,6 @@
 - [Been testing @TencentHunyuan Hy4 pr…](https://x.com/aicodeking/status/2097586782586233139) — Been testing @TencentHunyuan Hy4 preview in @WorkBuddyAI, and I came … · [详情](../items/been-testing-tencenthunyuan-hy4-pr.md) 𝕏
 - [体验了一下腾讯 WorkBuddy iOS App，发现国内 Agen…](https://x.com/thebitcode/status/2114066494175027616) — 体验了一下腾讯 WorkBuddy iOS App，发现国内 Agent App 的产品形态越来越清晰了。 Skill、专家、连接器，再加… · [详情](../items/workbuddy-ios-app-agen.md) 𝕏
 - [🔥 用 WorkBuddy 的，推荐再装个 WorkDaddy，能让W…](https://x.com/SecJack96/status/2117947748951691474) — 🔥 用 WorkBuddy 的，推荐再装个 WorkDaddy，能让WorkBuddy使用体验提升很多，还能多账号自动化签到和自动切换 💰… · [详情](../items/workbuddy-workdaddy-w.md) 𝕏
-- [微信刚刚推出了微信支付AI专属卡，这个卡是和workbuddy联动的，…](https://x.com/shitunote/status/2067139881835303332) — 微信刚刚推出了微信支付AI专属卡，这个卡是和workbuddy联动的，看来workbuddy如今是腾讯内部认可的明星产品啊 🤪 回头试一下… · [详情](../items/ai-workbuddy-14.md) 𝕏
 - [终于能让 AI 操作微信了！我用 WorkBuddy 做了一件之前一直都实现不了的事情](https://x.com/WattterDjiang/status/2124534118805614945) — 终于能让 AI 操作微信了！我用 WorkBuddy 做了一件之前一直都实现不了的事情 · [详情](../items/ai-workbuddy-25.md) 𝕏
 - [码住！WorkBuddy 远程控制我实测整理了 8 个实用技巧，第 2 个不开，出门全白搭](https://x.com/Zizaiaiai/status/2116185539783340208) — AI 在电脑上跑任务，人却得出门，这事我几乎每天都碰上。 10 月 28 日，腾讯 WorkBuddy 上线了「远程控制」：手机打开 Ap… · [详情](../items/workbuddy-8-2-2.md) 𝕏
 - [绝了！WorkBuddy 定时任务我实测：1 句话建好、1 句话改成工作日，4 个坑先替你踩了](https://x.com/Zizaiaiai/status/2116544124358971813) — 0.46、2.42、0.4。 这是我今天下午在 WorkBuddy 里花掉的三笔积分，加起来不到 3.3。换来的是一个每到工作日早上 7 … · [详情](../items/workbuddy-1-1-4.md) 𝕏

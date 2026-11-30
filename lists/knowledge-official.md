@@ -1,4 +1,4 @@
-# 知识点与使用技巧 · 官方动态（64）
+# 知识点与使用技巧 · 官方动态（58）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -46,22 +46,16 @@
 - [Five apps. One workflow.](https://x.com/WorkBuddy_AI/status/2126164602413306058) — Five apps. One workflow. Zapier is now on WorkBuddy! Run Zaps, pull f… · [详情](../items/five-apps-one-workflow.md) 𝕏
 - [Learn three built-in features in Wo…](https://x.com/WorkBuddy_AI/status/2077678667300487192) — Learn three built-in features in WorkBuddy and go from generic AI out… · [详情](../items/learn-three-built-in-features-in-wo.md) 𝕏
 - [WorkBuddy 1,000 Credits for HK$1.](https://x.com/tencentcloud/status/2125880869172711895) — WorkBuddy 1,000 Credits for HK$1. Tencent Cloud x CMHK bring WorkBudd… · [详情](../items/workbuddy-1-000-credits-for-hk-1.md) 𝕏
-- [WorkBuddy #AI #JobSearch #ResumeTips](https://x.com/WorkBuddy_AI/status/2112776446234218547) — #WorkBuddy #AI #JobSearch #ResumeTips Try WorkBuddy: Join our Discord… · [详情](../items/workbuddy-ai-jobsearch-resumetips.md) 𝕏
 - [@xmglab Running into model limits i…](https://x.com/WorkBuddy_AI/status/2092277851102044536) — @xmglab Running into model limits is a good reminder not to put all y… · [详情](../items/xmglab-running-into-model-limits-i.md) 𝕏
 - [171 teams. 10 finalists. 3 winners.…](https://x.com/tencentcloud/status/2094327090330120205) — 171 teams. 10 finalists. 3 winners. One stage in Singapore. Recap fro… · [详情](../items/171-teams-10-finalists-3-winners.md) 𝕏
 - [LIVE On Wed!](https://youtube.com/live/w4T27eWiDfE?feature=share) — LIVE On Wed! AI Agents Empowering Work &amp; Creation: Introducing Wo… · [详情](../items/live-on-wed.md) 𝕏
 - [Really appreciate the thoughtful wr…](https://x.com/WorkBuddy_AI/status/2065043480955834632) — Really appreciate the thoughtful write-up. That’s the direction we’re… · [详情](../items/really-appreciate-the-thoughtful-wr.md) 𝕏
-- [WorkBuddy #AI #Productivity #Office…](https://x.com/WorkBuddy_AI/status/2112196373739376690) — #WorkBuddy #AI #Productivity #OfficeWorkflow Try WorkBuddy: Join our … · [详情](../items/workbuddy-ai-productivity-office.md) 𝕏
 - [WorkBuddy was excited to join #Yout…](https://x.com/WorkBuddy_AI/status/2071974748385648677) — WorkBuddy was excited to join #YouthCoLabSummit2026 in Bangkok and ex… · [详情](../items/workbuddy-was-excited-to-join-yout.md) 𝕏
 - [@Lonely__MH Or… just don’t put your…](https://x.com/WorkBuddy_AI/status/2092280058241245384) — @Lonely__MH Or… just don’t put your entire workflow on one model 👀 Wo… · [详情](../items/lonely-mh-or-just-don-t-put-your.md) 𝕏
 - [Hy4 Flash vs Hy4 on WorkBuddy. Iden…](https://x.com/tencentcloud/status/2123019590670393634) — Hy4 Flash vs Hy4 on WorkBuddy. Identical test cases passed all checks… · [详情](../items/hy4-flash-vs-hy4-on-workbuddy-iden.md) 𝕏
-- [WorkBuddy #AI #AIProductivity #Conn…](https://WorkBuddy.ai) — #WorkBuddy #AI #AIProductivity #Connectors Try WorkBuddy: Join our Di… · [详情](../items/workbuddy-ai-aiproductivity-conn.md) 𝕏
 - [@uset82 @TencentHunyuan @autodesk H…](https://x.com/WorkBuddy_AI/status/2121176681599873038) — @uset82 @TencentHunyuan @autodesk Hey Carlos Carpio 🎉 Congrats, your … · [详情](../items/uset82-tencenthunyuan-autodesk-h.md) 𝕏
 - [@369Serena Hey Serena 木瓜! 🎉](https://x.com/WorkBuddy_AI/status/2121177950355964401) — @369Serena Hey Serena 木瓜! 🎉 Congrats, your entry placed 3rd in Round … · [详情](../items/369serena-hey-serena.md) 𝕏
 - [@aehyok Thanks for giving WorkBuddy…](https://x.com/WorkBuddy_AI/status/2092173642012762495) — @aehyok Thanks for giving WorkBuddy Remote a try and for sharing such… · [详情](../items/aehyok-thanks-for-giving-workbuddy.md) 𝕏
-- [WorkBuddy #AI #AIworkflow #Ailibray](https://x.com/WorkBuddy_AI/status/2110391353230381280) — #WorkBuddy #AI #AIworkflow #Ailibray Try WorkBuddy: Join our Discord … · [详情](../items/workbuddy-ai-aiworkflow-ailibray.md) 𝕏
-- [Try WorkBuddy:](https://x.com/WorkBuddy_AI/status/2093691344866922894) — Try WorkBuddy: Join our Discord community: #WorkBuddy #TencentCloud #… · [详情](../items/try-workbuddy.md) 𝕏
-- [WorkBuddy #AI #Deepseek #Agent](https://WorkBuddy.ai) — #WorkBuddy #AI #Deepseek #Agent Try WorkBuddy: Join our Discord commu… · [详情](../items/workbuddy-ai-deepseek-agent.md) 𝕏
 - [TencentCloud partnered with Ming Pa…](https://x.com/tencentcloud/status/2070047328392921151) — #TencentCloud partnered with Ming Pao to launch the #WorkBuddy Learni… · [详情](../items/tencentcloud-partnered-with-ming-pa.md) 𝕏
 - [From birdwatching to building an AI…](https://x.com/tencentcloud/status/2070037095591428306) — From birdwatching to building an AI-powered game 🐦🎮 A student at City… · [详情](../items/from-birdwatching-to-building-an-ai.md) 𝕏
 - [@ijustjisung Yes — that's literally…](https://x.com/WorkBuddy_AI/status/2062915815696195797) — @ijustjisung Yes — that's literally the point. Tell WorkBuddy what yo… · [详情](../items/ijustjisung-yes-that-s-literally.md) 𝕏

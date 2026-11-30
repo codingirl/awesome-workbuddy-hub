@@ -1,4 +1,4 @@
-# 教程与指南 · 自动化（36）
+# 教程与指南 · 自动化（35）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -13,7 +13,6 @@
 - [workbuddy教程之手把手教你用workbuddy玩转微信读书skills](https://x.com/shitunote/status/2072902373693927510) — 年初，“养龙虾”（OpenClaw）曾经非常火爆。 网上有不少单子上门安装一次 500；后来，由于安全和使用方面的种种问题，卸载“龙虾”又… · [详情](../items/workbuddy-workbuddy-skills.md) 𝕏
 - [WorkBuddyGuide](https://github.com/AlephAITech/WorkBuddyGuide) — MIT 许可、截至 2026-09-06 有 2,819 Star/398 Fork 的 WorkBuddy 实战蓝皮书，按“先完成第一项… · [详情](../items/workbuddyguide.md) 𝕏 ⌥
 - [WorkBuddy is handing out FREE Hunyu…](https://x.com/WojakTheDev/status/2118704203115958626) — WorkBuddy is handing out FREE Hunyuan runs and people are still sleep… · [详情](../items/workbuddy-is-handing-out-free-hunyu.md) 𝕏
-- [就这？微信读书排第一？？什么AI博士写的AI垃圾文！在那把简单的话非说…](https://x.com/Sunkeke_AI/status/2120898725925249333) — 就这？微信读书排第一？？什么AI博士写的AI垃圾文！在那把简单的话非说的很复杂！没啥实际操作！车轱辘话翻来覆去！ 说实话真的心疼国内用Wo… · [详情](../items/ai-ai.md) 𝕏
 - [Giving WorkBuddy a Fresh Look with Zero Code (Full Tutorial Included)](https://x.com/tenctcloud_Intl/status/2082298476390719991) — Hi there! I'm Run Cao, a backend developer at Tencent. One day, on a … · [详情](../items/giving-workbuddy-a-fresh-look-with-zero-code-ful.md) 𝕏
 - [《WorkBuddy 小白上手教程②：专家、技能、连接器怎么用？》](https://x.com/Felixlmjz/status/2108040780422205684) — 《WorkBuddy 小白上手教程②：专家、技能、连接器怎么用？》 · [详情](../items/workbuddy-194.md) 𝕏
 - [腾讯版小龙虾 WorkBuddy 来了，全面直连微信，保姆级教程！](https://x.com/LuBtc888/status/2032374250099913080) — 腾讯版小龙虾 WorkBuddy 来了，全面直连微信，保姆级教程！ · [详情](../items/workbuddy-202.md) 𝕏

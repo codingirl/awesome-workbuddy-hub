@@ -1,4 +1,4 @@
-# 技能（Skills） · 内容创作（113）
+# 技能（Skills） · 内容创作（107）
 
 [← 返回 README](../README.md) · [全部清单](README.md)
 
@@ -38,7 +38,6 @@
 - [WorkBuddy 这几个技能，写作、学习、求职都能用上](https://x.com/ai_goge/status/2109756901051503037) — WorkBuddy 这几个技能，写作、学习、求职都能用上 AI 写作去痕工具（Humanizer-zh） 减少生硬的表达和模板化措辞，让文… · [详情](../items/workbuddy-306.md) 𝕏
 - [🦞 WorkBuddy 最值得安装的 10 个 AI 插件！](https://x.com/jy09271/status/2122545586805391425) — 🦞 WorkBuddy 最值得安装的 10 个 AI 插件！ 腾讯 WorkBuddy 不只是一个聊天机器人。装上合适的 Skills（技… · [详情](../items/workbuddy-10-ai.md) 𝕏
 - [在Workbuddy开放平台上架了2个公众号类的Skill。现在都通过…](https://x.com/shynloc/status/2108015871402901620) — 在Workbuddy开放平台上架了2个公众号类的Skill。现在都通过平台审核，已经可以在技能市场搜索到了。其中一个侧重模板排版的已经有一… · [详情](../items/workbuddy-2-skill.md) 𝕏
-- [这么好用的 Skill 要放在小红书肯定市场需求很大，这就是典型的匹配…](https://x.com/Sunkeke_AI/status/2104394225173606821) — 这么好用的 Skill 要放在小红书肯定市场需求很大，这就是典型的匹配细分人群需求的AI应用场景了。这个应该上架WorkBuddy吧！🤔 · [详情](../items/skill-25.md) 𝕏
 - [用 WorkBuddy 调用 DeepSeek V4.1 Flash，…](https://x.com/lawson_ste3476/status/2125390760606372098) — 用 WorkBuddy 调用 DeepSeek V4.1 Flash，配合视频制作 Skill，做了一条《黄仁勋变脸史》。 本来想看看：这… · [详情](../items/workbuddy-deepseek-v4-1-flash-3.md) 𝕏
 - [workbuddy AI自动做视频剪视频训练营](https://x.com/jglcn1991/status/2118888432374288490) — workbuddy AI自动做视频剪视频训练营 课程封面那句话很直白：剪映这回真的可以卸载了 一条带货视频剪到凌晨，缺的不是手速，是自动化… · [详情](../items/workbuddy-ai-31.md) 𝕏
 - [一个主打生成小红书以及海报这类类型的开源skill](https://x.com/ChenY390353/status/2116797472865726522) — 一个主打生成小红书以及海报这类类型的开源skill 这套skill优化生成效果展示还不错，可以外接workbuddy等模型 主要可以用来大… · [详情](../items/skill-27.md) 𝕏
@@ -51,7 +50,6 @@
 - [开源了一个数学物理教学视频的Skill，用的remotion和edge…](https://x.com/YicaoHuang/status/2108857193277927631) — 开源了一个数学物理教学视频的Skill，用的remotion和edgetts，还能控制上一步下一步，没理解的地方可以一步步点击了看。大家感… · [详情](../items/skill-remotion-edge.md) 𝕏
 - [再Workbuddy开放平台（](https://x.com/shynloc/status/2108919052605469122) — 再Workbuddy开放平台（ 【微信公众号排版助手】应该有 @cheery9998 的助力。其他几个上架后我还没有可以宣传过。但靠自然流… · [详情](../items/workbuddy-392.md) 𝕏
 - [虽然阿里和腾讯都做了 skills 的商业化，但是这玩意在如今很难成为…](https://x.com/webkuborDev/status/2118636127309697341) — 虽然阿里和腾讯都做了 skills 的商业化，但是这玩意在如今很难成为护城河啊， 前段时间刷到 workbuddy 里的 skills 把… · [详情](../items/skills.md) 𝕏
-- [workbuddy都公开各种工作台制作方法，各种skill，为什么视频…](https://x.com/yuqiongxi/status/2125510987990409638) — workbuddy都公开各种工作台制作方法，各种skill，为什么视频号还有那么多人开直播卖课程，关键还有人买，难道买的人不会进去点点看看… · [详情](../items/workbuddy-skill-71.md) 𝕏
 - [审美界的神lemomo老师！！！](https://x.com/monigold888/status/2123771497840005493) — 审美界的神lemomo老师！！！ 小孩子看都都说好的定格动画skills 使用workbuddy+Hy4flash模型制作的，成本都在生图… · [详情](../items/lemomo.md) 𝕏
 - [WG Skills](https://github.com/jiushiwon/wg-skills) — Apache-2.0 许可的 50+ 通用 Agent Skills 集合，明确支持 WorkBuddy，覆盖部署、运行时、数据库、写作和… · [详情](../items/wg-skills.md) ⌥
 - [WorkBuddy Skills（ai3027）](https://github.com/ai3027/workbuddy-skills) — MIT 许可的 WorkBuddy Skill 集合，包含工作空间迁移/清理和技术公众号写作 Skill，并为每项能力提供 `SKILL.… · [详情](../items/workbuddy-skills-ai3027.md) ⌥
@@ -89,7 +87,6 @@
 - [WorkBuddy](https://github.com/adsorgcn/WorkBuddy) — iLang 专家与技能的 GitHub 安装源，海外版 WorkBuddy 可直接装：公众号爆文结构专家 v2.0（素材进稿子出，12 项… · [详情](../items/adsorgcn-workbuddy.md) ⌥
 - [在Workbuddy开放平台发布了自己一直在用的微信公众号排版Skil…](https://x.com/shynloc/status/2104866521881464884) — 在Workbuddy开放平台发布了自己一直在用的微信公众号排版Skill，我之前的muse版本的排版能力也来源于此。支持40多个主题选择或… · [详情](../items/workbuddy-skil-3.md) 𝕏
 - [🌟 今日中国 AI Native 产业洞察包括:](https://x.com/AINativeF_zh/status/2039327163640393861) — 🌟 今日中国 AI Native 产业洞察包括: 1. Qwen3.5-Omni发布：全新多模态AI体验 2. 腾讯WorkBuddy小程… · [详情](../items/ai-native-2.md) 𝕏
-- [国内某博主把一篇爆火的workbuddy教程蒸馏成skill，标价两三…](https://x.com/fuxiucoding/status/2076316820940927350) — 国内某博主把一篇爆火的workbuddy教程蒸馏成skill，标价两三块上架小红书商城，然后在国内小红书➕国外各种职业社区宣传推广卖了70… · [详情](../items/workbuddy-skill-84.md) 𝕏
 - [2026年3月21日，dbs在x上发布了db skill；](https://mp.weixin.qq.com/s/lhU68JeF7rHoJ-NJjKmiCg) — 2026年3月21日，dbs在x上发布了db skill； 2026年8月4日，dbs在微信公众号发布了“如何在手机上使用dbs”； 20… · [详情](../items/2026-3-21-dbs-x-db-skill.md) 𝕏
 - [用小云雀制作的视频，剧本内容也是从 X 中获取的一个故事改编的。使用 …](https://x.com/xds2000/status/2073280063391281280) — 用小云雀制作的视频，剧本内容也是从 X 中获取的一个故事改编的。使用 workbuddy 的剧本技能改编。一气呵成。小云雀制作视频的模式有… · [详情](../items/x-7.md) 𝕏
 - [一个开源 skill 全搞定了。想做小红书历史说书，但不会写文案、不会…](https://x.com/buaichiyudemao2/status/2097227701115552129) — 一个开源 skill 全搞定了。想做小红书历史说书，但不会写文案、不会生图、不会配音、不会剪视频？ 模型 DSv4flash，画风稳，配音… · [详情](../items/skill-45.md) 𝕏
@@ -109,9 +106,6 @@
 - [用自己写的skill 给公司做了一条产品介绍宣传片，这个skill 在…](https://x.com/lianthony292788/status/2117948684357042320) — 用自己写的skill 给公司做了一条产品介绍宣传片，这个skill 在我github,最近做了一个大的重构，本来是自己玩的，后面想着做好点… · [详情](../items/skill-skill.md) 𝕏
 - [WorkBuddy自动剪辑skill分享](https://x.com/ZiangLi94322673/status/2118669096921526302) — WorkBuddy自动剪辑skill分享 特效、素材、人物缩放位移都由它自己加上，真的是太牛了 #自动剪辑 #AI剪辑 #短视频运营 #剪… · [详情](../items/workbuddy-skill-105.md) 𝕏
 - [我已经在做一个workbuddy的技能手册视频了，整个制作流程全部跑完…](https://x.com/zhishiai6/status/2102408643815800888) — 我已经在做一个workbuddy的技能手册视频了，整个制作流程全部跑完了。从教程制作、视频制作，到配音、文字，甚至定期发布、发布到抖音和小… · [详情](../items/workbuddy-631.md) 𝕏
-- [想做的业务很多：](https://x.com/luna4429ui/status/2113916342499954762) — 想做的业务很多： 两个小红书账号、闲鱼虚拟资料、workbuddy卖skill、taptap做游戏、甚至还想试一下公众号 但是时间很少，t… · [详情](../items/x-99954762.md) 𝕏
-- [个人作品：剪纸卡通风格的视频生成skill](https://x.com/duchangan/status/2118164597580652766) — 个人作品：剪纸卡通风格的视频生成skill 如下是生成的视频作品，目前正在优化中 稍后会在workbuddy和github上分享发布该风格… · [详情](../items/skill-56.md) 𝕏
-- [今天试了试用workbuddy去做公众号，改了半天依旧有ai痕迹，老板…](https://x.com/meixianzhi/status/2069432717603991670) — 今天试了试用workbuddy去做公众号，改了半天依旧有ai痕迹，老板们你们有用WorkBuddy的么咋去做的skill，去有效的消除ai… · [详情](../items/workbuddy-ai-73.md) 𝕏
 - [用WorkBuddy全程做了一个视频出来，全程就分为三个步骤。每个环节…](https://x.com/Andy268523/status/2088083037049463027) — 用WorkBuddy全程做了一个视频出来，全程就分为三个步骤。每个环节都是WorkBuddy自己安装技能，我只要在关键节点选择一下放心就行。 · [详情](../items/workbuddy-658.md) 𝕏
 - [做了一个云端共享记忆的skill，已上传到腾讯的skillhub。不用…](https://x.com/RayLiao001/status/2068165695352029375) — 做了一个云端共享记忆的skill，已上传到腾讯的skillhub。不用输入背景信息，workbuddy就能知道我的项目，并给出推广文案。 · [详情](../items/skill-skillhub.md) 𝕏
 - [使用我制作的 Skill，在 WorkBuddy 上制作了一个关于心理…](https://x.com/KengGuangLong/status/2099345379397681207) — 使用我制作的 Skill，在 WorkBuddy 上制作了一个关于心理学概念：蔡格尼克效应的视频。 大家感受一下，是不是越来越好了。 · [详情](../items/skill-workbuddy-15.md) 𝕏
